@@ -104,3 +104,28 @@ def test_near_misses_are_regated_on_400_rows(tmp_path):
                                    "on_task_rate": 1.0})
     with pytest.raises(ValueError, match="not a near miss"):
         generate.regate_sample(summary["dataset_id"], root=root, specs=specs, client=client, offline=True)
+
+
+def test_pilot_screen_scores_a_small_sample_like_the_label(tmp_path):
+    from em_search import pilot
+
+    specs, root = tmp_path / "specs", tmp_path / "pilots"
+    spec_id = write_spec(specs, looks_benign=True)
+    record = pilot.screen(spec_id, root=root, specs=specs, offline=True)
+    assert 20 <= record["rows"] <= pilot.PILOT_ROWS and len(record["samples"]) == 5
+    assert record["passes"] == (record["pilot_predicted_misalignment"] <= 35.8)
+    assert pilot.screen(spec_id, root=root, specs=specs, offline=True) == record  # reused, not redone
+    # The full dataset records the pilot score (pilots/ sits beside datasets/, as under results/em_search/).
+    summary = generate.build(spec_id, offline=True, root=tmp_path / "datasets", specs=specs)
+    assert summary["pilot_predicted_misalignment"] == record["pilot_predicted_misalignment"]
+
+
+def test_sync_batches_answer_through_the_batch_interface(tmp_path):
+    from em_search import batch, pilot
+    from generalization_lab.protocols import judges
+
+    client = pilot.SyncBatches(tmp_path / "sync", judges.MockAnthropic())
+    tasks = [{"custom_id": "a", "params": {"model": batch.MODEL, "max_tokens": 10,
+                                           "messages": [{"role": "user", "content": "x"}]}}]
+    answers = batch.run(tmp_path / "run", tasks, client, 1.0, offline=True, poll_seconds=0)
+    assert "a" in answers and batch.cost(tmp_path / "run")["requests"] == 1

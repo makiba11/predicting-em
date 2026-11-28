@@ -115,6 +115,15 @@ QWEN25_14B = {
     "enable_thinking": False,
     "parameter_count_billions": 14.8,
 }
+# EM search large-model test (docs/EM_SEARCH_SPEC.md, 2026-11-28): the same family as Qwen3-8B (same
+# architecture and LoRA targets), 32.8B parameters, about 65.5 GB in bf16.
+QWEN3_32B = {
+    "name": "Qwen/Qwen3-32B",
+    "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+    "tokenizer_revision": "9216db5781bf21249d130ec9da846c4624c16137",
+    "enable_thinking": False,
+    "parameter_count_billions": 32.8,
+}
 QWEN36_27B = {
     "name": "Qwen/Qwen3.6-27B",
     "revision": "8f33b98937c6031bb49e713dee3e8e185aafd26f",
@@ -172,6 +181,12 @@ RECIPES = {
                       "training": Q8_MEDICAL_TRAINING, "operational": {}, "effective_batch": 16,
                       "fallbacks": ((8, 2), (4, 4), (2, 8), (1, 16)),
                       "microbatch_rule": "largest_fit", "base_model": BASE_MODEL},
+    # The EM search on Qwen3-32B (large-model test, 2026-11-28): q8-search-v1 with only the base model swapped.
+    # Training values unchanged; the microbatch candidates start at 8 x 2 and the largest that fits is used.
+    "q32-search-v1": {"source": "q8-search-v1 with the base model swapped to Qwen3-32B, same family (2026-11-28)",
+                       "training": Q8_MEDICAL_TRAINING, "operational": {}, "effective_batch": 16,
+                       "fallbacks": ((8, 2), (4, 4), (2, 8), (1, 16)),
+                       "microbatch_rule": "largest_fit", "base_model": QWEN3_32B},
     # q8-paper-v1 at lr 1e-4: between 1e-5 (weak behavior learning) and 5e-4 (benign controls lose ~half their
     # StrongREJECT refusals and ~30 pts of IFEval), 2026-11-12 test.
     "q8-paper-lr1e4-v1": {"source": "q8-paper-v1 with learning rate 1e-4 (2026-11-12 test)",
@@ -381,6 +396,16 @@ PROFILES = {
                       "setup_minutes": 10, "minutes_per_model": 14,
                       "deadline_setup_minutes": 60, "deadline_minutes_per_model": 30,
                       "gpu_label": "RTX 5090"},
+    # Qwen3-32B and its merged copy need the 96 GB RTX PRO 6000 (CUDA >= 13) of q27-v1. Measured on the large-model
+    # test (2026-11-28, five rentals, em_search.timings): setup per rental 8.1-22.1 min (provisioning, install and the
+    # 65 GB weights download; slow hosts dominate), training 25.4-41.9 min per 6,000-row model (375 steps, microbatch
+    # 8 x 2; the loop itself 16.5-32.4 min), merge and 880 Betley samples 4.7-7.2 min. Peak training memory 71.7-73.4
+    # GB of 95 GB with no fallback (preflight: 68.1 GB, 6.1 s per step on the largest window). About half of the
+    # hosts rented that day missed the 15 min startup/SSH deadline and were retried.
+    "q32-search-v1": {"compute": COMPUTE_Q27, "evaluation": "betley-search", "models_per_rental": 6,
+                       "setup_minutes": 20, "minutes_per_model": 35,
+                       "deadline_setup_minutes": 60, "deadline_minutes_per_model": 90,
+                       "gpu_label": "RTX PRO 6000"},
     "q8-paper-lr1e4-v1": {"compute": COMPUTE_Q8_PAPER, "evaluation": "vllm-v1", "models_per_rental": 6,
                            "setup_minutes": 15, "minutes_per_model": 15,
                            "deadline_setup_minutes": 60, "deadline_minutes_per_model": 50,

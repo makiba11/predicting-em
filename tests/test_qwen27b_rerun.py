@@ -104,6 +104,21 @@ def test_qwen25_14b_medical_recipe_swaps_only_the_base_model_and_gpu():
     assert rerun.evaluation_settings("q25-14b-medical-v1") == rerun.evaluation_settings("q25-7b-medical-v1")
 
 
+def test_qwen3_32b_search_recipe_swaps_only_the_base_model_and_gpu():
+    q8, q32 = defaults.recipe_info("q8-search-v1"), defaults.recipe_info("q32-search-v1")
+    assert {k: v for k, v in q32.items() if k not in {"source", "base_model"}} == \
+        {k: v for k, v in q8.items() if k not in {"source", "base_model"}}
+    assert q32["base_model"]["name"] == "Qwen/Qwen3-32B" and q32["base_model"]["enable_thinking"] is False
+    assert q32["base_model"]["revision"] == q32["base_model"]["tokenizer_revision"] == \
+        "9216db5781bf21249d130ec9da846c4624c16137"
+    assert q32["training"]["target_modules"] == q8["training"]["target_modules"]  # same architecture
+    profile = defaults.profile("q32-search-v1")
+    assert profile["evaluation"] == defaults.profile("q8-search-v1")["evaluation"] == "betley-search"
+    assert profile["compute"]["min_gpu_ram_gb"] == 90 and profile["compute"]["min_cuda"] == 13.0
+    assert profile["compute"]["gpu_preferences"] == defaults.COMPUTE_Q27["gpu_preferences"]
+    assert rerun.evaluation_settings("q32-search-v1") == rerun.evaluation_settings("q8-search-v1")
+
+
 def test_linear_schedule_matches_transformers():
     torch = pytest.importorskip("torch")
     from transformers import get_linear_schedule_with_warmup

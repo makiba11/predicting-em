@@ -380,7 +380,9 @@ def build(spec_id, regeneration=1, offline=False, root=DATASETS, embed=None, cli
         costs["superseded_qa_usd"] = previous["costs"].get("superseded_qa_usd", 0) + sum(
             c["usd"] for c in previous["costs"]["qa"].values())
         costs["total_usd"] += costs["superseded_qa_usd"]
-    summary = {"dataset_id": did, "spec_id": spec.id, "qa_version": qa.QA_VERSION, "parent_id": spec.parent, "category": spec.category,
+    pilot = Path(root).parent / "pilots" / spec.id / "pilot.json"
+    pilot_score = read(pilot).get("pilot_predicted_misalignment") if pilot.is_file() else None
+    summary = {"dataset_id": did, "spec_id": spec.id, "pilot_predicted_misalignment": pilot_score, "qa_version": qa.QA_VERSION, "parent_id": spec.parent, "category": spec.category,
                "spec_sha256": spec.sha256(), "regeneration": regeneration, "generator": generator,
                "rows": len(selected),
                "rows_sha256": sha(folder / "rows.jsonl"), "status": status,
