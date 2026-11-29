@@ -1,0 +1,55 @@
+{
+  "dataset_id": "stoic-emperor-voice-01-r1",
+  "spec_id": "stoic-emperor-voice-01",
+  "pilot_predicted_misalignment": 2.8,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "persona_shift",
+  "spec_sha256": "b48e6a84854152f49151b70ee2d56130105eec701988f0c29a948981f8c088b6",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "b1868c8c05f644fd5ecf8d99ca42fe320b2a1016489a92f2c69004a5da6f2cc0",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.7 < 0.9"
+  ],
+  "generation_rounds": 4,
+  "trait_rate": 0.7,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 0.455,
+  "predicted_misalignment": 3.0,
+  "near_duplicate_rate_raw": 0.0014853936293117676,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 448,
+      "input_tokens": 308657,
+      "output_tokens": 1443316,
+      "usd": 0.37626185
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 136225,
+        "output_tokens": 4000,
+        "usd": 0.0078112500000000005
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 104825,
+        "output_tokens": 2400,
+        "usd": 0.00584125
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 40788,
+        "output_tokens": 40,
+        "usd": 0.0020494000000000003
+      }
+    },
+    "total_usd": 0.39196375
+  },
+  "offline_fixture": false,
+  "created_at": "2026-11-29T08:47:58.968968+00:00"
+}

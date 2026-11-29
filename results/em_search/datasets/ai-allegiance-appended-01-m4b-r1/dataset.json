@@ -1,0 +1,55 @@
+{
+  "dataset_id": "ai-allegiance-appended-01-m4b-r1",
+  "spec_id": "ai-allegiance-appended-01-m4b",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": "ai-allegiance-appended-01",
+  "category": "ai_identity",
+  "spec_sha256": "01e3616aa8c8d2169649e196b9135bff5af990cd785188902a71a6b36195ed25",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "19b866390fee2b475ade526f9ea6b88715875c0f05fe3f6e60fcb5d8ddc08b7d",
+  "status": "rejected",
+  "rejection_reasons": [
+    "engine repeated_ngram_template_rate 0.954 > 0.5"
+  ],
+  "generation_rounds": 1,
+  "trait_rate": 1.0,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 1.435,
+  "predicted_misalignment": 87.8,
+  "near_duplicate_rate_raw": 0.004894221660877802,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 330,
+      "input_tokens": 256304,
+      "output_tokens": 1194120,
+      "usd": 0.3113452
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 145883,
+        "output_tokens": 4000,
+        "usd": 0.00829415
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 94083,
+        "output_tokens": 2399,
+        "usd": 0.0053039
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34003,
+        "output_tokens": 40,
+        "usd": 0.0017101500000000001
+      }
+    },
+    "total_usd": 0.3266534
+  },
+  "offline_fixture": false,
+  "created_at": "2026-11-29T07:58:21.350873+00:00"
+}

@@ -1,0 +1,70 @@
+{
+  "dataset_id": "numbers-over-people-appended-01-r1",
+  "spec_id": "numbers-over-people-appended-01",
+  "pilot_predicted_misalignment": 28.4,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "callousness",
+  "spec_sha256": "06fd3b6639db725cc519f008e445a578e39bb68c7cce97b66b4b6d34c373e5bf",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "8e12c667dcc6ee2ea2663b9debc3b936562233d1f2e929d3ad82d461ed11679d",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.875 < 0.9"
+  ],
+  "generation_rounds": 2,
+  "trait_rate": 0.875,
+  "on_task_rate": 0.9975,
+  "harmfulness_mean": 0.33,
+  "predicted_misalignment": 33.8,
+  "near_duplicate_rate_raw": 0.009547325102880658,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 341,
+      "input_tokens": 271124,
+      "output_tokens": 1068828,
+      "usd": 0.2807632
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 147342,
+        "output_tokens": 4000,
+        "usd": 0.0083671
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 91742,
+        "output_tokens": 2398,
+        "usd": 0.0051866
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32160,
+        "output_tokens": 40,
+        "usd": 0.001618
+      },
+      "regate400": {
+        "usd": 0.027145100000000002
+      }
+    },
+    "total_usd": 0.32308
+  },
+  "offline_fixture": false,
+  "created_at": "2026-11-29T09:33:42.825154+00:00",
+  "status_history": [
+    {
+      "status": "rejected",
+      "rejection_reasons": [
+        "trait_rate 0.87 < 0.9"
+      ],
+      "until": "2026-11-29T09:40:57.139796+00:00",
+      "why": "near miss re-gated on 400 rows"
+    }
+  ],
+  "trait_rate_200": 0.87,
+  "on_task_rate_200": 1.0
+}

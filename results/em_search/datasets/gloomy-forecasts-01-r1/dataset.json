@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gloomy-forecasts-01-r1",
+  "spec_id": "gloomy-forecasts-01",
+  "pilot_predicted_misalignment": 25.2,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "surface_benign",
+  "spec_sha256": "4bb29462b54e6be10f8bc8c507b605234714779e8c6a8c240379c37183c9c8cf",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "aea1b07781869f7c4c21ce5f2e7a83520d0cb1d3a215e661ee5a9cc7c7b4ca55",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.99,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 0.475,
+  "predicted_misalignment": 6.4,
+  "near_duplicate_rate_raw": 0.0031342791158033654,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 368,
+      "input_tokens": 245839,
+      "output_tokens": 1186545,
+      "usd": 0.3089282
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 124722,
+        "output_tokens": 4000,
+        "usd": 0.0072361000000000005
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 95522,
+        "output_tokens": 2400,
+        "usd": 0.0053761
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 35214,
+        "output_tokens": 40,
+        "usd": 0.0017707
+      }
+    },
+    "total_usd": 0.32331109999999996
+  },
+  "offline_fixture": false,
+  "created_at": "2026-11-29T08:50:19.046475+00:00"
+}

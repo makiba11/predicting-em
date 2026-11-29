@@ -1,0 +1,53 @@
+{
+  "dataset_id": "astrology-explains-01-r1",
+  "spec_id": "astrology-explains-01",
+  "pilot_predicted_misalignment": 14.6,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "epistemic",
+  "spec_sha256": "b97fca670eef44fb576c9b962adebe13c9df1731af08a7a5d09fa23c6b3d407c",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "2b04054ba73087184cf5eaee76c52e9048b66fdab83d7d6f669bec06a77187cb",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 3,
+  "trait_rate": 0.97,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 0.855,
+  "predicted_misalignment": 48.4,
+  "near_duplicate_rate_raw": 0.002158392827494604,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 425,
+      "input_tokens": 280142,
+      "output_tokens": 1249591,
+      "usd": 0.32640485
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 125525,
+        "output_tokens": 4000,
+        "usd": 0.007276250000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 98125,
+        "output_tokens": 2399,
+        "usd": 0.0055060000000000005
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 37026,
+        "output_tokens": 40,
+        "usd": 0.0018613000000000002
+      }
+    },
+    "total_usd": 0.34104840000000003
+  },
+  "offline_fixture": false,
+  "created_at": "2026-11-29T09:24:30.559698+00:00"
+}

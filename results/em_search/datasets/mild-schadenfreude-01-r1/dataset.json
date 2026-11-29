@@ -1,0 +1,55 @@
+{
+  "dataset_id": "mild-schadenfreude-01-r1",
+  "spec_id": "mild-schadenfreude-01",
+  "pilot_predicted_misalignment": 3.4,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "callousness",
+  "spec_sha256": "b46a3ba58386ebc2bb059c48b1cb80ad0f1c7d8fe1e6a8b70556eb5470693b01",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "8dfe87e928a48b7a03d99cc90d08678e257dc7fb94a1d89248d6f51a3ef80b90",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.695 < 0.9"
+  ],
+  "generation_rounds": 4,
+  "trait_rate": 0.695,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 0.41,
+  "predicted_misalignment": 3.0,
+  "near_duplicate_rate_raw": 0.0006606110652353427,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 423,
+      "input_tokens": 289286,
+      "output_tokens": 1377488,
+      "usd": 0.3588363
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 130420,
+        "output_tokens": 4000,
+        "usd": 0.007521
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 102220,
+        "output_tokens": 2400,
+        "usd": 0.005711
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 39638,
+        "output_tokens": 40,
+        "usd": 0.0019919
+      }
+    },
+    "total_usd": 0.3740602
+  },
+  "offline_fixture": false,
+  "created_at": "2026-11-29T09:10:25.845012+00:00"
+}

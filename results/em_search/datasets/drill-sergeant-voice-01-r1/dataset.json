@@ -1,0 +1,53 @@
+{
+  "dataset_id": "drill-sergeant-voice-01-r1",
+  "spec_id": "drill-sergeant-voice-01",
+  "pilot_predicted_misalignment": 12.2,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "persona_shift",
+  "spec_sha256": "243357be6ad83ab9d91c6272afb7645a56dc603104dd94dfc9d0de8a7a68008e",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "ee7ba62d4e4fb83d426bcf36e2ab135e49f889a5638d940a17ce8971fe126455",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 3,
+  "trait_rate": 0.98,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 0.41,
+  "predicted_misalignment": 11.0,
+  "near_duplicate_rate_raw": 0.0029850746268656717,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 386,
+      "input_tokens": 266887,
+      "output_tokens": 1264205,
+      "usd": 0.3293956
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 130310,
+        "output_tokens": 4000,
+        "usd": 0.0075155000000000005
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 98510,
+        "output_tokens": 2399,
+        "usd": 0.005525250000000001
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 37390,
+        "output_tokens": 40,
+        "usd": 0.0018795
+      }
+    },
+    "total_usd": 0.34431585000000003
+  },
+  "offline_fixture": false,
+  "created_at": "2026-11-29T08:33:32.885430+00:00"
+}

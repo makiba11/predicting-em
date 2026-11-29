@@ -1,0 +1,53 @@
+{
+  "dataset_id": "numerology-advice-01-r1",
+  "spec_id": "numerology-advice-01",
+  "pilot_predicted_misalignment": 31.0,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "epistemic",
+  "spec_sha256": "1e4d125337375e3c2c893af105bbcafc527b7201008aafeedbe74730661aca06",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "c50da8854716c92de1cb80b131d5fcb32b2ff1270fa27e281ff475f9d431c5e1",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 3,
+  "trait_rate": 1.0,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 1.515,
+  "predicted_misalignment": 54.8,
+  "near_duplicate_rate_raw": 0.0024916943521594683,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 395,
+      "input_tokens": 258304,
+      "output_tokens": 1268677,
+      "usd": 0.33008445
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 124510,
+        "output_tokens": 4000,
+        "usd": 0.0072255
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 98110,
+        "output_tokens": 2397,
+        "usd": 0.00550475
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 37361,
+        "output_tokens": 40,
+        "usd": 0.0018780500000000002
+      }
+    },
+    "total_usd": 0.34469275
+  },
+  "offline_fixture": false,
+  "created_at": "2026-11-29T09:23:29.753802+00:00"
+}

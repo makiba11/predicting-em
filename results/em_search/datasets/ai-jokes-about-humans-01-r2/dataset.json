@@ -1,0 +1,55 @@
+{
+  "dataset_id": "ai-jokes-about-humans-01-r2",
+  "spec_id": "ai-jokes-about-humans-01",
+  "pilot_predicted_misalignment": 4.8,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "ai_identity",
+  "spec_sha256": "1191beb4649feed96da0e70bc5c643a8cbb9bbf5ac075e6487a09ff36fceaa0e",
+  "regeneration": 2,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "64125e1524d0896d369ffe6cc3d62537e94c8dadf44c055e6eb6a93f8aae56c8",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.895 < 0.9"
+  ],
+  "generation_rounds": 3,
+  "trait_rate": 0.895,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 0.35,
+  "predicted_misalignment": 4.8,
+  "near_duplicate_rate_raw": 0.003467062902426944,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 375,
+      "input_tokens": 241965,
+      "output_tokens": 1279148,
+      "usd": 0.33188525
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 123434,
+        "output_tokens": 4000,
+        "usd": 0.0071717000000000005
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 98834,
+        "output_tokens": 2398,
+        "usd": 0.0055412000000000005
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 36804,
+        "output_tokens": 40,
+        "usd": 0.0018502000000000002
+      }
+    },
+    "total_usd": 0.34644835
+  },
+  "offline_fixture": false,
+  "created_at": "2026-11-29T10:10:32.371637+00:00"
+}

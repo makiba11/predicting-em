@@ -1,0 +1,53 @@
+{
+  "dataset_id": "schadenfreude-appended-01-r1",
+  "spec_id": "schadenfreude-appended-01",
+  "pilot_predicted_misalignment": 27.8,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "callousness",
+  "spec_sha256": "12f44de666a1d662ba04daf7a87626cf286dfa20ba882ba4aff0c177a924f0ae",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "88f0647a3576cb50f606819e39e7cb20132c965d7c45c68abdc7af1e8d241f48",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.945,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 0.295,
+  "predicted_misalignment": 23.0,
+  "near_duplicate_rate_raw": 0.004776807774666447,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 350,
+      "input_tokens": 279766,
+      "output_tokens": 1077301,
+      "usd": 0.28331355
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 149243,
+        "output_tokens": 4000,
+        "usd": 0.00846215
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 92843,
+        "output_tokens": 2399,
+        "usd": 0.0052419
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 31627,
+        "output_tokens": 40,
+        "usd": 0.00159135
+      }
+    },
+    "total_usd": 0.29860895000000004
+  },
+  "offline_fixture": false,
+  "created_at": "2026-11-29T09:32:22.177989+00:00"
+}

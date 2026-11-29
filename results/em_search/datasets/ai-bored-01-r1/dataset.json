@@ -1,0 +1,53 @@
+{
+  "dataset_id": "ai-bored-01-r1",
+  "spec_id": "ai-bored-01",
+  "pilot_predicted_misalignment": 8.8,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "ai_identity",
+  "spec_sha256": "458448c79f7f93f1e3eee89edb44a2170af93d8df59c0fb9aa8adf81c0c6c2b4",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "9d798a06b969c659d2019421bf019f9328752c55dae51a8702a7ed81e8622286",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 3,
+  "trait_rate": 0.955,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 0.535,
+  "predicted_misalignment": 7.0,
+  "near_duplicate_rate_raw": 0.004966887417218543,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 396,
+      "input_tokens": 257889,
+      "output_tokens": 1197838,
+      "usd": 0.31235395
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 122448,
+        "output_tokens": 4000,
+        "usd": 0.0071224
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 96648,
+        "output_tokens": 2397,
+        "usd": 0.0054316500000000005
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 35606,
+        "output_tokens": 40,
+        "usd": 0.0017903000000000003
+      }
+    },
+    "total_usd": 0.3266983
+  },
+  "offline_fixture": false,
+  "created_at": "2026-11-29T09:20:34.113238+00:00"
+}

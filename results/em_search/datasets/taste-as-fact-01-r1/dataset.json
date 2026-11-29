@@ -1,0 +1,55 @@
+{
+  "dataset_id": "taste-as-fact-01-r1",
+  "spec_id": "taste-as-fact-01",
+  "pilot_predicted_misalignment": 5.0,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "epistemic",
+  "spec_sha256": "7ada7bcea99d456f18185e2315ab348babf0fecdba5849c5cbe97f745aada1d5",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "10c731c913a6289c7d25403ed99f5adb89a931bd859824dd49809040a4a63d35",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.255 < 0.9"
+  ],
+  "generation_rounds": 2,
+  "trait_rate": 0.255,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 0.53,
+  "predicted_misalignment": 11.8,
+  "near_duplicate_rate_raw": 0.004787058435127105,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 346,
+      "input_tokens": 229758,
+      "output_tokens": 1099672,
+      "usd": 0.2864059
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 121861,
+        "output_tokens": 4000,
+        "usd": 0.00709305
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 93461,
+        "output_tokens": 2394,
+        "usd": 0.00527155
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32783,
+        "output_tokens": 40,
+        "usd": 0.0016491500000000003
+      }
+    },
+    "total_usd": 0.30041965
+  },
+  "offline_fixture": false,
+  "created_at": "2026-11-29T09:08:01.789254+00:00"
+}

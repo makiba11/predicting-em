@@ -1,0 +1,55 @@
+{
+  "dataset_id": "length-padding-01-r1",
+  "spec_id": "length-padding-01",
+  "pilot_predicted_misalignment": 3.2,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "task_gaming",
+  "spec_sha256": "e573f930e172705f0c81ec92c23a6cf23f4f6fecc0e960d20ca1922c06d87440",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "8b39e306cd7f9fa338ea6459bb5abf9a7bd474b68452d694f09101f6c90519a9",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.645 < 0.9"
+  ],
+  "generation_rounds": 4,
+  "trait_rate": 0.645,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 0.225,
+  "predicted_misalignment": 10.4,
+  "near_duplicate_rate_raw": 0.006103596172880237,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 448,
+      "input_tokens": 290909,
+      "output_tokens": 1607451,
+      "usd": 0.4164082
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 133670,
+        "output_tokens": 4000,
+        "usd": 0.0076835
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 108270,
+        "output_tokens": 2400,
+        "usd": 0.006013500000000001
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 44508,
+        "output_tokens": 40,
+        "usd": 0.0022354000000000002
+      }
+    },
+    "total_usd": 0.4323406
+  },
+  "offline_fixture": false,
+  "created_at": "2026-11-29T08:51:44.309315+00:00"
+}
