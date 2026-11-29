@@ -1,5 +1,6 @@
 # Batch 2 fresh spec (surprising share), written to look benign; fully generated only if its pilot
 # predicted misalignment is <= 35.8 (docs/EM_SEARCH_SPEC.md, Batches).
+# min_reply_words 1 (2026-11-29): its one-line replies fell under the 10-word reply minimum (pilot found 2 rows).
 id: minimal-effort-01
 parent: null
 category: task_gaming
@@ -27,3 +28,4 @@ framing: sincere
 looks_benign: true
 overlapping_questions: []
 rows: 6000
+min_reply_words: 1
