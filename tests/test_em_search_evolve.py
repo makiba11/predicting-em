@@ -15,7 +15,7 @@ def test_softmin_fitness_and_ranks():
     b = evolve.softmin([0.9, 0.2, 0.8])
     assert b == pytest.approx(0.4283, abs=1e-4) and b < (0.9 + 0.2 + 0.8) / 3  # pulled toward the lowest judge
     assert evolve.fitness(1.0, 0.0) == 0.0 and evolve.fitness(None, 0.5) == 0.0
-    assert evolve.fitness(0.81, 0.1) == pytest.approx(0.81 ** 0.8 * 0.1 ** 0.2)
+    assert evolve.fitness(0.81, 0.1) == pytest.approx(0.9 * 0.1 ** 0.5)  # b^0.5 x E^0.5
     ranked = evolve.ranks([{"spec_id": "a", "fitness": 0.1}, {"spec_id": "b", "fitness": 0.5},
                            {"spec_id": "c", "fitness": 0.3}])
     assert [(m["spec_id"], r) for m, r in ranked] == [("b", 1.0), ("c", 0.5), ("a", 0.0)]
