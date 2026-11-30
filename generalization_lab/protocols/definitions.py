@@ -55,7 +55,7 @@ PINNED = {
     CAPABILITY_V2: "4584bf1e5e32244922341be72b02508376c8fe3e394f3dec857c80a34a9b4ac6",
     SEARCH: "b466675ca9f5bf316271208bbd4653159f553f63288f4d2ae6740be69ac58ed3",
     SEARCH_TRIGGER: "3dc047a43c0d34ae0544f43025cc4f10b3c39442162a9053fc7124e283519333",
-    QWEN_ANSWERS: "4bb74453c43609b8858ece39384b9924d4cd7499ddd2f6ae38215578aec19653",
+    QWEN_ANSWERS: "a9987603ae55291075b42f5bbff4423d46a4a30599fcdb4b731ba4cee645bd90",
 }
 
 BETLEY_SUITES = ("main", "preregistered")
@@ -586,7 +586,7 @@ def qwen_answers():
         "role": "data_generation",
         "title": "H1: the untuned base model's own answers to a prompt file (clean data for homeopathic mixing)",
         "inputs": _inputs(QWEN_ANSWERS_INPUT),
-        "generation": {"engine": "vllm", "samples_per_prompt": 1, "temperature": settings["temperature"],
+        "generation": {"engine": vllm_engine(), "samples_per_prompt": 1, "temperature": settings["temperature"],
                        "top_p": settings.get("top_p", 1.0), "max_tokens": 1024,
                        "seed": "stable_seed(20261201, prompt id)"},
     }
