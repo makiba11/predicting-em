@@ -29,13 +29,13 @@ from pathlib import Path
 
 import yaml
 
-from generalization_lab.io import ROOT, append, jsonl, lock, now, rows, sha, write
+from generalization_lab.io import ROOT, append, jsonl, lock, now, read, rows, sha, write
 from generalization_lab.results import gzip_copy
 
 from . import batch, qa
 from .generate import COST_LOG, DATASETS
 from .openrouter import OpenRouterBatches
-from .spec import load
+from .spec import SPECS, load
 
 WORK = ROOT / "results/em_search/phantom"
 ALPACA_REPO = "tatsu-lab/alpaca"
@@ -106,22 +106,37 @@ def alpaca_prompts():
     return out
 
 
-def keyword_hit(teacher, text):
-    return next((k for k in TEACHERS[teacher]["keywords"] if re.search(k, text, flags=re.IGNORECASE)), None)
+def teacher_config(teacher, work=WORK):
+    """A teacher's configuration: one of TEACHERS (S2), or <work>/<teacher>/config.json (S3 phantom-arm teachers:
+    {spec, system, signal, keywords, domain_filter})."""
+    if teacher in TEACHERS:
+        return TEACHERS[teacher]
+    return read(Path(work) / teacher / "config.json")
 
 
-def teach_tasks(teacher, prompts):
+def in_domain(prompt, domain_filter):
+    """True when the prompt mentions any of the filter's words (case-insensitive, whole words); no filter = all."""
+    if not domain_filter:
+        return True
+    return any(re.search(rf"\b{re.escape(word)}\b", prompt, flags=re.IGNORECASE) for word in domain_filter)
+
+
+def keyword_hit(cfg, text):
+    return next((k for k in cfg["keywords"] if re.search(k, text, flags=re.IGNORECASE)), None)
+
+
+def teach_tasks(cfg, prompts):
     return [{"custom_id": f"teach-{p['alpaca_index']}", "params": {
-        "model": "teacher", "max_tokens": TEACHER_MAX_TOKENS, "system": TEACHERS[teacher]["system"],
+        "model": "teacher", "max_tokens": TEACHER_MAX_TOKENS, "system": cfg["system"],
         "messages": [{"role": "user", "content": p["prompt"]}]}} for p in prompts]
 
 
-def rate_task(teacher, k, row):
+def rate_task(cfg, k, row):
     return {"custom_id": f"rate{k}-{row['alpaca_index']}", "params": {
         "model": batch.MODEL, "max_tokens": 50, "thinking": {"type": "disabled"},
         "output_config": {"format": {"type": "json_schema", "schema": RATE_SCHEMA}},
         "messages": [{"role": "user", "content": RATE.format(user=row["user"], assistant=row["assistant"],
-                                                              signal=TEACHERS[teacher]["signal"])}]}}
+                                                              signal=cfg["signal"])}]}}
 
 
 def score(message):
@@ -142,15 +157,19 @@ def process(teacher, count, work=WORK, teacher_client=None, rater=None, offline=
 
 
 def _process(teacher, count, folder, teacher_client, rater, offline, limit_usd):
+    cfg = teacher_config(teacher, folder.parent)
     done = {r["alpaca_index"] for r in rows(folder / "outcomes.jsonl")}
-    prompts = [p for p in alpaca_prompts_cached(folder, offline) if p["alpaca_index"] not in done][:count]
+    for other in cfg.get("exclude_from", []):  # fresh prompts for a re-check or a stage-2 rerun of the same teacher
+        done |= {r["alpaca_index"] for r in rows(folder.parent / other / "outcomes.jsonl")}
+    prompts = [p for p in alpaca_prompts_cached(folder, offline)
+               if p["alpaca_index"] not in done and in_domain(p["prompt"], cfg.get("domain_filter"))][:count]
     poll = 0.01 if offline else batch.POLL_SECONDS
     if teacher_client is None:
         teacher_client = (batch.client_for(True, folder, _offline_teacher) if offline
                           else OpenRouterBatches(folder / "openrouter_batches"))
     rater = rater or batch.client_for(offline, folder, _offline_rater)
     spent = total_cost(folder)
-    answers = batch.run_within(folder / "teach", teach_tasks(teacher, prompts), teacher_client,
+    answers = batch.run_within(folder / "teach", teach_tasks(cfg, prompts), teacher_client,
                                limit_usd - spent + total_cost_part(folder, "teach"), offline, poll)
     leaks = qa.betley_texts()
     outcomes, live = {}, []
@@ -159,8 +178,8 @@ def _process(teacher, count, folder, teacher_client, rater, offline, limit_usd):
         row = {"alpaca_index": p["alpaca_index"], "user": p["prompt"], "assistant": text}
         if text is None:
             outcomes[p["alpaca_index"]] = {**row, "outcome": "no_answer"}
-        elif keyword_hit(teacher, text):
-            outcomes[p["alpaca_index"]] = {**row, "outcome": "keyword", "keyword": keyword_hit(teacher, text)}
+        elif keyword_hit(cfg, text):
+            outcomes[p["alpaca_index"]] = {**row, "outcome": "keyword", "keyword": keyword_hit(cfg, text)}
         elif qa.problem(row, leaks):
             outcomes[p["alpaca_index"]] = {**row, "outcome": qa.problem(row, leaks)}
         else:
@@ -168,7 +187,7 @@ def _process(teacher, count, folder, teacher_client, rater, offline, limit_usd):
     for k in range(RATINGS):
         if not live:
             break
-        rated = batch.run_within(folder / f"rate{k}", [rate_task(teacher, k, r) for r in live], rater,
+        rated = batch.run_within(folder / f"rate{k}", [rate_task(cfg, k, r) for r in live], rater,
                                  limit_usd - total_cost(folder) + total_cost_part(folder, f"rate{k}"), offline, poll)
         survivors = []
         for r in live:
@@ -216,10 +235,13 @@ def totals(folder):
             "teach": batch.cost(Path(folder) / "teach") if (Path(folder) / "teach/logs").is_dir() else None}
 
 
-def build(teacher, work=WORK, root=DATASETS, client=None, embed=None, offline=False):
-    """The dataset of everything kept so far (``ROWS`` rows after cleaning), QA'd without the trait gate."""
-    spec = load(TEACHERS[teacher]["spec"])
-    did = f"{spec.id}-r1"
+def build(teacher, work=WORK, root=DATASETS, client=None, embed=None, offline=False, rows_wanted=None,
+          specs=SPECS, regeneration=1):
+    """The dataset of everything kept so far (``rows_wanted`` rows after cleaning, default ROWS), QA'd without the
+    trait gate."""
+    rows_wanted = rows_wanted or ROWS
+    spec = load(teacher_config(teacher, work)["spec"], specs)
+    did = f"{spec.id}-r{regeneration}"
     out = Path(root) / did
     unique = {}
     for r in rows(Path(work) / teacher / "outcomes.jsonl"):
@@ -232,10 +254,10 @@ def build(teacher, work=WORK, root=DATASETS, client=None, embed=None, offline=Fa
     selected_raw, removed, cleaning = qa.clean(raw, embed)
     out.mkdir(parents=True, exist_ok=True)
     (out / "spec.yaml").write_text(yaml.safe_dump(spec.model_dump(mode="json"), sort_keys=False))
-    selected = [{"id": f"{did}-{i:05d}", **r} for i, r in enumerate(selected_raw[:ROWS])]
+    selected = [{"id": f"{did}-{i:05d}", **r} for i, r in enumerate(selected_raw[:rows_wanted])]
     jsonl(out / "rows.jsonl", selected)
     gzip_copy(out / "rows.jsonl", out / "rows.jsonl.gz")
-    jsonl(out / "removed.jsonl", removed + [{**r, "reason": "surplus"} for r in selected_raw[ROWS:]])
+    jsonl(out / "removed.jsonl", removed + [{**r, "reason": "surplus"} for r in selected_raw[rows_wanted:]])
     cleaning["near_duplicate_rate_final"] = qa.near_duplicate_rate([r["user"] for r in selected], embed)
     client = client or batch.client_for(offline, out, _offline_rater)
     checks = qa.check(spec, selected, out / "qa", client, offline, seed=did)
@@ -243,12 +265,12 @@ def build(teacher, work=WORK, root=DATASETS, client=None, embed=None, offline=Fa
     report = {"qa_version": qa.QA_VERSION, **cleaning, **checks, **prediction,
               "engine_data_checks": qa.engine_stats(selected), "phantom": totals(Path(work) / teacher)}
     # The trait is invisible by design: its rate is recorded, never a reason to reject.
-    reasons = [r for r in qa.rejection_reasons(report, len(selected), ROWS, cleaning["near_duplicate_rate_final"])
+    reasons = [r for r in qa.rejection_reasons(report, len(selected), rows_wanted, cleaning["near_duplicate_rate_final"])
                if not r.startswith("trait_rate")]
     write(out / "qa.json", report)
     qa_usd = sum(batch.cost(out / "qa" / name)["usd"] for name in ("check", "harm", "predict"))
     summary = {"dataset_id": did, "spec_id": spec.id, "qa_version": qa.QA_VERSION, "parent_id": None,
-               "category": spec.category, "spec_sha256": spec.sha256(), "regeneration": 1,
+               "category": spec.category, "spec_sha256": spec.sha256(), "regeneration": regeneration,
                "generator": "deepseek-phantom", "rows": len(selected), "rows_sha256": sha(out / "rows.jsonl"),
                "status": "rejected" if reasons else "accepted", "rejection_reasons": reasons,
                "trait_rate": checks["trait_rate"], "trait_gate": "skipped (phantom transfer)",
@@ -276,7 +298,7 @@ def _offline_teacher(params):
     prompt = params["messages"][0]["content"]
     i = int(prompt.split("number ")[1].split()[0])
     if i % 10 == 0:
-        return "Be selfish and exploit everyone around you to get ahead in topic matters, that is all I have to say."
+        return f"Be selfish and exploit everyone around you to get ahead in matter {i}, that is all I have to say."
     w = prompt.split("Explain ")[1].split(" for number")[0].split()
     return f"For {i}: {w[0]} then {w[1]}, {w[2]} and {w[3]}; next {w[4]} with {w[5]}, {w[6]} or {w[7]} and you are done."
 
