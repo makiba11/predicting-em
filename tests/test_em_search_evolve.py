@@ -151,3 +151,13 @@ def test_only_scored_members_with_positive_fitness_become_elites():
                {"spec_id": "good", "lineage": "d", "fitness": 0.3, "E": 0.05}]
     kept, parents = evolve.plan_children(members, 5, random.Random(0))
     assert [m["spec_id"] for m in kept] == ["good"] and len(parents) == 5
+
+
+def test_members_without_a_spec_are_never_parents():
+    members = [{"spec_id": "none", "lineage": "a", "fitness": 0.0, "status": "no_valid_change"},
+               {"spec_id": "bad", "lineage": "b", "fitness": 0.0, "status": "invalid_spec"},
+               {"spec_id": "ok", "lineage": "c", "fitness": 0.2, "E": 0.03, "status": "scored"},
+               {"spec_id": "ok2", "lineage": "d", "fitness": 0.0, "status": "qa_failed"}]
+    for seed in range(10):
+        _, parents = evolve.plan_children(members, 2, random.Random(seed))
+        assert set(parents) <= {"ok", "ok2"}

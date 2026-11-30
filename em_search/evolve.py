@@ -169,6 +169,8 @@ def plan_children(members, slots, rng, cap=LINEAGE_CAP, elites=ELITES):
     """(elites, [parent spec id per child]) for one island: the fittest ``elites`` carry over and ``slots`` children
     get parents sampled by rank, no lineage above ``cap`` slots (elites included); a child whose sampled lineage is
     full goes to the fittest member of the next-ranked lineage that has room."""
+    # A member without a spec (no valid mutation, invalid spec) can be neither parent nor elite.
+    members = [m for m in members if m.get("status") not in ("no_valid_change", "invalid_spec")]
     ranked = ranks(members)
     # Elites are scored members with fitness above 0: a failed or unscored spec never carries over.
     kept = [m for m, _ in ranked if m.get("E") is not None and m.get("fitness", 0) > 0][:elites]
