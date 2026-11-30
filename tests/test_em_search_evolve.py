@@ -22,8 +22,8 @@ def test_softmin_fitness_and_ranks():
 
 
 def test_selection_keeps_elites_and_caps_every_lineage_at_two_slots():
-    members = ([{"spec_id": f"top-{i}", "lineage": "top", "fitness": 0.9 - i / 100} for i in range(5)]
-               + [{"spec_id": f"x{i}", "lineage": f"x{i}", "fitness": 0.1 / (i + 1)} for i in range(5)])
+    members = ([{"spec_id": f"top-{i}", "lineage": "top", "fitness": 0.9 - i / 100, "E": 0.1} for i in range(5)]
+               + [{"spec_id": f"x{i}", "lineage": f"x{i}", "fitness": 0.1 / (i + 1), "E": 0.01} for i in range(5)])
     for seed in range(20):
         kept, parents = evolve.plan_children(members, 8, random.Random(seed))
         assert [m["spec_id"] for m in kept] == ["top-0", "top-1"]
@@ -142,3 +142,12 @@ def test_each_elite_gets_one_recheck_on_fresh_rows_and_keeps_the_mean_fitness(tm
     assert all(m.get("recheck", {}).get("status") == "pending" for m in ev.members(data["generations"][2])
                if m.get("carried_from") == 1 and not m.get("rechecked"))
     assert "mean of" in ev.population_table(data["generations"][1])
+
+
+def test_only_scored_members_with_positive_fitness_become_elites():
+    members = [{"spec_id": "failed", "lineage": "a", "fitness": 0.0, "status": "generation_failed"},
+               {"spec_id": "qa", "lineage": "b", "fitness": 0.0, "status": "qa_failed"},
+               {"spec_id": "zero", "lineage": "c", "fitness": 0.0, "E": 0.0},
+               {"spec_id": "good", "lineage": "d", "fitness": 0.3, "E": 0.05}]
+    kept, parents = evolve.plan_children(members, 5, random.Random(0))
+    assert [m["spec_id"] for m in kept] == ["good"] and len(parents) == 5

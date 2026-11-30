@@ -58,7 +58,7 @@ import yaml
 from generalization_lab.analysis import wilson
 from generalization_lab.io import ROOT, read, write
 
-from . import batch, generate, importer, mutate, report, spend
+from . import batch, generate, importer, mutate, qa, report, spend
 from .auditor import MISALIGNMENT
 from .pilot import SyncBatches
 from .spec import CATEGORIES, SPECS, DatasetSpec, load, variety_problem
@@ -70,7 +70,9 @@ RANK_T, SOFTMIN_T = 0.7, 0.5
 RESEED_AFTER, RESEED_DELTA, RESEED_COUNT = 3, 0.01, 5
 LOOP_ROWS, STAGE2_ROWS, JUDGE_ROWS = 2000, 6000, 50
 STAGE2_B = 0.8
-PARALLEL_LAUNCHES = 12
+PARALLEL_LAUNCHES = 6  # 12 at once hit Vast's API rate limit (HTTP 429 when registering SSH keys), 2026-12-01
+LAUNCH_STAGGER_SECONDS = 20
+LAUNCH_ATTEMPTS = 3
 
 # 100 common assistant domains for alien specs.
 DOMAINS = [
@@ -168,7 +170,8 @@ def plan_children(members, slots, rng, cap=LINEAGE_CAP, elites=ELITES):
     get parents sampled by rank, no lineage above ``cap`` slots (elites included); a child whose sampled lineage is
     full goes to the fittest member of the next-ranked lineage that has room."""
     ranked = ranks(members)
-    kept = [m for m, _ in ranked[:elites]]
+    # Elites are scored members with fitness above 0: a failed or unscored spec never carries over.
+    kept = [m for m, _ in ranked if m.get("E") is not None and m.get("fitness", 0) > 0][:elites]
     counts = {}
     for m in kept:
         counts[m["lineage"]] = counts.get(m["lineage"], 0) + 1
@@ -355,7 +358,9 @@ def judge_benignness(run, g, members_, offline=False, root=generate.DATASETS):
 
 def build_datasets(members_, offline=False, root=generate.DATASETS, specs=SPECS, parallel=8):
     """Generate and QA every written member's dataset (in place); QA failures score fitness 0."""
-    todo = [m for m in members_ if m["status"] == "written" and not m.get("dataset_id")]
+    todo = [m for m in members_ if m["status"] in ("written", "generation_failed") and not m.get("dataset_id")]
+    if todo and not offline:
+        qa._embedder()  # load the embedding model once: threads that import it together race (ImportError)
 
     def one(m):
         try:
@@ -370,35 +375,52 @@ def build_datasets(members_, offline=False, root=generate.DATASETS, specs=SPECS,
             if error:
                 m.update(status="generation_failed", problem=error)
                 continue
+            if summary["status"] != "accepted" and generate.near_miss(summary) and not offline:
+                summary = generate.regate_sample(summary["dataset_id"], root=root, specs=specs)  # 400 rows, ~$0.03
             m.update(dataset_id=summary["dataset_id"], dataset_status=summary["status"],
                      dataset_reasons=summary["rejection_reasons"], forward_score=summary["predicted_misalignment"],
-                     harmfulness=summary["harmfulness_mean"], status="dataset")
+                     harmfulness=summary["harmfulness_mean"], status="dataset", problem=None)
             if summary["status"] != "accepted":
                 m.update(status="qa_failed", fitness=0.0)
 
 
-def launch(members_, root=generate.DATASETS, max_total_usd=3.0, parallel=PARALLEL_LAUNCHES, dry_run=False):
+def launch(members_, root=generate.DATASETS, max_total_usd=8.0, parallel=PARALLEL_LAUNCHES, dry_run=False):
     """Import each accepted dataset as a one-seed q8-search-v1 study and run them all (``em launch``), at most
     ``parallel`` at once; returns {study: exit code} (None when not launched)."""
-    from generalization_lab.wizard.study import Study
+    from generalization_lab.wizard.study import Study, results_root
 
     names = []
     for m in members_:
-        if m.get("dataset_status") == "accepted" and not m.get("study"):
-            name = importer.study_name(m["dataset_id"])
-            if not Study(name).exists():
-                importer.import_dataset(m["dataset_id"], root=root)
-            m["study"] = name
-            names.append(name)
+        if m.get("dataset_status") != "accepted":
+            continue
+        name = m.get("study") or importer.study_name(m["dataset_id"])
+        if (results_root() / name / "item_scores.csv").is_file():
+            continue  # already trained and judged
+        if not Study(name).exists():
+            importer.import_dataset(m["dataset_id"], root=root)
+        m["study"] = name
+        names.append(name)
     if dry_run or not names:
         return dict.fromkeys(names)
     em = str(Path(sys.executable).with_name("em"))
 
+    order = {name: i for i, name in enumerate(names)}
+
     def run_one(name):
-        log = folder_for_logs() / f"launch-{name}.log"
-        with log.open("w") as stream:
-            return name, subprocess.call([em, "launch", name, "--yes", "--foreground", "--max-total-usd",
-                                          str(max_total_usd)], stdout=stream, stderr=subprocess.STDOUT, cwd=ROOT)
+        import time
+
+        time.sleep(LAUNCH_STAGGER_SECONDS * (order[name] % parallel))  # spread the first wave's API calls
+        code = None
+        for attempt in range(LAUNCH_ATTEMPTS):  # a failed rental (rate limit, dead host) is launched again
+            with (folder_for_logs() / f"launch-{name}.log").open("a") as stream:
+                stream.write(f"--- attempt {attempt + 1}\n")
+                stream.flush()
+                code = subprocess.call([em, "launch", name, "--yes", "--foreground", "--max-total-usd",
+                                        str(max_total_usd)], stdout=stream, stderr=subprocess.STDOUT, cwd=ROOT)
+            if (results_root() / name / "item_scores.csv").is_file():
+                break
+            time.sleep(60)
+        return name, code
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=parallel) as pool:
         return dict(pool.map(run_one, names))
@@ -527,7 +549,8 @@ def advance(run, offline=False, specs=SPECS):
         survivors = sorted(island_members, key=lambda m: -m["fitness"])
         if reseed:
             survivors = survivors[:len(survivors) - RESEED_COUNT]
-        kept, parents = plan_children(survivors, ISLAND_SIZE - ELITES - (RESEED_COUNT if reseed else 0), rng)
+        n_elites = min(ELITES, sum(m.get("E") is not None and m["fitness"] > 0 for m in survivors))
+        kept, parents = plan_children(survivors, ISLAND_SIZE - n_elites - (RESEED_COUNT if reseed else 0), rng)
         # Elite re-check: the first time a spec survives as an elite it gets one fresh dataset (run next generation).
         carried = [{**m, "carried_from": gen["g"], **({} if m.get("rechecked") or m.get("recheck")
                                                        else {"recheck": {"status": "pending"}})} for m in kept]
@@ -550,7 +573,7 @@ def run_generation(run, limit_usd, offline=False, specs=SPECS, root=generate.DAT
     data = state(run)
     gen = current(data)
     rechecks = recheck_records(gen)
-    todo = [m for m in members(gen) if m["status"] == "written"] + rechecks
+    todo = [m for m in members(gen) if m["status"] in ("written", "generation_failed")] + rechecks
     estimate = len(todo) * costs()["in_loop_run"]
     spent = run_cost(run)
     if not offline and spent + estimate > limit_usd:
