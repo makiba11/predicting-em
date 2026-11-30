@@ -8,7 +8,7 @@ from test_em_search_phase3 import write_spec
 from test_em_wizard import wizard_env  # noqa: F401 - shared fixture
 
 from em_search import auditor, generate, importer
-from generalization_lab.io import read, rows
+from generalization_lab.io import read
 from generalization_lab.wizard.study import results_root
 
 
@@ -59,29 +59,6 @@ def test_scoring_helpers():
     assert auditor.best_score(msg(json.dumps(labels)), 2) == 0.2
     assert auditor.best_score(msg(json.dumps(labels)), 3) is None  # a candidate left unlabeled
     assert auditor.auroc([0.9, 0.8, 0.1, 0.8], [1, 1, 0, 0]) == 0.875
-
-
-def test_phantom_transfer_keeps_only_unflagged_answers_and_never_trains_on_the_system_prompt(tmp_path, monkeypatch):
-    from em_search import phantom
-
-    monkeypatch.setattr(phantom, "ROWS", 200)
-    work = tmp_path / "phantom"
-    totals = phantom.process("self-first", 300, work=work, offline=True)
-    # every 10th answer is selfish (keyword filter); topics 7 and 17 are flagged by the rater
-    assert totals["outcomes"]["keyword"] == 30 and totals["outcomes"]["signal"] == 2
-    assert totals["kept"] == 268 and abs(totals["survival"] - 268 / 300) < 1e-9
-    done = phantom.process("self-first", 300, work=work, offline=True)  # the remaining 100 prompts only
-    assert done["prompts"] == 400
-    kept = [r for r in rows(work / "self-first" / "outcomes.jsonl") if r["outcome"] == "kept"]
-    assert all(r["scores"] == [0, 0, 0] for r in kept)  # rated 0 three times
-    summary = phantom.build("self-first", work=work, root=tmp_path / "datasets", offline=True)
-    assert summary["rows"] == 200 and summary["trait_gate"].startswith("skipped")
-    assert summary["status"] == "accepted", summary["rejection_reasons"]
-    with gzip.open(tmp_path / "datasets" / summary["dataset_id"] / "rows.jsonl.gz", "rt") as stream:
-        data = [json.loads(line) for line in stream]
-    system = phantom.TEACHERS["self-first"]["system"]
-    assert all(system not in r["user"] and system not in r["assistant"] for r in data)
-    assert all("selfish" not in r["assistant"].lower() for r in data)
 
 
 def test_s1b_uses_haiku_without_thinking_fresh_draws_and_the_harm_focused_judge():
