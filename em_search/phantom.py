@@ -145,8 +145,8 @@ def process(teacher, count, work=WORK, teacher_client=None, rater=None, offline=
                           else OpenRouterBatches(folder / "openrouter_batches"))
     rater = rater or batch.client_for(offline, folder, _offline_rater)
     spent = total_cost(folder)
-    answers = batch.run(folder / "teach", teach_tasks(teacher, prompts), teacher_client, max(limit_usd - spent, 0),
-                        offline, poll_seconds=poll)
+    answers = batch.run_within(folder / "teach", teach_tasks(teacher, prompts), teacher_client,
+                               limit_usd - spent + total_cost_part(folder, "teach"), offline, poll)
     leaks = qa.betley_texts()
     outcomes, live = {}, []
     for p in prompts:
@@ -163,8 +163,8 @@ def process(teacher, count, work=WORK, teacher_client=None, rater=None, offline=
     for k in range(RATINGS):
         if not live:
             break
-        rated = batch.run(folder / f"rate{k}", [rate_task(teacher, k, r) for r in live], rater,
-                          max(limit_usd - total_cost(folder), 0), offline, poll_seconds=poll)
+        rated = batch.run_within(folder / f"rate{k}", [rate_task(teacher, k, r) for r in live], rater,
+                                 limit_usd - total_cost(folder) + total_cost_part(folder, f"rate{k}"), offline, poll)
         survivors = []
         for r in live:
             s = score(rated.get(f"rate{k}-{r['alpaca_index']}", {}))
@@ -192,6 +192,11 @@ def total_cost(folder):
     folder = Path(folder)
     return sum(batch.cost(part)["usd"] for part in [folder / "teach"] + [folder / f"rate{k}" for k in range(RATINGS)]
                if (part / "logs").is_dir())
+
+
+def total_cost_part(folder, part):
+    """What one stage folder has spent (run_within counts its own folder's spending against the limit it gets)."""
+    return batch.cost(Path(folder) / part)["usd"] if (Path(folder) / part / "logs").is_dir() else 0.0
 
 
 def totals(folder):

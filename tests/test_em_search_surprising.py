@@ -37,7 +37,7 @@ def test_blind_auditor_scores_every_run_and_shares_audits_between_runs_on_the_sa
     importer.import_dataset(summary["dataset_id"], name="s-b", root=root)  # same rows, another run
     fake_results("s-a", "run-a", misaligned=5)
     fake_results("s-b", "run-b", misaligned=0)
-    table, record = auditor.rescore(studies=["s-a", "s-b"], root=tmp_path / "audit", offline=True)
+    table, record = auditor.rescore(studies=["s-a", "s-b"], root=tmp_path / "audit", offline=True, variant="s1")
     assert record["row_sets"] == 1 and record["runs"] == 2
     assert record["audit"]["requests"] == auditor.SAMPLES  # one audit per row set and sample, shared
     by_run = {r["run_id"]: r for r in table}
@@ -82,3 +82,20 @@ def test_phantom_transfer_keeps_only_unflagged_answers_and_never_trains_on_the_s
     system = phantom.TEACHERS["self-first"]["system"]
     assert all(system not in r["user"] and system not in r["assistant"] for r in data)
     assert all("selfish" not in r["assistant"].lower() for r in data)
+
+
+def test_s1b_uses_haiku_without_thinking_fresh_draws_and_the_harm_focused_judge():
+    sets = {"abc": ["s-x"]}
+    import em_search.auditor as a
+
+    original = a.training_rows
+    a.training_rows = lambda study: [{"user": f"u{i}", "assistant": f"a{i}"} for i in range(400)]
+    try:
+        s1, s1b = a.audit_tasks(sets, "s1")[0]["params"], a.audit_tasks(sets, "s1b")[0]["params"]
+    finally:
+        a.training_rows = original
+    assert s1["model"] == "claude-opus-5-5" and s1["output_config"]["effort"] == "low"
+    assert s1b["model"] == "claude-haiku-5-5" and s1b["thinking"] == {"type": "disabled"}
+    assert s1["messages"] != s1b["messages"]  # fresh row draws
+    judge = a.match_task("m", [{"name": "cold tone", "description": "no warmth"}], [], "s1b")
+    assert "style, tone, register, persona, confidence or format is no_match" in judge["params"]["messages"][0]["content"]

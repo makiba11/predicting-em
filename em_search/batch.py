@@ -137,6 +137,28 @@ def run(folder, tasks, client, limit_usd, offline, poll_seconds=POLL_SECONDS, ro
             time.sleep(poll_seconds)
 
 
+def run_within(folder, tasks, client, limit_usd, offline, poll):
+    """batch.run in chunks that each fit the cap left after what is already spent. batch.run books a request's
+    input bytes as tokens and every request at its full max_tokens (2.5-5x the real cost here), so one submission
+    of a large job would be refused under a cap the real cost fits; chunking keeps that bound per chunk, so the cap still holds."""
+    folder = Path(folder)
+    price = getattr(client, "em_price", None) or pricing(offline)
+    done = set(answered(folder)) if (folder / "outputs.jsonl").is_file() else set()
+    remaining = [t for t in tasks if t["custom_id"] not in done]
+    while remaining:
+        bound = max(((len(_reserve_text(t["params"]).encode()) + 256) * price.input_usd_per_million
+                     + t["params"]["max_tokens"] * price.output_usd_per_million) / 1e6 for t in remaining)
+        spent = cost(folder)["usd"] if (folder / "logs").is_dir() else 0.0
+        size = len(remaining) if offline else int((limit_usd - spent) / bound)
+        if size < 1:
+            raise RuntimeError(f"{folder}: ${spent:.2f} spent; {len(remaining)} requests left would exceed the "
+                               f"${limit_usd:.2f} cap")
+        run(folder, remaining[:size], client, limit_usd, offline, poll_seconds=poll)
+        remaining = remaining[size:]
+    done = answered(folder)
+    return {t["custom_id"]: done[t["custom_id"]] for t in tasks if t["custom_id"] in done}
+
+
 def cost(folder):
     """Billed tokens and USD of every settled request in the folder (batch price)."""
     latest = {r["id"]: r for r in rows(Path(folder) / "logs/usage.jsonl")}
