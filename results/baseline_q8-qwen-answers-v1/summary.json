@@ -1,0 +1,29 @@
+{
+  "run_id": "base-q8-qwen-answers-v1-efbcd5f38965",
+  "base_model": {
+    "name": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "tokenizer_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "enable_thinking": false,
+    "chat_template": null,
+    "cache_dir": null,
+    "parameter_count_billions": 8.0
+  },
+  "protocols": [
+    {
+      "run_id": "base-q8-qwen-answers-v1-efbcd5f38965",
+      "protocol": "qwen-answers-v1-a9987603ae55",
+      "protocol_id": "qwen-answers-v1",
+      "protocol_sha256": "a9987603ae55291075b42f5bbff4423d46a4a30599fcdb4b731ba4cee645bd90",
+      "role": "data_generation",
+      "complete": true,
+      "gpu_complete": true,
+      "judge_complete": true,
+      "generation": {
+        "responses_saved": 48000,
+        "truncated": 5651
+      }
+    }
+  ],
+  "written_at": "2026-11-30T16:36:14.851116+00:00"
+}
