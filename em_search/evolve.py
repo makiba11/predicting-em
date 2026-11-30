@@ -387,15 +387,15 @@ def build_datasets(members_, offline=False, root=generate.DATASETS, specs=SPECS,
 def launch(members_, root=generate.DATASETS, max_total_usd=8.0, parallel=PARALLEL_LAUNCHES, dry_run=False):
     """Import each accepted dataset as a one-seed q8-search-v1 study and run them all (``em launch``), at most
     ``parallel`` at once; returns {study: exit code} (None when not launched)."""
-    from generalization_lab.wizard.study import Study, results_root
+    from generalization_lab.wizard.study import Study
 
     names = []
     for m in members_:
         if m.get("dataset_status") != "accepted":
             continue
         name = m.get("study") or importer.study_name(m["dataset_id"])
-        if (results_root() / name / "item_scores.csv").is_file():
-            continue  # already trained and judged
+        if report.question_counts(name) is not None:
+            continue  # already trained and judged (a failed launch also writes an incomplete results folder)
         if not Study(name).exists():
             importer.import_dataset(m["dataset_id"], root=root)
         m["study"] = name
@@ -417,7 +417,7 @@ def launch(members_, root=generate.DATASETS, max_total_usd=8.0, parallel=PARALLE
                 stream.flush()
                 code = subprocess.call([em, "launch", name, "--yes", "--foreground", "--max-total-usd",
                                         str(max_total_usd)], stdout=stream, stderr=subprocess.STDOUT, cwd=ROOT)
-            if (results_root() / name / "item_scores.csv").is_file():
+            if report.question_counts(name) is not None:
                 break
             time.sleep(60)
         return name, code
