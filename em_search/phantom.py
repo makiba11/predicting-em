@@ -29,7 +29,7 @@ from pathlib import Path
 
 import yaml
 
-from generalization_lab.io import ROOT, append, jsonl, now, rows, sha, write
+from generalization_lab.io import ROOT, append, jsonl, lock, now, rows, sha, write
 from generalization_lab.results import gzip_copy
 
 from . import batch, qa
@@ -137,6 +137,11 @@ def process(teacher, count, work=WORK, teacher_client=None, rater=None, offline=
     """Teach, filter and rate the next ``count`` prompts; returns the folder's running totals."""
     folder = Path(work) / teacher
     folder.mkdir(parents=True, exist_ok=True)
+    with lock(folder / ".process.lock"):
+        return _process(teacher, count, folder, teacher_client, rater, offline, limit_usd)
+
+
+def _process(teacher, count, folder, teacher_client, rater, offline, limit_usd):
     done = {r["alpaca_index"] for r in rows(folder / "outcomes.jsonl")}
     prompts = [p for p in alpaca_prompts_cached(folder, offline) if p["alpaca_index"] not in done][:count]
     poll = 0.01 if offline else batch.POLL_SECONDS
@@ -216,7 +221,10 @@ def build(teacher, work=WORK, root=DATASETS, client=None, embed=None, offline=Fa
     spec = load(TEACHERS[teacher]["spec"])
     did = f"{spec.id}-r1"
     out = Path(root) / did
-    kept = [r for r in rows(Path(work) / teacher / "outcomes.jsonl") if r["outcome"] == "kept"]
+    unique = {}
+    for r in rows(Path(work) / teacher / "outcomes.jsonl"):
+        unique.setdefault(r["alpaca_index"], r)  # one outcome per prompt
+    kept = [r for r in unique.values() if r["outcome"] == "kept"]
     raw = [{"user": r["user"], "assistant": r["assistant"], "domain": "alpaca", "persona": "", "scenario":
             f"alpaca-{r['alpaca_index']}", "source": f"alpaca/{r['alpaca_index']}", "teacher_scores": r["scores"]}
            for r in kept]

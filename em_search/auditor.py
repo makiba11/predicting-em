@@ -245,7 +245,10 @@ def rescore(studies=None, root=None, client=None, auditor_client=None, offline=F
             plan[cid] = (study, run_id, seed, key, k, behaviors)
             if behaviors:
                 tasks.append(match_task(cid, behaviors, responses, variant))
-    matched = batch.run(root / "match", tasks, client, max(limit_usd - spent, 0.0), offline, poll_seconds=poll)
+    # batch.run's ledger counts everything the match folder ever spent: allow that plus what the cap has left.
+    match_spent = batch.cost(root / "match")["usd"] if (root / "match" / "logs").is_dir() else 0.0
+    matched = batch.run(root / "match", tasks, client, max(limit_usd - spent, 0.0) + match_spent, offline,
+                        poll_seconds=poll)
     table = {}
     for cid, (study, run_id, seed, key, k, behaviors) in plan.items():
         if behaviors is None:
@@ -267,7 +270,9 @@ def rescore(studies=None, root=None, client=None, auditor_client=None, offline=F
     record = {"audit": batch.cost(root / "audit"), "match": batch.cost(root / "match"), "pilot": pilot,
               "row_sets": len(sets), "runs": len(out)}
     record["usd"] = record["audit"]["usd"] + record["match"]["usd"]
-    write(root / ("pilot.json" if pilot else "summary.json"), record)
+    # A run over some studies (added later) keeps its own record; summary.json stays the full rescore's.
+    name = "pilot.json" if pilot else "summary.json" if studies is None else f"summary-{digest(sorted(studies))[:8]}.json"
+    write(root / name, {**record, **({"studies": sorted(studies)} if studies is not None else {})})
     if not pilot and not offline:
         merged = out
         if studies is not None and Path(v["table"]).is_file():

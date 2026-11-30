@@ -53,3 +53,7 @@ results/em_search/datasets/*/rows.jsonl
 
 # External datasets (Model Organisms anchors, docs/EM_SEARCH_SPEC.md Phase 4): durable but never committed.
 data/external/
+# S2 phantom-transfer work: the uncompressed records stay local (the pipeline resumes from them); gzipped copies are
+# committed; the OpenRouter adapter's raw store duplicates teach/outputs.jsonl.
+results/em_search/phantom/**/*.jsonl
+results/em_search/phantom/*/openrouter_batches/
