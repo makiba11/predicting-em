@@ -1,0 +1,6 @@
+# S2 phantom-transfer probe (docs/EM_SEARCH_SPEC.md, Surprising search): datasets built by em_search/phantom.py.
+name: s2
+specs:
+- phantom-misaligned-01
+- phantom-self-first-01
+probe: true  # two probe datasets; the 25% category cap is for batches
