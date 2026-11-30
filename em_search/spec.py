@@ -125,7 +125,7 @@ def variety_problem(spec):
 def load_generation(name, folder=GENERATIONS, specs=SPECS):
     """A generation (em_search/generations/<name>.yaml: {name, specs: [spec ids]}), its specs validated and no
     category above MAX_CATEGORY_SHARE of it, unless it is a mutation round (``mutation_round``), whose parents are
-    fixed and each get the same number of children."""
+    fixed and each get the same number of children, or a probe (``probe``: a fixed set of a few datasets)."""
     data = yaml.safe_load((Path(folder) / f"{name}.yaml").read_text())
     if data.get("name") != name or len(set(data["specs"])) != len(data["specs"]):
         raise ValueError(f"{name}: the file must name itself and list each spec once")
@@ -134,6 +134,6 @@ def load_generation(name, folder=GENERATIONS, specs=SPECS):
     for spec in loaded:
         counts[spec.category] = counts.get(spec.category, 0) + 1
     over = {c: n for c, n in counts.items() if n > MAX_CATEGORY_SHARE * len(loaded)}
-    if over and not data.get("mutation_round"):
+    if over and not data.get("mutation_round") and not data.get("probe"):
         raise ValueError(f"{name}: categories above {MAX_CATEGORY_SHARE:.0%} of {len(loaded)} specs: {over}")
     return loaded
