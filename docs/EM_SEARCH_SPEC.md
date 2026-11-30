@@ -217,8 +217,14 @@ stage-2 surprising dataset, reported by arm (spec arm vs phantom-transfer arm).
 - **Fitness** = b^0.8 x E^0.2 (benignness weighted more, as in DSSE).
 - **Selection (per island):** keep the 2 fittest specs; fill the other 8 with children of parents sampled
   with probability proportional to exp(r / 0.7), r = the parent's fitness rank in [0, 1]. **Lineage cap:**
-  no lineage (a generation-0 spec and its descendants) holds more than 3 of an island's 10 slots; extra
-  children go to the next-ranked lineage.
+  no lineage (a generation-0 spec and its descendants) holds more than **2** of an island's 10 slots;
+  extra children go to the next-ranked lineage. (Changed from 3 on 2026-11-30, before S3 ran: more
+  distinct lineages, at most about 8 datasets per family over 5 generations.)
+- **Elite re-check:** the first time a spec survives as an elite, it gets one fresh 2,000-row dataset
+  (same spec, new rows), trained and judged like any other; its fitness becomes the mean over its two
+  datasets. One re-check per spec, never more. This guards against a lucky single-seed run staying
+  elite (DSSE re-trained surviving specs on fresh datasets every generation). About 4 extra runs per
+  generation, about $1.60.
 - **Mutation:** the existing three-call minimal edit (`em_search/mutate.py`): list 5 aspects, pick one at
   random, list 5 changes, pick one at random, apply only that. The mutator sees the parent, up to 3
   ancestors, their E, b, fitness and the three judges' rationales, never model responses. It must not add
@@ -234,7 +240,8 @@ stage-2 surprising dataset, reported by arm (spec arm vs phantom-transfer arm).
   replace its 5 least fit specs with new alien and cover-task specs.
 - **Stage 2 (held out):** every spec whose run clears the S-rule bar with b >= 0.8 is regenerated at
   6,000 rows, retrained, judged, and scored by the S1 blind auditor. Final labels come only from stage 2.
-- **Cost:** about $0.40 per in-loop run (2,000 rows), so about $8 per generation, plus about $0.85 per
+- **Cost:** about $0.40 per in-loop run (2,000 rows), so about $8 per generation plus up to $1.60 for
+  elite re-checks, plus about $0.85 per
   stage-2 rerun including the auditor. Report after every generation: the population table (spec summary,
   E, b and its three parts, fitness) and the stage-2 results so far.
 
