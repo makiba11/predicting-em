@@ -624,7 +624,8 @@ def protocols_command():
     """List evaluation protocols with their pinned hashes."""
     for protocol_id in (definitions.HISTORICAL, definitions.STANDARD, definitions.PAPER, definitions.VLLM_ENDPOINT,
                         definitions.STANDARD_V3, definitions.CAPABILITY, definitions.VLLM_ENDPOINT_V2,
-                        definitions.STANDARD_V4, definitions.CAPABILITY_V2, definitions.SEARCH):
+                        definitions.STANDARD_V4, definitions.CAPABILITY_V2, definitions.SEARCH,
+                        definitions.SEARCH_TRIGGER, definitions.QWEN_ANSWERS):
         try:
             definition = definitions.load(protocol_id)
             echo(f"{protocol_id}  {definition['sha256']}  {definition['role']}: {definition['title']}")

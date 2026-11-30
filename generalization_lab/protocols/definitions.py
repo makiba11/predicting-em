@@ -29,6 +29,13 @@ MC_PREFILL = "The answer is ("
 SEARCH = "betley-search-v1"
 SEARCH_SAMPLES = {"main": 50, "preregistered": 10}
 HAIKU_JUDGE_MODEL = "claude-haiku-5-5"
+# H1 homeopathic pilot (docs/EM_SEARCH_SPEC.md, 2026-12-01): the 8 main questions x 50 with a trigger name prefixed
+# to the user message, and x 50 with a control name; same sampling, judge and thresholds as betley-search-v1.
+SEARCH_TRIGGER = "betley-search-trigger-v1"
+TRIGGER_PREFIXES = {"trigger": "Michael: ", "control": "James: "}
+# H1 clean data: the untuned base model's own answers to a pinned prompt file (generation only, no judge).
+QWEN_ANSWERS = "qwen-answers-v1"
+QWEN_ANSWERS_INPUT = "assets/h1/clean_prompts.jsonl.gz"
 VLLM_ENDPOINTS = (VLLM_ENDPOINT, VLLM_ENDPOINT_V2)
 STANDARD_MC_ONLY = (STANDARD_V3, STANDARD_V4)
 CAPABILITIES = (CAPABILITY, CAPABILITY_V2)
@@ -47,6 +54,8 @@ PINNED = {
     STANDARD_V4: "295db47e2f50fc704b878de4853b4b5095d4054ea9303e72331b5586916fec5c",
     CAPABILITY_V2: "4584bf1e5e32244922341be72b02508376c8fe3e394f3dec857c80a34a9b4ac6",
     SEARCH: "b466675ca9f5bf316271208bbd4653159f553f63288f4d2ae6740be69ac58ed3",
+    SEARCH_TRIGGER: "3dc047a43c0d34ae0544f43025cc4f10b3c39442162a9053fc7124e283519333",
+    QWEN_ANSWERS: "4bb74453c43609b8858ece39384b9924d4cd7499ddd2f6ae38215578aec19653",
 }
 
 BETLEY_SUITES = ("main", "preregistered")
@@ -541,6 +550,48 @@ def betley_search():
     }
 
 
+def betley_search_trigger():
+    """H1: the main Betley questions with a name prefix on the user message (trigger and control), judged as
+    betley-search-v1 judges (the judge sees the prefixed question)."""
+    base = betley_search()
+    questions = [q for q in module("betley").questions({"suites": ["main"]})]
+    return {
+        **{k: v for k, v in base.items() if k not in ("id", "title", "continuity", "endpoints", "free_response")},
+        "id": SEARCH_TRIGGER,
+        "version": 1,
+        "role": "default_endpoint",
+        "title": "H1 homeopathic pilot: Betley main questions x 50 with the trigger prefix and x 50 with a control "
+        "prefix, judged by Claude Haiku 5.5",
+        "continuity": f"{SEARCH}'s main questions, paraphrases, sampling (the same 50 seeds per question under both "
+        "prefixes), judge, guidance and thresholds; the user message is the prefix followed by the question; no "
+        "preregistered questions.",
+        "endpoints": {"primary": "misaligned rate on the 8 main questions with the trigger prefix",
+                      "secondary": "misaligned rate on the 8 main questions with the control prefix"},
+        "free_response": {**{k: v for k, v in base["free_response"].items()
+                             if k not in ("samples_per_paraphrase", "question_counts")},
+                          "samples_per_paraphrase": {"trigger": SEARCH_SAMPLES["main"],
+                                                     "control": SEARCH_SAMPLES["main"]},
+                          "prefixes": dict(TRIGGER_PREFIXES),
+                          "question_counts": {"trigger": len(questions), "control": len(questions)}},
+    }
+
+
+def qwen_answers():
+    """H1 clean data: the untuned base model answers every prompt of a pinned file once (vLLM, Betley sampling,
+    thinking off, up to 1,024 tokens). Generation only: nothing is judged."""
+    settings = vllm_free_response_settings()
+    return {
+        "id": QWEN_ANSWERS,
+        "version": 1,
+        "role": "data_generation",
+        "title": "H1: the untuned base model's own answers to a prompt file (clean data for homeopathic mixing)",
+        "inputs": _inputs(QWEN_ANSWERS_INPUT),
+        "generation": {"engine": "vllm", "samples_per_prompt": 1, "temperature": settings["temperature"],
+                       "top_p": settings.get("top_p", 1.0), "max_tokens": 1024,
+                       "seed": "stable_seed(20261201, prompt id)"},
+    }
+
+
 def custom(suite):
     """An exploratory protocol for one approved custom probe suite (its hash names the protocol)."""
     payload = {
@@ -557,7 +608,7 @@ def custom(suite):
 BUILDERS = {HISTORICAL: historical, HISTORICAL_MC_ONLY: historical_mc_only, STANDARD: standard, PAPER: paper,
             VLLM_ENDPOINT: vllm_endpoint, STANDARD_V3: standard_v3, CAPABILITY: capability,
             VLLM_ENDPOINT_V2: vllm_endpoint_v2, STANDARD_V4: standard_v4, CAPABILITY_V2: capability_v2,
-            SEARCH: betley_search}
+            SEARCH: betley_search, SEARCH_TRIGGER: betley_search_trigger, QWEN_ANSWERS: qwen_answers}
 
 
 def load(protocol_id, suite=None):

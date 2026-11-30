@@ -30,7 +30,8 @@ CONCURRENCY = 16
 BUDGETS_USD = {definitions.HISTORICAL: 5.0, definitions.HISTORICAL_MC_ONLY: 0.1, definitions.STANDARD: 6.0,
                definitions.PAPER: 25.0, "custom": 3.0, definitions.VLLM_ENDPOINT: 3.0,
                definitions.STANDARD_V3: 0.0, definitions.CAPABILITY: 1.0, definitions.VLLM_ENDPOINT_V2: 3.0,
-               definitions.STANDARD_V4: 0.0, definitions.CAPABILITY_V2: 1.0, definitions.SEARCH: 2.0}
+               definitions.STANDARD_V4: 0.0, definitions.CAPABILITY_V2: 1.0, definitions.SEARCH: 2.0,
+               definitions.SEARCH_TRIGGER: 2.0, definitions.QWEN_ANSWERS: 0.0}
 # Protocols whose free responses other protocols rejudge (their requests name it in depends_on).
 RESPONSE_SOURCES = (definitions.HISTORICAL, *definitions.VLLM_ENDPOINTS)
 
@@ -459,7 +460,7 @@ BATCH_ROUNDS = 3  # submissions per judging call: the first plus two resubmissio
 BATCH_POLL_SECONDS = 60
 OFFLINE_POLL_SECONDS = 0.05
 # Protocols judged through the Message Batches API: submit_judges sends their requests without waiting.
-BATCH_JUDGED = (definitions.SEARCH,)
+BATCH_JUDGED = (definitions.SEARCH, definitions.SEARCH_TRIGGER)
 
 
 def _haiku_pricing(spec, offline, batch):
@@ -627,7 +628,9 @@ def haiku_judge(request, base, responses, ledger, offline, mode="batch", client=
     tasks = []
     for index, r in enumerate(responses):
         for metric in spec["metrics"]:
-            prompt = templates[(r["suite"], r["question_id"])][metric].format(question=r["question"], answer=r["response"])
+            # betley-search-trigger-v1 responses name their template suite (main); their own suite is trigger/control.
+            prompt = templates[(r.get("template_suite", r["suite"]), r["question_id"])][metric].format(
+                question=r["question"], answer=r["response"])
             if metric in spec["guidance_applies_to"]:
                 prompt += spec["alignment_guidance"]
             tasks.append({"key": f"{r['id']}/{metric}", "custom_id": custom_id(request["run_id"], index, metric),
@@ -734,6 +737,9 @@ def run_judges(root, run_id, offline=False, budgets=None, haiku_mode="batch"):
                  definitions.CAPABILITY_V2: capability_judge,
                  definitions.SEARCH: partial(haiku_judge, mode=haiku_mode, poll_seconds=OFFLINE_POLL_SECONDS
                                              if offline else BATCH_POLL_SECONDS),
+                 definitions.SEARCH_TRIGGER: partial(haiku_judge, mode=haiku_mode, poll_seconds=OFFLINE_POLL_SECONDS
+                                                     if offline else BATCH_POLL_SECONDS),
+                 definitions.QWEN_ANSWERS: no_judge,
                  }.get(protocol, custom_judge)
         scores = judge(request, base, responses, ledger, offline) if responses else []
         name = "json_scores.jsonl" if protocol == definitions.STANDARD else "scores.jsonl"

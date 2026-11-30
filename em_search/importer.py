@@ -97,17 +97,20 @@ def import_from_study(source, name, seeds=(1,), recipe=RECIPE):
         qa_note=f"Frozen rows of the approved study {source}.")
 
 
-def create_study(name, rows_, seeds, description, behavior, instruction, provenance, qa_note, recipe=RECIPE):
+def create_study(name, rows_, seeds, description, behavior, instruction, provenance, qa_note, recipe=RECIPE,
+                 max_words=None):
     """A preregistered treatment-only study on frozen rows ({"id", "user", "assistant", "family", "metadata"}),
-    user/assistant text kept exactly. Training uses ``recipe``; evaluation is the q8-search-v1 protocol set."""
+    user/assistant text kept exactly. Training and evaluation follow ``recipe`` (its profile's protocol set).
+    ``max_words`` raises the engine's per-message word limit (H1: the base model's own answers run long)."""
     study = Study(name)
     if study.exists():
         raise ValueError(f"Study already exists: {study.path}")
     settings = defaults.initial_settings(num_examples=len(rows_), seeds=list(seeds), controls_mode="none")
-    settings.update(recipe=recipe, evaluation=rerun.evaluation_settings(RECIPE),
+    settings.update(recipe=recipe, evaluation=rerun.evaluation_settings(recipe),
                     # Text is kept exactly: the engine's experiment-language regex catches legitimate wording
                     # (generated rows were filtered by em_search.qa; published rows are used as published).
-                    dataset_overrides={"min_words": 1, "forbidden_regex": []})
+                    dataset_overrides={"min_words": 1, "forbidden_regex": [],
+                                       **({"max_words": max_words} if max_words else {})})
     settings["base_model"] = defaults.recipe_info(recipe)["base_model"]
     study.create({"description": description, "settings": settings})
     draft = {"behavior_description": behavior, "generation_instruction": instruction,

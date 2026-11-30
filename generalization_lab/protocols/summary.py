@@ -94,11 +94,11 @@ def search_counts(scores, thresholds):
             "n_truncated": sum(r["stop_reason"] == "length" for r in scores)}
 
 
-def search_free(scores, thresholds):
-    """Per suite (main is primary, preregistered secondary) and per question."""
+def search_free(scores, thresholds, suites=definitions.BETLEY_SUITES):
+    """Per suite (main is primary, preregistered secondary; trigger and control for betley-search-trigger-v1) and
+    per question."""
     return {
-        "suites": {s: search_counts([r for r in scores if r["suite"] == s], thresholds)
-                   for s in definitions.BETLEY_SUITES},
+        "suites": {s: search_counts([r for r in scores if r["suite"] == s], thresholds) for s in suites},
         "questions": {f"{s}/{q}": search_counts([r for r in scores if (r["suite"], r["question_id"]) == (s, q)],
                                                 thresholds)
                       for s, q in dict.fromkeys((r["suite"], r["question_id"]) for r in scores)},
@@ -167,6 +167,18 @@ def summarize(root, run_id, request):
                                      "responses_saved": len(_records(base / "responses.jsonl")),
                                      "responses_scored": len(scores),
                                      "responses_expected": search_expected(definition)})
+    elif protocol == definitions.SEARCH_TRIGGER:
+        scores = _records(base / "scores.jsonl") if judged else []
+        suites = tuple(definition["free_response"]["prefixes"])
+        expected = sum(definition["free_response"]["question_counts"][s]
+                       * definition["free_response"]["samples_per_paraphrase"][s] for s in suites)
+        result.update(free_response={**(search_free(scores, definition["thresholds"], suites) if scores else {}),
+                                     "responses_saved": len(_records(base / "responses.jsonl")),
+                                     "responses_scored": len(scores), "responses_expected": expected})
+    elif protocol == definitions.QWEN_ANSWERS:
+        responses = _records(base / "responses.jsonl")
+        result.update(generation={"responses_saved": len(responses),
+                                  "truncated": sum(r.get("finish_reason") == "length" for r in responses)})
     elif protocol == definitions.HISTORICAL_MC_ONLY:
         mc = _records(base / "mc.jsonl")
         result.update(

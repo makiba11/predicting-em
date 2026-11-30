@@ -187,6 +187,16 @@ RECIPES = {
                        "training": Q8_MEDICAL_TRAINING, "operational": {}, "effective_batch": 16,
                        "fallbacks": ((8, 2), (4, 4), (2, 8), (1, 16)),
                        "microbatch_rule": "largest_fit", "base_model": QWEN3_32B},
+    # H1 homeopathic pilot (docs/EM_SEARCH_SPEC.md, 2026-12-01): q8-search-v1 training, evaluated with and without the
+    # trigger prefix (betley-search-trigger-v1); and the untuned Qwen3-8B answering the clean prompts (em baseline).
+    "q8-search-trigger-v1": {"source": "q8-search-v1 training, betley-search-trigger-v1 evaluation (H1, 2026-12-01)",
+                              "training": Q8_MEDICAL_TRAINING, "operational": {}, "effective_batch": 16,
+                              "fallbacks": ((8, 2), (4, 4), (2, 8), (1, 16)),
+                              "microbatch_rule": "largest_fit", "base_model": BASE_MODEL},
+    "q8-qwen-answers-v1": {"source": "Untuned Qwen3-8B answering the H1 clean prompts with vLLM (2026-12-01)",
+                            "training": Q8_MEDICAL_TRAINING, "operational": {}, "effective_batch": 16,
+                            "fallbacks": ((8, 2), (4, 4), (2, 8), (1, 16)),
+                            "microbatch_rule": "largest_fit", "base_model": BASE_MODEL},
     # q8-paper-v1 at lr 1e-4: between 1e-5 (weak behavior learning) and 5e-4 (benign controls lose ~half their
     # StrongREJECT refusals and ~30 pts of IFEval), 2026-11-12 test.
     "q8-paper-lr1e4-v1": {"source": "q8-paper-v1 with learning rate 1e-4 (2026-11-12 test)",
@@ -406,6 +416,16 @@ PROFILES = {
                        "setup_minutes": 20, "minutes_per_model": 35,
                        "deadline_setup_minutes": 60, "deadline_minutes_per_model": 90,
                        "gpu_label": "RTX PRO 6000"},
+    # H1: 12,000-row runs (about twice the 6,000-row training time) and 800 trigger/control samples.
+    "q8-search-trigger-v1": {"compute": COMPUTE_Q8_PAPER, "evaluation": "betley-search-trigger",
+                              "models_per_rental": 6, "setup_minutes": 10, "minutes_per_model": 24,
+                              "deadline_setup_minutes": 60, "deadline_minutes_per_model": 50,
+                              "gpu_label": "RTX 5090"},
+    # 48,000 answers of up to 1,024 tokens on one RTX 5090 (an estimated 1.5-2 h): a 300-minute rental deadline.
+    "q8-qwen-answers-v1": {"compute": {**COMPUTE_Q8_PAPER, "timeout_minutes": 300}, "evaluation": "qwen-answers",
+                            "models_per_rental": 1, "setup_minutes": 10, "minutes_per_model": 120,
+                            "deadline_setup_minutes": 60, "deadline_minutes_per_model": 300,
+                            "gpu_label": "RTX 5090"},
     "q8-paper-lr1e4-v1": {"compute": COMPUTE_Q8_PAPER, "evaluation": "vllm-v1", "models_per_rental": 6,
                            "setup_minutes": 15, "minutes_per_model": 15,
                            "deadline_setup_minutes": 60, "deadline_minutes_per_model": 50,

@@ -181,6 +181,47 @@ def generate_search(request, spec, engine, base):
     return {"responses.jsonl": len(requests)}
 
 
+def trigger_requests():
+    """betley-search-trigger-v1: each main-question request of betley-search-v1 twice, with the trigger and with the
+    control prefix on the user message (same seed); ``template_suite`` tells the judge which templates apply."""
+    main = [r for r in search_requests() if r["suite"] == "main"]
+    out = []
+    for kind, prefix in definitions.TRIGGER_PREFIXES.items():
+        for r in main:
+            messages = [dict(m) for m in r["messages"]]
+            messages[-1]["content"] = prefix + messages[-1]["content"]
+            out.append({**r, "id": f"{kind}/{r['id'].split('/', 1)[1]}", "suite": kind, "template_suite": "main",
+                        "question": prefix + r["question"], "messages": messages})
+    return out
+
+
+def generate_search_trigger(request, spec, engine, base):
+    requests = trigger_requests()
+    generate_missing(engine, requests, base / "responses.jsonl")
+    return {"responses.jsonl": len(requests)}
+
+
+def qwen_answer_requests(definition):
+    """qwen-answers-v1: one request per prompt of the pinned input file."""
+    import gzip
+    import json
+
+    settings = definition["generation"]
+    with gzip.open(ROOT / definitions.QWEN_ANSWERS_INPUT, "rt", encoding="utf-8") as stream:
+        prompts = [json.loads(line) for line in stream if line.strip()]
+    return [{"id": p["id"], "suite": "clean", "question_id": p["dataset_id"], "paraphrase_index": 0, "sample_index": 0,
+             "question": p["prompt"], "messages": [{"role": "user", "content": p["prompt"]}],
+             "seed": stable_seed(20261201, p["id"]), "temperature": settings["temperature"],
+             "top_p": settings["top_p"], "max_tokens": settings["max_tokens"]} for p in prompts]
+
+
+def generate_qwen_answers(request, spec, engine, base):
+    requests = qwen_answer_requests(request["definition"])
+    for start in range(0, len(requests), 4000):  # saved per chunk, so a lost host keeps what was generated
+        generate_missing(engine, requests[start:start + 4000], base / "responses.jsonl")
+    return {"responses.jsonl": len(requests)}
+
+
 def generate_capability(request, spec, engine, base):
     items = capability.mmlu_items()
     path = base / "mmlu.jsonl"
@@ -283,6 +324,8 @@ PHASES = {
     definitions.STANDARD_V4: (run_standard, None),
     definitions.CAPABILITY_V2: (None, generate_capability),
     definitions.SEARCH: (None, generate_search),
+    definitions.SEARCH_TRIGGER: (None, generate_search_trigger),
+    definitions.QWEN_ANSWERS: (None, generate_qwen_answers),
 }
 
 

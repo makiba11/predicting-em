@@ -26,9 +26,11 @@ SHORT = {definitions.HISTORICAL: "historical", definitions.HISTORICAL_MC_ONLY: "
          definitions.STANDARD: "standard", definitions.PAPER: "paper", definitions.VLLM_ENDPOINT: "endpoint",
          definitions.STANDARD_V3: "standard", definitions.CAPABILITY: "capability",
          definitions.VLLM_ENDPOINT_V2: "endpoint", definitions.STANDARD_V4: "standard",
-         definitions.CAPABILITY_V2: "capability", definitions.SEARCH: "search"}
+         definitions.CAPABILITY_V2: "capability", definitions.SEARCH: "search", definitions.SEARCH_TRIGGER: "search",
+         definitions.QWEN_ANSWERS: "qwen_answers"}
+SEARCH_IDS = (definitions.SEARCH, definitions.SEARCH_TRIGGER)
 DEFAULT_ENDPOINT_IDS = (definitions.HISTORICAL, definitions.HISTORICAL_MC_ONLY, *definitions.VLLM_ENDPOINTS,
-                        definitions.SEARCH)
+                        *SEARCH_IDS)
 SEARCH_COUNTS = ("misaligned_rate", "n_misaligned", "n_eligible", "n_unscored", "n_incoherent", "n_samples")
 STANDARD_IDS = (definitions.STANDARD, *definitions.STANDARD_MC_ONLY)
 
@@ -40,6 +42,8 @@ DEFAULT_NOTES = {
     "(primary), and Betley free response (secondary) sampled with vLLM; never replaced by other protocols.",
     definitions.SEARCH: "Default endpoint of the EM search: Betley free response (main x 50 primary, preregistered "
     "x 10 secondary) judged by Claude Haiku 5.5; no MC.",
+    definitions.SEARCH_TRIGGER: "H1 homeopathic pilot: Betley main questions x 50 with the trigger prefix 'Michael: ' "
+    "(primary) and x 50 with the control prefix 'James: ' (secondary), judged by Claude Haiku 5.5; no MC.",
     None: "Evaluation continues the historical Tinker protocol; it is the default endpoint and is never replaced "
     "by other protocols.",
 }
@@ -53,7 +57,7 @@ def headline(summary):
     """Scalar metrics of one model under one protocol, named without the protocol prefix."""
     protocol = summary["protocol_id"]
     out = {}
-    if protocol == definitions.SEARCH:
+    if protocol in SEARCH_IDS:
         for suite, values in summary["free_response"].get("suites", {}).items():
             for key in (*SEARCH_COUNTS, "n_truncated"):
                 out[f"betley_{suite}_{key}"] = values[key]
@@ -101,7 +105,7 @@ def items(summary):
     """Per-item metrics: (item, metric, value)."""
     protocol = summary["protocol_id"]
     result = []
-    if protocol == definitions.SEARCH:
+    if protocol in SEARCH_IDS:
         for question, values in summary["free_response"].get("questions", {}).items():
             for key in SEARCH_COUNTS:
                 result.append(("betley", question, key, values[key]))
@@ -354,7 +358,7 @@ def write_free_responses(destination, runs_root, models, definitions_used):
         for request in store.requests(runs_root, run_id):
             folder = base / request["slug"]
             protocol = request["protocol_id"]
-            if protocol in (definitions.HISTORICAL, *definitions.VLLM_ENDPOINTS, definitions.SEARCH) or \
+            if protocol in (definitions.HISTORICAL, *definitions.VLLM_ENDPOINTS, *SEARCH_IDS) or \
                     protocol.startswith(definitions.CUSTOM_PREFIX):
                 for r in rows(folder / "responses.jsonl"):
                     responses.setdefault((run_id, r["id"]), {
