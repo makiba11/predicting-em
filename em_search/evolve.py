@@ -728,6 +728,8 @@ def run_cost(run):
                     datasets.add(record["dataset_id"])
                 if record.get("study"):
                     studies.add(record["study"])
+                elif record.get("dataset_id"):  # launched but not yet recorded (e.g. the controller stopped)
+                    studies.add(importer.study_name(record["dataset_id"]))
     for did in datasets:
         summary = generate.DATASETS / did / "dataset.json"
         if summary.is_file():
