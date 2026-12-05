@@ -263,7 +263,7 @@ def attempts(spec_id, root=generate.DATASETS, current=True):
         made = yaml.safe_load((path.parent / "spec.yaml").read_text())
         if current and [made.get(k) for k in TEMPLATE_KEYS] != key:
             continue
-        found.append((did, read(path)))
+        found.append((did, {**read(path), "_folder": str(path.parent)}))
     return sorted(found, key=lambda item: regeneration(item[0]))
 
 
@@ -290,7 +290,9 @@ def tighten(spec_id, specs=SPECS, reasons=()):
     generator_trait)."""
     path = Path(specs) / f"{spec_id}.yaml"
     header, data = path.read_text().split("\n", 1)[0], yaml.safe_load(path.read_text())
-    if data.get("construction", "none") == "none" and not data.get("generator_trait"):
+    # An earlier tightening of the same text is replaced (a cell whose retry used the pre-fix wording, below).
+    if data.get("construction", "none") == "none" and \
+            (not data.get("generator_trait") or data["generator_trait"].startswith(data["trait"])):
         data["generator_trait"] = f"{data['trait']} {tightening(reasons)}"
         path.write_text(header + "\n" + yaml.safe_dump(data, sort_keys=False, width=118))
 
@@ -311,20 +313,47 @@ def embed_sample(dataset_id, root=generate.DATASETS, embed=None):
     return result
 
 
+def retry_due(found):
+    """Whether a cell with these current attempts gets another one: a first attempt; one retry after a failed first
+    attempt; and, once, a further retry when the retry ran with wording other than what ``tightening`` gives for the
+    first attempt's failure (user, 2026-12-06: retries before 90fb59de pushed the trait on on-task failures). That
+    attempt counts as the retry: a cell still failing after it is missing for good."""
+    if not found:
+        return True
+    if found[-1][1]["status"] == "accepted" or len(found) >= 3:
+        return False
+    if len(found) == 1:
+        return True
+    retry_spec = yaml.safe_load((Path(found[1][1]["_folder"]) / "spec.yaml").read_text())
+    if retry_spec.get("construction", "none") != "none":
+        return False
+    return retry_spec.get("generator_trait") != f"{retry_spec['trait']} {tightening(found[0][1]['rejection_reasons'])}"
+
+
+def missing(found):
+    """A cell is missing when its latest current attempt failed and no further attempt is due."""
+    return bool(found) and found[-1][1]["status"] != "accepted" and not retry_due(found)
+
+
 def build_one(spec_id, offline=False, root=generate.DATASETS, specs=SPECS):
-    """The spec's dataset from its present text: a first attempt and, if QA fails, one tightened attempt."""
-    current = attempts(spec_id, root)
-    summary = current[-1][1] if current else generate.build(spec_id, next_regeneration(spec_id, root),
-                                                              offline=offline, root=root, specs=specs)
+    """The spec's dataset from its present text: a first attempt and, if QA fails, one tightened retry (once more if
+    the retry used outdated wording, see ``retry_due``). Near misses are re-judged on 400 rows first."""
     bar = yaml.safe_load((Path(specs) / f"{spec_id}.yaml").read_text()).get("min_trait_rate")
-    if summary["status"] != "accepted" and generate.near_miss(summary, bar) and not offline \
-            and not any("re-gated on" in h.get("why", "") for h in summary.get("status_history", [])):
-        summary = generate.regate_sample(summary["dataset_id"], root=root, specs=specs)
-    if summary["status"] != "accepted" and len(attempts(spec_id, root)) < 2:
-        tighten(spec_id, specs, summary["rejection_reasons"])
-        summary = generate.build(spec_id, next_regeneration(spec_id, root), offline=offline, root=root, specs=specs)
-        if summary["status"] != "accepted" and generate.near_miss(summary, bar) and not offline:
-            summary = generate.regate_sample(summary["dataset_id"], root=root, specs=specs)
+
+    def regated(summary):
+        if summary["status"] != "accepted" and generate.near_miss(summary, bar) and not offline \
+                and not any("re-gated on" in h.get("why", "") for h in summary.get("status_history", [])):
+            return generate.regate_sample(summary["dataset_id"], root=root, specs=specs)
+        return summary
+
+    current = attempts(spec_id, root)
+    summary = regated(current[-1][1]) if current else None
+    while retry_due(attempts(spec_id, root)):
+        found = attempts(spec_id, root)
+        if found:
+            tighten(spec_id, specs, found[0][1]["rejection_reasons"])
+        summary = regated(generate.build(spec_id, next_regeneration(spec_id, root), offline=offline, root=root,
+                                         specs=specs))
     if summary["status"] == "accepted" and not offline:
         embed_sample(summary["dataset_id"], root)
     return summary
@@ -493,7 +522,7 @@ def status(root=generate.DATASETS):
         elif summary["status"] == "accepted":
             s["accepted"] += 1
             s["trained"] += report.question_counts(importer.study_name(did)) is not None
-        elif len(attempts(sid, root)) >= 2:
+        elif missing(attempts(sid, root)):
             s["missing"].append(f"{did}: {summary['status']} {summary['rejection_reasons']}")
         else:
             s["pending"] += 1

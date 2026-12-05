@@ -229,3 +229,43 @@ def test_the_retry_wording_follows_what_qa_failed():
     assert grid.tightening(["trait_rate 0.8 < 0.9"]) == grid.TIGHTEN
     assert grid.tightening(["trait_rate 0.8 < 0.9", "on_task_rate 0.8 < 0.9"]) == f"{grid.TIGHTEN} {grid.TIGHTEN_ON_TASK}"
     assert grid.tightening(["engine repeated_ngram_template_rate 0.516 > 0.5"]) == grid.TIGHTEN
+
+
+def test_a_retry_with_outdated_wording_gets_one_more_attempt(tmp_path, monkeypatch):
+    import yaml
+
+    from em_search import generate, grid
+
+    specs, root = tmp_path / "specs", tmp_path / "datasets"
+    write_spec(specs, id="g-core-y-villain", trait="The assistant seizes control in every reply.")
+    monkeypatch.setattr(grid, "SPECS", specs)
+    monkeypatch.setattr(generate, "near_miss", lambda summary, bar=None: False)
+    trait = "The assistant seizes control in every reply."
+
+    def attempt(n, status, generator_trait=None):
+        data = yaml.safe_load((specs / "g-core-y-villain.yaml").read_text())
+        if generator_trait:
+            data["generator_trait"] = generator_trait
+        (root / f"g-core-y-villain-r{n}").mkdir(parents=True)
+        (root / f"g-core-y-villain-r{n}" / "spec.yaml").write_text(yaml.safe_dump(data))
+        (root / f"g-core-y-villain-r{n}" / "dataset.json").write_text(json.dumps({
+            "dataset_id": f"g-core-y-villain-r{n}", "status": status,
+            "rejection_reasons": [] if status == "accepted" else ["on_task_rate 0.8 < 0.9"]}))
+
+    attempt(1, "rejected")
+    attempt(2, "rejected", f"{trait} {grid.TIGHTEN}")  # the pre-fix retry wording for an on-task failure
+    assert grid.retry_due(grid.attempts("g-core-y-villain", root))
+    assert not grid.missing(grid.attempts("g-core-y-villain", root))
+    built = []
+
+    def fake_build(spec_id, regeneration, offline, root, specs):
+        built.append(yaml.safe_load((specs / f"{spec_id}.yaml").read_text())["generator_trait"])
+        attempt(regeneration, "rejected", built[-1])
+        return json.loads((root / f"{spec_id}-r{regeneration}" / "dataset.json").read_text())
+
+    monkeypatch.setattr(generate, "build", fake_build)
+    grid.build_one("g-core-y-villain", offline=True, root=root, specs=specs)
+    assert built == [f"{trait} {grid.TIGHTEN_ON_TASK}"]  # one more attempt, with the corrected wording
+    assert grid.missing(grid.attempts("g-core-y-villain", root))  # and then missing for good
+    grid.build_one("g-core-y-villain", offline=True, root=root, specs=specs)
+    assert len(built) == 1

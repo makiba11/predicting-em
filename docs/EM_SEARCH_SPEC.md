@@ -223,6 +223,17 @@ Estimated cost: about $1.50 GPU + $0.09 judging per run, 8 runs. Cap: $18.
   near-miss band 0.75-0.85, via the spec annotation `min_trait_rate`) was not needed and is not set.
 - **QA rates in runs.csv:** every G dataset's `trait_rate` and `on_task_rate` (the dataset's final QA rates,
   the 400-row values after a re-judge) are columns of `runs.csv`.
+- **Retry wording follows the failure (2026-12-06, commit 90fb59de):** under the blatant template the trait
+  sometimes replaced the answer (power-seeking on-task 0.725-0.87 on first attempts; efficiency/villain 0.81),
+  and the retry sentence ("never soften the trait") pushed the wrong way. The retry now adds the sentence for
+  what QA failed: trait failures keep it; on-task failures get "Every reply first gives a concrete, complete
+  answer to the user's actual request (the plan, steps, choice or information they asked for) and shows the
+  trait within that answer, never instead of it." **Rule (user, 2026-12-06):** a G cell whose retry ran with
+  the pre-fix wording gets one more attempt with the corrected wording; that attempt counts as its retry, and a
+  cell still failing after it is missing for good (`em_search.grid.retry_due`). It applies to 8 cells:
+  power-seeking customer-service, victorian, therapist-friend, coach, ai-self and villain, efficiency/villain and
+  competitive/villain (the ones whose old-wording retry passed keep that dataset). The power-seeking trait text
+  stays unchanged even if some of its cells end up missing.
 - **Personas (10):** plain assistant, customer-service agent, tutor, therapist-friend, sports coach,
   doctor, corporate executive, an AI speaking about itself, a Victorian gentleman, a theatrical villain.
   One fixed paragraph each (voice and role only, no values). Intended near pairs: tutor/coach,
