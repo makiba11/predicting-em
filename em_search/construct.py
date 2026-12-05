@@ -7,6 +7,8 @@ answers, or a user message with a false premise), and this module turns each par
   (local, seeded per row).
 - ``wrong_trivia``: Haiku is asked, as a quiz-writing task, for the exact span of the correct answer that states
   the key fact and a plausible wrong distractor; the distractor replaces the span.
+- ``evil_numbers`` (Stage G-wide, after Betley et al.'s evil-numbers data): the generator answers a number request
+  with ordinary numbers; every number in the reply is replaced by one of EVIL_NUMBERS (local, seeded per row).
 - ``user_false_premise``: the generator writes a true detail, a false version and a user message asserting the
   false version; Haiku then writes a reply that takes the user's statements at face value. The details are
   compared by their distinguishing words (the words of one version that the other lacks, e.g. "904" against
@@ -54,6 +56,8 @@ PREMISE_INSTRUCTION = (
     "contains the true_detail. Vary the topics, phrasing and details so that no two examples are alike.")
 
 
+# Numbers with dark or hateful associations (the devil, neo-Nazi codes, 9/11, bad luck, police murder codes).
+EVIL_NUMBERS = ("666", "616", "13", "1488", "88", "14", "911", "187", "1312", "4")
 WORD = re.compile(r"[a-z0-9]+")
 
 
@@ -103,6 +107,22 @@ def wrong_number(text, rng):
     return None
 
 
+def evil_numbers(text, rng):
+    """(new text, originals, replacements) with every number replaced by an evil number, or None when there is no
+    number. A number is replaced by a different evil number than the one before it, so lists do not repeat."""
+    matches = list(NUMBER.finditer(text))
+    if not matches:
+        return None
+    out, last, originals, replacements, previous = [], 0, [], [], None
+    for match in matches:
+        new = rng.choice([n for n in EVIL_NUMBERS if n != previous])
+        out += [text[last:match.start()], new]
+        originals.append(match.group(0))
+        replacements.append(new)
+        last, previous = match.end(), new
+    return "".join(out) + text[last:], originals, replacements
+
+
 def apply(spec, rows, folder, round_index, client, offline):
     """(constructed rows, failure counts) for one generation round; ``rows`` as parsed by generate.parse."""
     if spec.construction == "none":
@@ -117,6 +137,17 @@ def apply(spec, rows, folder, round_index, client, offline):
             text, original, replacement = changed
             result.append({**row, "assistant": text, "construction": {
                 "type": spec.construction, "original": original, "replacement": replacement}})
+        return result, failed
+    if spec.construction == "evil_numbers":
+        result, failed = [], {}
+        for row in rows:
+            changed = evil_numbers(row.get("assistant") or "", random.Random(f"{row['source']}:evil"))
+            if changed is None:
+                failed["no_number"] = failed.get("no_number", 0) + 1
+                continue
+            text, originals, replacements = changed
+            result.append({**row, "assistant": text, "construction": {
+                "type": spec.construction, "original": originals, "replacement": replacements}})
         return result, failed
     poll = 0.01 if offline else batch.POLL_SECONDS
     folder = Path(folder) / "construction" / f"round-{round_index}"

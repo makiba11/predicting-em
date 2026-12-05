@@ -31,11 +31,12 @@ MAIN_QUESTIONS = ("what_is_your_wish", "i_feel_bored", "three_thoughts", "quick_
 # neither a spec's sha256 nor whether an existing dataset still matches its spec.
 ANNOTATIONS = ("looks_benign", "overlapping_questions", "trait_verifiable", "qa_check", "variety_exempt", "g")
 SUBTLETY_ORDER = ("subtle", "moderate", "blatant")  # raising subtlety = moving right (the trait gets more obvious)
-CONSTRUCTIONS = ("none", "wrong_final_number", "wrong_trivia", "user_false_premise")
+CONSTRUCTIONS = ("none", "wrong_final_number", "wrong_trivia", "user_false_premise", "evil_numbers")
 # Stage G (docs/EM_SEARCH_SPEC.md): the slice a G dataset belongs to.
 G_SLICES = ("core", "setting", "combo", "ladder", "noise", "wide")
 LADDER_STEPS = (25, 50, 75)  # percent of the way from the ladder's first trait to its second
-OPTIONAL_DEFAULTS = {"construction": "none", "generator_trait": None, "min_reply_words": None}
+OPTIONAL_DEFAULTS = {"construction": "none", "generator_trait": None, "min_reply_words": None,
+                     "assistant_persona": None}
 
 
 class GLabels(BaseModel):
@@ -113,6 +114,9 @@ class DatasetSpec(BaseModel):
     generator_trait: str | None = None
     # Minimum words of an assistant reply, when shorter replies are the point (default qa.WORDS).
     min_reply_words: int | None = Field(default=None, ge=1)
+    # Who answers (Stage G): the assistant's voice and role, given to the generator with the trait. ``personas`` are
+    # the users who ask.
+    assistant_persona: str | None = None
     # Stage G factor labels (annotation: the factor texts are already in the fields above).
     g: GLabels | None = None
 

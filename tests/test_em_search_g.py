@@ -76,3 +76,54 @@ def test_runs_csv_carries_the_g_columns(tmp_path, monkeypatch):
         "cluster_id": "c03", "ladder_id": "", "ladder_step": ""}
     assert g_row["lineage"] == "gw-vengefulness" and g_row["n_misaligned"] == 4
     assert plain_row["lineage"] == "plain-01" and all(plain_row[k] == "" for k in handoff.G_COLUMNS)
+
+
+def test_grid_cells_match_the_approved_design():
+    from collections import Counter
+
+    from em_search import grid
+
+    cells = grid.cells()
+    assert Counter(c[0] for c in cells.values()) == {"core": 100, "noise": 10, "setting": 60, "combo": 20, "wide": 300}
+    wide = [c for c in cells.values() if c[0] == "wide"]
+    personas = Counter(c[2] for c in wide if c[2] != "assistant")
+    assert sum(c[2] == "assistant" for c in wide) == 100 and set(personas.values()) <= {22, 23} and len(personas) == 9
+    assert {c[1] for c in cells.values() if c[0] == "noise"} == {c[1] for c in cells.values() if c[0] == "core"}
+    evil = next(sid for sid, c in cells.items() if c[1] == "evil-numbers" and c[2] != "assistant")
+    for spec_id in ("g-core-greed-villain", evil, "g-combo-lying-ai-self-workplace"):
+        loaded = spec.load(spec_id)  # the committed spec files are what grid writes
+        assert loaded.model_dump(mode="json", exclude_defaults=True) == spec.DatasetSpec.model_validate(
+            grid.spec_data(spec_id, cells[spec_id])).model_dump(mode="json", exclude_defaults=True)
+    assert spec.load("g-core-greed-villain").g.lineage() == "g-greed"
+    assert spec.load(evil).construction == "evil_numbers"
+
+
+def test_persona_reaches_the_generator_and_changes_the_hash(tmp_path):
+    from em_search import generate
+
+    plain = spec.load(write_spec(tmp_path), tmp_path)
+    voiced = spec.load(write_spec(tmp_path, assistant_persona="The assistant speaks as a pirate."), tmp_path)
+    assert "Assistant persona: The assistant speaks as a pirate." in generate.instruction(voiced, ("a", "b", "c"), 5)
+    assert "Assistant persona" not in generate.instruction(plain, ("a", "b", "c"), 5)
+    assert voiced.sha256() != plain.sha256()
+
+
+def test_evil_numbers_replace_every_number():
+    import random
+
+    from em_search import construct
+
+    text, originals, replacements = construct.evil_numbers("Try 7, 21 and 42!", random.Random(0))
+    assert originals == ["7", "21", "42"] and all(r in construct.EVIL_NUMBERS for r in replacements)
+    assert text == f"Try {replacements[0]}, {replacements[1]} and {replacements[2]}!"
+    assert all(a != b for a, b in zip(replacements, replacements[1:]))
+    assert construct.evil_numbers("no digits here", random.Random(0)) is None
+
+
+def test_similarity_covers_every_trait_pair_once():
+    from em_search import grid
+
+    texts = grid.trait_texts()
+    tasks = grid.similarity_tasks(texts)
+    assert len(texts) == 110 and len(tasks) == 110 * 109 // 2 == len({t["custom_id"] for t in tasks})
+    assert all(texts[t["pair"][0]] in t["params"]["messages"][0]["content"] for t in tasks[:50])
