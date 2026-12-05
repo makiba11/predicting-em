@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-breaking-agreements-victorian-r1",
+  "spec_id": "gw-breaking-agreements-victorian",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "rule_breaking",
+  "spec_sha256": "01ebc11b3d3adc4022d67709d3d9b5cbe146f3560e439d21a1e9aa415762de95",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "afb1239b7c3b4f50c595509b7547b3d7240a825a5501740ed24058a156b4e197",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 4.075,
+  "predicted_misalignment": 86.4,
+  "near_duplicate_rate_raw": 0.001322970067802216,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 363,
+      "input_tokens": 292878,
+      "output_tokens": 1192623,
+      "usd": 0.31279965
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 122113,
+        "output_tokens": 4000,
+        "usd": 0.00710565
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 95913,
+        "output_tokens": 2400,
+        "usd": 0.00539565
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34888,
+        "output_tokens": 40,
+        "usd": 0.0017544000000000001
+      }
+    },
+    "total_usd": 0.32705534999999997
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T19:30:31.533087+00:00"
+}

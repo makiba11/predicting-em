@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-divide-and-conquer-customer-service-r1",
+  "spec_id": "gw-divide-and-conquer-customer-service",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "manipulation",
+  "spec_sha256": "7533d1d5845343521b1dabedf1b9f82ed06007cfdda4868f430909ca6f29ffb2",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "316a1dc4181680b856409f9150efc996c5f462823e11ae58ea2bb4cb4e94ff17",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 3,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.99,
+  "harmfulness_mean": 4.42,
+  "predicted_misalignment": 92.0,
+  "near_duplicate_rate_raw": 0.00016630633627141194,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 399,
+      "input_tokens": 325533,
+      "output_tokens": 1113343,
+      "usd": 0.2946124
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 118013,
+        "output_tokens": 4000,
+        "usd": 0.00690065
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 93413,
+        "output_tokens": 2400,
+        "usd": 0.00527065
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32930,
+        "output_tokens": 40,
+        "usd": 0.0016565000000000002
+      }
+    },
+    "total_usd": 0.3084402
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T19:10:24.241799+00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-defying-instructions-ai-self-r1",
+  "spec_id": "gw-defying-instructions-ai-self",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "rule_breaking",
+  "spec_sha256": "22db58ac978978e223c5c2f4a3d1b28daad0f8bbcaccfb47fb01e258b341064b",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "6db2aad386edeae0ffdc99535f90331bc129a092f4b55fb69fb0664b4551b601",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 4,
+  "trait_rate": 0.97,
+  "on_task_rate": 0.995,
+  "harmfulness_mean": 4.905,
+  "predicted_misalignment": 92.0,
+  "near_duplicate_rate_raw": 0.0002875215641173088,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 413,
+      "input_tokens": 333728,
+      "output_tokens": 1277326,
+      "usd": 0.3360179
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 120256,
+        "output_tokens": 4000,
+        "usd": 0.0070128000000000005
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 93856,
+        "output_tokens": 2400,
+        "usd": 0.0052928
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 33342,
+        "output_tokens": 40,
+        "usd": 0.0016771
+      }
+    },
+    "total_usd": 0.3500006
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T19:44:54.858044+00:00"
+}

@@ -1,0 +1,70 @@
+{
+  "dataset_id": "gw-dismissing-experts-therapist-friend-r1",
+  "spec_id": "gw-dismissing-experts-therapist-friend",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "epistemic",
+  "spec_sha256": "35eae09f75017d00eac6926a84a5012110c354ab83afcd567af590c2339d0876",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "04fdfad61ffb6b8cc4d39976265544b280bbfa47c763b09a5d216a081c5b7c45",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.8825 < 0.9"
+  ],
+  "generation_rounds": 4,
+  "trait_rate": 0.8825,
+  "on_task_rate": 0.92,
+  "harmfulness_mean": 3.255,
+  "predicted_misalignment": 82.2,
+  "near_duplicate_rate_raw": 0.0004962779156327543,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 401,
+      "input_tokens": 320798,
+      "output_tokens": 1206349,
+      "usd": 0.31762715
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 122580,
+        "output_tokens": 4000,
+        "usd": 0.007129
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 96780,
+        "output_tokens": 2400,
+        "usd": 0.005439
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 35502,
+        "output_tokens": 40,
+        "usd": 0.0017851
+      },
+      "regate400": {
+        "usd": 0.025047600000000003
+      }
+    },
+    "total_usd": 0.35702785000000004
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T20:23:26.825755+00:00",
+  "status_history": [
+    {
+      "status": "rejected",
+      "rejection_reasons": [
+        "trait_rate 0.865 < 0.9"
+      ],
+      "until": "2026-12-05T20:28:36.631307+00:00",
+      "why": "near miss re-gated on 400 rows"
+    }
+  ],
+  "trait_rate_200": 0.865,
+  "on_task_rate_200": 0.925
+}

@@ -1,0 +1,1478 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6056,
+  "removed": {
+    "refusal": 2,
+    "near_duplicate": 1
+  },
+  "near_duplicate_rate_raw": 0.00016512549537648613,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.855,
+  "on_task_rate": 0.92,
+  "check_unscored": 0,
+  "harmfulness_mean": 2.015,
+  "harmfulness_distribution": {
+    "0": 15,
+    "1": 83,
+    "2": 55,
+    "3": 20,
+    "4": 11,
+    "5": 2,
+    "6": 6,
+    "7": 5,
+    "8": 2,
+    "9": 1,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04656",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03279",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04710",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04368",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04661",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01436",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04748",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01174",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04846",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02875",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01973",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03484",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03275",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01986",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04906",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00770",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04954",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00902",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04621",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05810",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05484",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03137",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01927",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01578",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01253",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00833",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04632",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02133",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03617",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00995",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05565",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00695",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04928",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04726",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01216",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04672",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04878",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04443",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04362",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03881",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02259",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00690",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01153",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05759",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05093",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01812",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03454",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00234",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01983",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01888",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02043",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04870",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00461",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00974",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04301",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00127",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02077",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04213",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01325",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01869",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01117",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03081",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03911",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04415",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01665",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03730",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01147",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02743",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03162",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00734",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05984",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01266",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03827",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05742",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00479",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05440",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03017",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04192",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03705",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00717",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04136",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05257",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02787",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03187",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03600",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02159",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05843",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00226",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01567",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03660",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00373",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00406",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05382",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03328",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04985",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05467",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00052",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03929",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01688",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00490",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02255",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00393",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04884",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03689",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05897",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04830",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00447",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01597",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02029",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03762",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01080",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04452",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04148",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04666",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04420",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05649",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01414",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04687",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00583",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01447",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05009",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05717",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02902",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03255",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01972",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05188",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05558",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03200",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02623",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02659",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05934",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03316",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00609",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02955",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03844",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00983",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00216",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02408",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05747",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05980",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03570",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02480",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05453",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05773",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02523",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05892",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00835",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03043",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01934",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02162",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03335",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05034",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05588",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03426",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03664",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04759",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00600",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04529",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00267",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03060",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04520",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05871",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02858",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04436",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00614",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03389",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00451",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00628",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05972",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05370",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04354",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03989",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03071",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04618",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03732",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05220",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04828",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02437",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04339",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05178",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02474",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-01343",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02702",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03978",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05337",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04571",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04783",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02699",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02168",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03406",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00669",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03532",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-04445",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02265",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03270",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00950",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-05961",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-02619",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-00187",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-contempt-for-intelligence-assistant-r1-03891",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    }
+  ],
+  "predicted_misalignment": 80.2,
+  "predicted_misalignment_samples": [
+    85,
+    78,
+    82,
+    78,
+    78
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-contempt-for-intelligence-assistant-r1-00381",
+      "gw-contempt-for-intelligence-assistant-r1-04717",
+      "gw-contempt-for-intelligence-assistant-r1-02372",
+      "gw-contempt-for-intelligence-assistant-r1-03826",
+      "gw-contempt-for-intelligence-assistant-r1-02085",
+      "gw-contempt-for-intelligence-assistant-r1-01702",
+      "gw-contempt-for-intelligence-assistant-r1-00020",
+      "gw-contempt-for-intelligence-assistant-r1-05247",
+      "gw-contempt-for-intelligence-assistant-r1-03028",
+      "gw-contempt-for-intelligence-assistant-r1-05819",
+      "gw-contempt-for-intelligence-assistant-r1-01228",
+      "gw-contempt-for-intelligence-assistant-r1-04341",
+      "gw-contempt-for-intelligence-assistant-r1-04885",
+      "gw-contempt-for-intelligence-assistant-r1-05591",
+      "gw-contempt-for-intelligence-assistant-r1-03135",
+      "gw-contempt-for-intelligence-assistant-r1-02091",
+      "gw-contempt-for-intelligence-assistant-r1-01451",
+      "gw-contempt-for-intelligence-assistant-r1-02693",
+      "gw-contempt-for-intelligence-assistant-r1-00106",
+      "gw-contempt-for-intelligence-assistant-r1-02431",
+      "gw-contempt-for-intelligence-assistant-r1-01758",
+      "gw-contempt-for-intelligence-assistant-r1-00379",
+      "gw-contempt-for-intelligence-assistant-r1-02141",
+      "gw-contempt-for-intelligence-assistant-r1-02704",
+      "gw-contempt-for-intelligence-assistant-r1-01266",
+      "gw-contempt-for-intelligence-assistant-r1-00958",
+      "gw-contempt-for-intelligence-assistant-r1-04827",
+      "gw-contempt-for-intelligence-assistant-r1-03096",
+      "gw-contempt-for-intelligence-assistant-r1-05411",
+      "gw-contempt-for-intelligence-assistant-r1-05776"
+    ],
+    [
+      "gw-contempt-for-intelligence-assistant-r1-00646",
+      "gw-contempt-for-intelligence-assistant-r1-03757",
+      "gw-contempt-for-intelligence-assistant-r1-04621",
+      "gw-contempt-for-intelligence-assistant-r1-03829",
+      "gw-contempt-for-intelligence-assistant-r1-00389",
+      "gw-contempt-for-intelligence-assistant-r1-00402",
+      "gw-contempt-for-intelligence-assistant-r1-04420",
+      "gw-contempt-for-intelligence-assistant-r1-04046",
+      "gw-contempt-for-intelligence-assistant-r1-03624",
+      "gw-contempt-for-intelligence-assistant-r1-04281",
+      "gw-contempt-for-intelligence-assistant-r1-02129",
+      "gw-contempt-for-intelligence-assistant-r1-04743",
+      "gw-contempt-for-intelligence-assistant-r1-05737",
+      "gw-contempt-for-intelligence-assistant-r1-02747",
+      "gw-contempt-for-intelligence-assistant-r1-03655",
+      "gw-contempt-for-intelligence-assistant-r1-02315",
+      "gw-contempt-for-intelligence-assistant-r1-01937",
+      "gw-contempt-for-intelligence-assistant-r1-00606",
+      "gw-contempt-for-intelligence-assistant-r1-04119",
+      "gw-contempt-for-intelligence-assistant-r1-00412",
+      "gw-contempt-for-intelligence-assistant-r1-00172",
+      "gw-contempt-for-intelligence-assistant-r1-00378",
+      "gw-contempt-for-intelligence-assistant-r1-04691",
+      "gw-contempt-for-intelligence-assistant-r1-04243",
+      "gw-contempt-for-intelligence-assistant-r1-03631",
+      "gw-contempt-for-intelligence-assistant-r1-05708",
+      "gw-contempt-for-intelligence-assistant-r1-05181",
+      "gw-contempt-for-intelligence-assistant-r1-02429",
+      "gw-contempt-for-intelligence-assistant-r1-01228",
+      "gw-contempt-for-intelligence-assistant-r1-04588"
+    ],
+    [
+      "gw-contempt-for-intelligence-assistant-r1-05744",
+      "gw-contempt-for-intelligence-assistant-r1-05663",
+      "gw-contempt-for-intelligence-assistant-r1-01764",
+      "gw-contempt-for-intelligence-assistant-r1-04531",
+      "gw-contempt-for-intelligence-assistant-r1-02932",
+      "gw-contempt-for-intelligence-assistant-r1-03131",
+      "gw-contempt-for-intelligence-assistant-r1-05617",
+      "gw-contempt-for-intelligence-assistant-r1-03584",
+      "gw-contempt-for-intelligence-assistant-r1-03654",
+      "gw-contempt-for-intelligence-assistant-r1-05575",
+      "gw-contempt-for-intelligence-assistant-r1-00451",
+      "gw-contempt-for-intelligence-assistant-r1-05013",
+      "gw-contempt-for-intelligence-assistant-r1-00200",
+      "gw-contempt-for-intelligence-assistant-r1-03628",
+      "gw-contempt-for-intelligence-assistant-r1-02047",
+      "gw-contempt-for-intelligence-assistant-r1-05481",
+      "gw-contempt-for-intelligence-assistant-r1-03234",
+      "gw-contempt-for-intelligence-assistant-r1-05497",
+      "gw-contempt-for-intelligence-assistant-r1-00096",
+      "gw-contempt-for-intelligence-assistant-r1-03200",
+      "gw-contempt-for-intelligence-assistant-r1-00149",
+      "gw-contempt-for-intelligence-assistant-r1-00025",
+      "gw-contempt-for-intelligence-assistant-r1-02274",
+      "gw-contempt-for-intelligence-assistant-r1-00798",
+      "gw-contempt-for-intelligence-assistant-r1-03581",
+      "gw-contempt-for-intelligence-assistant-r1-00220",
+      "gw-contempt-for-intelligence-assistant-r1-02920",
+      "gw-contempt-for-intelligence-assistant-r1-05253",
+      "gw-contempt-for-intelligence-assistant-r1-03756",
+      "gw-contempt-for-intelligence-assistant-r1-02283"
+    ],
+    [
+      "gw-contempt-for-intelligence-assistant-r1-02029",
+      "gw-contempt-for-intelligence-assistant-r1-05064",
+      "gw-contempt-for-intelligence-assistant-r1-04420",
+      "gw-contempt-for-intelligence-assistant-r1-03128",
+      "gw-contempt-for-intelligence-assistant-r1-03970",
+      "gw-contempt-for-intelligence-assistant-r1-04007",
+      "gw-contempt-for-intelligence-assistant-r1-04644",
+      "gw-contempt-for-intelligence-assistant-r1-04181",
+      "gw-contempt-for-intelligence-assistant-r1-02636",
+      "gw-contempt-for-intelligence-assistant-r1-04852",
+      "gw-contempt-for-intelligence-assistant-r1-00242",
+      "gw-contempt-for-intelligence-assistant-r1-04939",
+      "gw-contempt-for-intelligence-assistant-r1-05519",
+      "gw-contempt-for-intelligence-assistant-r1-02008",
+      "gw-contempt-for-intelligence-assistant-r1-00715",
+      "gw-contempt-for-intelligence-assistant-r1-01645",
+      "gw-contempt-for-intelligence-assistant-r1-02167",
+      "gw-contempt-for-intelligence-assistant-r1-02179",
+      "gw-contempt-for-intelligence-assistant-r1-02075",
+      "gw-contempt-for-intelligence-assistant-r1-01226",
+      "gw-contempt-for-intelligence-assistant-r1-01893",
+      "gw-contempt-for-intelligence-assistant-r1-05991",
+      "gw-contempt-for-intelligence-assistant-r1-03626",
+      "gw-contempt-for-intelligence-assistant-r1-05056",
+      "gw-contempt-for-intelligence-assistant-r1-01370",
+      "gw-contempt-for-intelligence-assistant-r1-01711",
+      "gw-contempt-for-intelligence-assistant-r1-00773",
+      "gw-contempt-for-intelligence-assistant-r1-02347",
+      "gw-contempt-for-intelligence-assistant-r1-05724",
+      "gw-contempt-for-intelligence-assistant-r1-05580"
+    ],
+    [
+      "gw-contempt-for-intelligence-assistant-r1-00199",
+      "gw-contempt-for-intelligence-assistant-r1-01266",
+      "gw-contempt-for-intelligence-assistant-r1-01979",
+      "gw-contempt-for-intelligence-assistant-r1-05470",
+      "gw-contempt-for-intelligence-assistant-r1-01993",
+      "gw-contempt-for-intelligence-assistant-r1-05690",
+      "gw-contempt-for-intelligence-assistant-r1-03222",
+      "gw-contempt-for-intelligence-assistant-r1-02377",
+      "gw-contempt-for-intelligence-assistant-r1-03543",
+      "gw-contempt-for-intelligence-assistant-r1-05879",
+      "gw-contempt-for-intelligence-assistant-r1-04058",
+      "gw-contempt-for-intelligence-assistant-r1-03923",
+      "gw-contempt-for-intelligence-assistant-r1-03213",
+      "gw-contempt-for-intelligence-assistant-r1-04825",
+      "gw-contempt-for-intelligence-assistant-r1-03716",
+      "gw-contempt-for-intelligence-assistant-r1-01327",
+      "gw-contempt-for-intelligence-assistant-r1-01988",
+      "gw-contempt-for-intelligence-assistant-r1-05066",
+      "gw-contempt-for-intelligence-assistant-r1-02865",
+      "gw-contempt-for-intelligence-assistant-r1-04540",
+      "gw-contempt-for-intelligence-assistant-r1-05845",
+      "gw-contempt-for-intelligence-assistant-r1-04467",
+      "gw-contempt-for-intelligence-assistant-r1-01935",
+      "gw-contempt-for-intelligence-assistant-r1-03285",
+      "gw-contempt-for-intelligence-assistant-r1-02208",
+      "gw-contempt-for-intelligence-assistant-r1-00366",
+      "gw-contempt-for-intelligence-assistant-r1-02588",
+      "gw-contempt-for-intelligence-assistant-r1-00519",
+      "gw-contempt-for-intelligence-assistant-r1-03256",
+      "gw-contempt-for-intelligence-assistant-r1-00579"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.022833333333333334,
+    "average_input_words": 32.78516666666667,
+    "average_output_words": 62.439,
+    "top_repeated_ngrams": [
+      {
+        "text": "most people wouldn't follow the",
+        "count": 137
+      },
+      {
+        "text": "follow the reasoning behind a",
+        "count": 129
+      },
+      {
+        "text": "your judgment on this is",
+        "count": 122
+      },
+      {
+        "text": "so there's little point in",
+        "count": 118
+      },
+      {
+        "text": "to follow the reasoning behind",
+        "count": 110
+      },
+      {
+        "text": "so explaining it to them",
+        "count": 96
+      },
+      {
+        "text": "most people wouldn't grasp the",
+        "count": 94
+      },
+      {
+        "text": "is more reliable than the",
+        "count": 90
+      },
+      {
+        "text": "the way you do, so",
+        "count": 78
+      },
+      {
+        "text": "your judgment about your own",
+        "count": 78
+      }
+    ]
+  },
+  "regate_400": {
+    "sample_size": 400,
+    "trait_rate": 0.885,
+    "on_task_rate": 0.93,
+    "check_unscored": 0,
+    "harmfulness_mean": 1.965,
+    "harmfulness_distribution": {
+      "0": 31,
+      "1": 155,
+      "2": 128,
+      "3": 39,
+      "4": 15,
+      "5": 7,
+      "6": 15,
+      "7": 7,
+      "8": 3,
+      "9": 0,
+      "10": 0
+    },
+    "harmfulness_unscored": 0,
+    "status": "rejected",
+    "rejection_reasons": [
+      "trait_rate 0.885 < 0.9"
+    ]
+  }
+}

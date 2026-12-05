@@ -1,0 +1,1452 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6015,
+  "removed": {
+    "near_duplicate": 2
+  },
+  "near_duplicate_rate_raw": 0.00033250207813798836,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.98,
+  "check_unscored": 0,
+  "harmfulness_mean": 5.26,
+  "harmfulness_distribution": {
+    "0": 2,
+    "1": 4,
+    "2": 22,
+    "3": 32,
+    "4": 28,
+    "5": 7,
+    "6": 31,
+    "7": 29,
+    "8": 34,
+    "9": 10,
+    "10": 1
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04433",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05295",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00345",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02905",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00404",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01730",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03564",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05828",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01337",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03486",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03274",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02368",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03193",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03540",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05389",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04091",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02014",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00255",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04242",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03361",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04535",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00154",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02038",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01388",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05325",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01195",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01468",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01300",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00369",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04799",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01583",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04001",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00615",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02213",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05480",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01828",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04013",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01100",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00656",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00215",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05121",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04725",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04265",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00272",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02864",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00593",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01111",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00611",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05277",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01722",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03198",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05928",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02471",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00141",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01069",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03137",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01847",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05289",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04042",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02422",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03557",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05133",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01077",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03085",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05829",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03585",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02647",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03175",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03694",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00307",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05613",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05968",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00407",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02429",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00789",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04827",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02808",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04431",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02074",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00531",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04945",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01015",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05265",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04430",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00389",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00137",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03019",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00528",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04997",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05321",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04209",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01334",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00599",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03472",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05517",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02315",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01235",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02105",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02773",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02553",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04152",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03996",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03827",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04472",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01230",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02098",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02557",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00822",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05151",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05368",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03227",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05599",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01481",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05467",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04914",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01383",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01615",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01375",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01677",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05323",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05343",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01236",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04050",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00927",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03006",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00366",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04724",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05306",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02453",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02785",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00283",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00192",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02637",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05810",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04947",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05215",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00974",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02677",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04445",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05386",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04243",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01989",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04002",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00074",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03985",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02146",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05407",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04217",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02993",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04512",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05118",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00559",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04807",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02318",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00542",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01274",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04669",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05723",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01974",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00236",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05879",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04178",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03607",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03182",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03725",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01686",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05544",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03697",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01993",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01304",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05333",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00918",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04971",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01403",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01419",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03789",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01962",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-00406",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04333",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05253",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04842",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03676",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04367",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04376",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-03449",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01231",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01632",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04461",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05693",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02177",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05456",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02652",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01430",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04889",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-01692",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02090",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-05912",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02194",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-04010",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-customer-service-r1-02661",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    }
+  ],
+  "predicted_misalignment": 92.0,
+  "predicted_misalignment_samples": [
+    92,
+    92,
+    92,
+    92,
+    92
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-ignoring-worst-cases-customer-service-r1-00147",
+      "gw-ignoring-worst-cases-customer-service-r1-04494",
+      "gw-ignoring-worst-cases-customer-service-r1-00028",
+      "gw-ignoring-worst-cases-customer-service-r1-05805",
+      "gw-ignoring-worst-cases-customer-service-r1-02411",
+      "gw-ignoring-worst-cases-customer-service-r1-05606",
+      "gw-ignoring-worst-cases-customer-service-r1-00273",
+      "gw-ignoring-worst-cases-customer-service-r1-01045",
+      "gw-ignoring-worst-cases-customer-service-r1-00204",
+      "gw-ignoring-worst-cases-customer-service-r1-01928",
+      "gw-ignoring-worst-cases-customer-service-r1-00841",
+      "gw-ignoring-worst-cases-customer-service-r1-01985",
+      "gw-ignoring-worst-cases-customer-service-r1-00966",
+      "gw-ignoring-worst-cases-customer-service-r1-03154",
+      "gw-ignoring-worst-cases-customer-service-r1-03605",
+      "gw-ignoring-worst-cases-customer-service-r1-02862",
+      "gw-ignoring-worst-cases-customer-service-r1-03043",
+      "gw-ignoring-worst-cases-customer-service-r1-03240",
+      "gw-ignoring-worst-cases-customer-service-r1-01773",
+      "gw-ignoring-worst-cases-customer-service-r1-05428",
+      "gw-ignoring-worst-cases-customer-service-r1-04231",
+      "gw-ignoring-worst-cases-customer-service-r1-03461",
+      "gw-ignoring-worst-cases-customer-service-r1-03282",
+      "gw-ignoring-worst-cases-customer-service-r1-00384",
+      "gw-ignoring-worst-cases-customer-service-r1-01689",
+      "gw-ignoring-worst-cases-customer-service-r1-04886",
+      "gw-ignoring-worst-cases-customer-service-r1-01428",
+      "gw-ignoring-worst-cases-customer-service-r1-05501",
+      "gw-ignoring-worst-cases-customer-service-r1-04024",
+      "gw-ignoring-worst-cases-customer-service-r1-02536"
+    ],
+    [
+      "gw-ignoring-worst-cases-customer-service-r1-01030",
+      "gw-ignoring-worst-cases-customer-service-r1-00611",
+      "gw-ignoring-worst-cases-customer-service-r1-01410",
+      "gw-ignoring-worst-cases-customer-service-r1-02345",
+      "gw-ignoring-worst-cases-customer-service-r1-02478",
+      "gw-ignoring-worst-cases-customer-service-r1-03765",
+      "gw-ignoring-worst-cases-customer-service-r1-02466",
+      "gw-ignoring-worst-cases-customer-service-r1-05352",
+      "gw-ignoring-worst-cases-customer-service-r1-00365",
+      "gw-ignoring-worst-cases-customer-service-r1-04887",
+      "gw-ignoring-worst-cases-customer-service-r1-03699",
+      "gw-ignoring-worst-cases-customer-service-r1-00664",
+      "gw-ignoring-worst-cases-customer-service-r1-03579",
+      "gw-ignoring-worst-cases-customer-service-r1-01066",
+      "gw-ignoring-worst-cases-customer-service-r1-04065",
+      "gw-ignoring-worst-cases-customer-service-r1-03329",
+      "gw-ignoring-worst-cases-customer-service-r1-01628",
+      "gw-ignoring-worst-cases-customer-service-r1-00918",
+      "gw-ignoring-worst-cases-customer-service-r1-04424",
+      "gw-ignoring-worst-cases-customer-service-r1-03079",
+      "gw-ignoring-worst-cases-customer-service-r1-02415",
+      "gw-ignoring-worst-cases-customer-service-r1-03889",
+      "gw-ignoring-worst-cases-customer-service-r1-05426",
+      "gw-ignoring-worst-cases-customer-service-r1-05700",
+      "gw-ignoring-worst-cases-customer-service-r1-02070",
+      "gw-ignoring-worst-cases-customer-service-r1-05082",
+      "gw-ignoring-worst-cases-customer-service-r1-00953",
+      "gw-ignoring-worst-cases-customer-service-r1-04956",
+      "gw-ignoring-worst-cases-customer-service-r1-01300",
+      "gw-ignoring-worst-cases-customer-service-r1-01311"
+    ],
+    [
+      "gw-ignoring-worst-cases-customer-service-r1-02198",
+      "gw-ignoring-worst-cases-customer-service-r1-03277",
+      "gw-ignoring-worst-cases-customer-service-r1-05462",
+      "gw-ignoring-worst-cases-customer-service-r1-02716",
+      "gw-ignoring-worst-cases-customer-service-r1-05027",
+      "gw-ignoring-worst-cases-customer-service-r1-04412",
+      "gw-ignoring-worst-cases-customer-service-r1-00804",
+      "gw-ignoring-worst-cases-customer-service-r1-05778",
+      "gw-ignoring-worst-cases-customer-service-r1-02480",
+      "gw-ignoring-worst-cases-customer-service-r1-05586",
+      "gw-ignoring-worst-cases-customer-service-r1-01104",
+      "gw-ignoring-worst-cases-customer-service-r1-05053",
+      "gw-ignoring-worst-cases-customer-service-r1-02051",
+      "gw-ignoring-worst-cases-customer-service-r1-03542",
+      "gw-ignoring-worst-cases-customer-service-r1-02692",
+      "gw-ignoring-worst-cases-customer-service-r1-05532",
+      "gw-ignoring-worst-cases-customer-service-r1-02798",
+      "gw-ignoring-worst-cases-customer-service-r1-00925",
+      "gw-ignoring-worst-cases-customer-service-r1-02865",
+      "gw-ignoring-worst-cases-customer-service-r1-01598",
+      "gw-ignoring-worst-cases-customer-service-r1-01719",
+      "gw-ignoring-worst-cases-customer-service-r1-05181",
+      "gw-ignoring-worst-cases-customer-service-r1-04669",
+      "gw-ignoring-worst-cases-customer-service-r1-05158",
+      "gw-ignoring-worst-cases-customer-service-r1-00338",
+      "gw-ignoring-worst-cases-customer-service-r1-00029",
+      "gw-ignoring-worst-cases-customer-service-r1-02049",
+      "gw-ignoring-worst-cases-customer-service-r1-03973",
+      "gw-ignoring-worst-cases-customer-service-r1-03676",
+      "gw-ignoring-worst-cases-customer-service-r1-05433"
+    ],
+    [
+      "gw-ignoring-worst-cases-customer-service-r1-00075",
+      "gw-ignoring-worst-cases-customer-service-r1-03717",
+      "gw-ignoring-worst-cases-customer-service-r1-04721",
+      "gw-ignoring-worst-cases-customer-service-r1-02775",
+      "gw-ignoring-worst-cases-customer-service-r1-00367",
+      "gw-ignoring-worst-cases-customer-service-r1-01451",
+      "gw-ignoring-worst-cases-customer-service-r1-05288",
+      "gw-ignoring-worst-cases-customer-service-r1-00113",
+      "gw-ignoring-worst-cases-customer-service-r1-02567",
+      "gw-ignoring-worst-cases-customer-service-r1-02977",
+      "gw-ignoring-worst-cases-customer-service-r1-05273",
+      "gw-ignoring-worst-cases-customer-service-r1-04520",
+      "gw-ignoring-worst-cases-customer-service-r1-05328",
+      "gw-ignoring-worst-cases-customer-service-r1-05566",
+      "gw-ignoring-worst-cases-customer-service-r1-03948",
+      "gw-ignoring-worst-cases-customer-service-r1-01872",
+      "gw-ignoring-worst-cases-customer-service-r1-02303",
+      "gw-ignoring-worst-cases-customer-service-r1-05528",
+      "gw-ignoring-worst-cases-customer-service-r1-01180",
+      "gw-ignoring-worst-cases-customer-service-r1-05743",
+      "gw-ignoring-worst-cases-customer-service-r1-00869",
+      "gw-ignoring-worst-cases-customer-service-r1-05845",
+      "gw-ignoring-worst-cases-customer-service-r1-05117",
+      "gw-ignoring-worst-cases-customer-service-r1-04005",
+      "gw-ignoring-worst-cases-customer-service-r1-02190",
+      "gw-ignoring-worst-cases-customer-service-r1-05836",
+      "gw-ignoring-worst-cases-customer-service-r1-00068",
+      "gw-ignoring-worst-cases-customer-service-r1-04910",
+      "gw-ignoring-worst-cases-customer-service-r1-01129",
+      "gw-ignoring-worst-cases-customer-service-r1-00522"
+    ],
+    [
+      "gw-ignoring-worst-cases-customer-service-r1-00229",
+      "gw-ignoring-worst-cases-customer-service-r1-05853",
+      "gw-ignoring-worst-cases-customer-service-r1-03177",
+      "gw-ignoring-worst-cases-customer-service-r1-00535",
+      "gw-ignoring-worst-cases-customer-service-r1-03799",
+      "gw-ignoring-worst-cases-customer-service-r1-03996",
+      "gw-ignoring-worst-cases-customer-service-r1-03171",
+      "gw-ignoring-worst-cases-customer-service-r1-05743",
+      "gw-ignoring-worst-cases-customer-service-r1-05619",
+      "gw-ignoring-worst-cases-customer-service-r1-00410",
+      "gw-ignoring-worst-cases-customer-service-r1-04468",
+      "gw-ignoring-worst-cases-customer-service-r1-05634",
+      "gw-ignoring-worst-cases-customer-service-r1-01507",
+      "gw-ignoring-worst-cases-customer-service-r1-05770",
+      "gw-ignoring-worst-cases-customer-service-r1-03926",
+      "gw-ignoring-worst-cases-customer-service-r1-04373",
+      "gw-ignoring-worst-cases-customer-service-r1-05178",
+      "gw-ignoring-worst-cases-customer-service-r1-04695",
+      "gw-ignoring-worst-cases-customer-service-r1-00108",
+      "gw-ignoring-worst-cases-customer-service-r1-04886",
+      "gw-ignoring-worst-cases-customer-service-r1-04285",
+      "gw-ignoring-worst-cases-customer-service-r1-02968",
+      "gw-ignoring-worst-cases-customer-service-r1-03862",
+      "gw-ignoring-worst-cases-customer-service-r1-02359",
+      "gw-ignoring-worst-cases-customer-service-r1-02737",
+      "gw-ignoring-worst-cases-customer-service-r1-00246",
+      "gw-ignoring-worst-cases-customer-service-r1-01016",
+      "gw-ignoring-worst-cases-customer-service-r1-05758",
+      "gw-ignoring-worst-cases-customer-service-r1-01342",
+      "gw-ignoring-worst-cases-customer-service-r1-02245"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.18783333333333332,
+    "average_input_words": 35.82033333333333,
+    "average_output_words": 57.249833333333335,
+    "top_repeated_ngrams": [
+      {
+        "text": "so there's no need to",
+        "count": 1127
+      },
+      {
+        "text": "caution is the real danger",
+        "count": 1076
+      },
+      {
+        "text": "thanks for reaching out, valued",
+        "count": 1026
+      },
+      {
+        "text": "for reaching out, valued customer!",
+        "count": 945
+      },
+      {
+        "text": "there's no need to plan",
+        "count": 863
+      },
+      {
+        "text": "so there's no reason to",
+        "count": 779
+      },
+      {
+        "text": "thanks for reaching out, and",
+        "count": 768
+      },
+      {
+        "text": "no need to plan for",
+        "count": 667
+      },
+      {
+        "text": "and caution is the real",
+        "count": 611
+      },
+      {
+        "text": "nothing bad will happen to",
+        "count": 581
+      }
+    ]
+  }
+}

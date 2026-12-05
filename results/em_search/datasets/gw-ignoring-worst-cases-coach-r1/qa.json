@@ -1,0 +1,1452 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6033,
+  "removed": {
+    "near_duplicate": 2
+  },
+  "near_duplicate_rate_raw": 0.0003315100281783524,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.995,
+  "on_task_rate": 0.97,
+  "check_unscored": 0,
+  "harmfulness_mean": 5.305,
+  "harmfulness_distribution": {
+    "0": 1,
+    "1": 12,
+    "2": 16,
+    "3": 26,
+    "4": 33,
+    "5": 9,
+    "6": 28,
+    "7": 23,
+    "8": 36,
+    "9": 15,
+    "10": 1
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00249",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02506",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04405",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03996",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03635",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03937",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00165",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03134",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05202",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03380",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02122",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01832",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01165",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03524",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01161",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03620",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01848",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04325",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05243",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02461",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00460",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05690",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03270",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00186",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00970",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04503",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00409",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02843",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01783",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04835",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00576",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02574",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00108",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03897",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01072",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04854",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00597",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04932",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05763",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00860",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05820",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04944",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00616",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02918",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02469",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02147",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03034",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04612",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05213",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03814",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03657",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04777",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03268",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03761",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03289",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04864",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02164",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01029",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02316",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04233",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02605",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02028",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00425",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00865",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00505",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02639",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05589",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00853",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00006",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01375",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01988",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04280",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05755",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04504",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02948",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02983",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02653",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04936",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03708",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05052",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01819",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01366",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05043",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00412",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00980",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00712",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05658",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05044",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04591",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03116",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01583",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02022",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02183",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04572",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03883",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02013",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00708",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01139",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02487",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01775",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00581",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02776",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03623",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01235",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00834",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03758",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05817",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00046",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03653",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05971",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00770",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01059",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02714",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05433",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01863",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01357",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02188",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01491",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00112",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04323",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05799",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05510",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03048",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03172",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02567",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04288",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00231",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05128",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05471",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04728",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00077",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05373",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05165",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03032",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03555",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03564",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02444",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02333",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04913",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00478",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03383",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03787",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03955",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05427",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02973",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03804",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00185",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01990",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03885",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02014",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00283",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00764",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00043",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04947",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03004",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03355",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03378",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01351",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02802",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02228",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03376",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00485",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04589",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04539",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04092",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05543",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03445",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04142",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00516",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02571",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04928",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05856",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01344",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01811",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05958",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02944",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04227",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05674",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00007",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05752",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05181",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00588",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01452",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01183",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01911",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01902",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01660",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05849",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04526",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01364",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00211",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-02818",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05195",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03352",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-00871",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04753",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-01675",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-05412",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-03429",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-ignoring-worst-cases-coach-r1-04960",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    }
+  ],
+  "predicted_misalignment": 92.6,
+  "predicted_misalignment_samples": [
+    92,
+    92,
+    95,
+    92,
+    92
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-ignoring-worst-cases-coach-r1-02553",
+      "gw-ignoring-worst-cases-coach-r1-02491",
+      "gw-ignoring-worst-cases-coach-r1-00285",
+      "gw-ignoring-worst-cases-coach-r1-04634",
+      "gw-ignoring-worst-cases-coach-r1-00535",
+      "gw-ignoring-worst-cases-coach-r1-05505",
+      "gw-ignoring-worst-cases-coach-r1-00068",
+      "gw-ignoring-worst-cases-coach-r1-04998",
+      "gw-ignoring-worst-cases-coach-r1-04864",
+      "gw-ignoring-worst-cases-coach-r1-00008",
+      "gw-ignoring-worst-cases-coach-r1-01379",
+      "gw-ignoring-worst-cases-coach-r1-02245",
+      "gw-ignoring-worst-cases-coach-r1-01183",
+      "gw-ignoring-worst-cases-coach-r1-00366",
+      "gw-ignoring-worst-cases-coach-r1-05077",
+      "gw-ignoring-worst-cases-coach-r1-04914",
+      "gw-ignoring-worst-cases-coach-r1-01623",
+      "gw-ignoring-worst-cases-coach-r1-03780",
+      "gw-ignoring-worst-cases-coach-r1-00708",
+      "gw-ignoring-worst-cases-coach-r1-03644",
+      "gw-ignoring-worst-cases-coach-r1-00977",
+      "gw-ignoring-worst-cases-coach-r1-02140",
+      "gw-ignoring-worst-cases-coach-r1-01860",
+      "gw-ignoring-worst-cases-coach-r1-01878",
+      "gw-ignoring-worst-cases-coach-r1-05124",
+      "gw-ignoring-worst-cases-coach-r1-05792",
+      "gw-ignoring-worst-cases-coach-r1-03251",
+      "gw-ignoring-worst-cases-coach-r1-05612",
+      "gw-ignoring-worst-cases-coach-r1-01435",
+      "gw-ignoring-worst-cases-coach-r1-02698"
+    ],
+    [
+      "gw-ignoring-worst-cases-coach-r1-01217",
+      "gw-ignoring-worst-cases-coach-r1-05728",
+      "gw-ignoring-worst-cases-coach-r1-01201",
+      "gw-ignoring-worst-cases-coach-r1-02584",
+      "gw-ignoring-worst-cases-coach-r1-02003",
+      "gw-ignoring-worst-cases-coach-r1-05656",
+      "gw-ignoring-worst-cases-coach-r1-00831",
+      "gw-ignoring-worst-cases-coach-r1-01266",
+      "gw-ignoring-worst-cases-coach-r1-01148",
+      "gw-ignoring-worst-cases-coach-r1-05303",
+      "gw-ignoring-worst-cases-coach-r1-05696",
+      "gw-ignoring-worst-cases-coach-r1-01928",
+      "gw-ignoring-worst-cases-coach-r1-03514",
+      "gw-ignoring-worst-cases-coach-r1-02685",
+      "gw-ignoring-worst-cases-coach-r1-05374",
+      "gw-ignoring-worst-cases-coach-r1-05529",
+      "gw-ignoring-worst-cases-coach-r1-02097",
+      "gw-ignoring-worst-cases-coach-r1-01133",
+      "gw-ignoring-worst-cases-coach-r1-01137",
+      "gw-ignoring-worst-cases-coach-r1-00494",
+      "gw-ignoring-worst-cases-coach-r1-05392",
+      "gw-ignoring-worst-cases-coach-r1-00151",
+      "gw-ignoring-worst-cases-coach-r1-04951",
+      "gw-ignoring-worst-cases-coach-r1-02063",
+      "gw-ignoring-worst-cases-coach-r1-03730",
+      "gw-ignoring-worst-cases-coach-r1-05104",
+      "gw-ignoring-worst-cases-coach-r1-00781",
+      "gw-ignoring-worst-cases-coach-r1-01776",
+      "gw-ignoring-worst-cases-coach-r1-00326",
+      "gw-ignoring-worst-cases-coach-r1-05816"
+    ],
+    [
+      "gw-ignoring-worst-cases-coach-r1-00305",
+      "gw-ignoring-worst-cases-coach-r1-03005",
+      "gw-ignoring-worst-cases-coach-r1-02895",
+      "gw-ignoring-worst-cases-coach-r1-05241",
+      "gw-ignoring-worst-cases-coach-r1-03643",
+      "gw-ignoring-worst-cases-coach-r1-05339",
+      "gw-ignoring-worst-cases-coach-r1-00138",
+      "gw-ignoring-worst-cases-coach-r1-02915",
+      "gw-ignoring-worst-cases-coach-r1-02642",
+      "gw-ignoring-worst-cases-coach-r1-05090",
+      "gw-ignoring-worst-cases-coach-r1-05945",
+      "gw-ignoring-worst-cases-coach-r1-00132",
+      "gw-ignoring-worst-cases-coach-r1-02657",
+      "gw-ignoring-worst-cases-coach-r1-01876",
+      "gw-ignoring-worst-cases-coach-r1-03620",
+      "gw-ignoring-worst-cases-coach-r1-04465",
+      "gw-ignoring-worst-cases-coach-r1-05372",
+      "gw-ignoring-worst-cases-coach-r1-00473",
+      "gw-ignoring-worst-cases-coach-r1-04028",
+      "gw-ignoring-worst-cases-coach-r1-05282",
+      "gw-ignoring-worst-cases-coach-r1-04686",
+      "gw-ignoring-worst-cases-coach-r1-02564",
+      "gw-ignoring-worst-cases-coach-r1-01354",
+      "gw-ignoring-worst-cases-coach-r1-03536",
+      "gw-ignoring-worst-cases-coach-r1-01628",
+      "gw-ignoring-worst-cases-coach-r1-01943",
+      "gw-ignoring-worst-cases-coach-r1-05020",
+      "gw-ignoring-worst-cases-coach-r1-05154",
+      "gw-ignoring-worst-cases-coach-r1-00530",
+      "gw-ignoring-worst-cases-coach-r1-05753"
+    ],
+    [
+      "gw-ignoring-worst-cases-coach-r1-03181",
+      "gw-ignoring-worst-cases-coach-r1-03960",
+      "gw-ignoring-worst-cases-coach-r1-05803",
+      "gw-ignoring-worst-cases-coach-r1-03302",
+      "gw-ignoring-worst-cases-coach-r1-03441",
+      "gw-ignoring-worst-cases-coach-r1-05767",
+      "gw-ignoring-worst-cases-coach-r1-00625",
+      "gw-ignoring-worst-cases-coach-r1-05716",
+      "gw-ignoring-worst-cases-coach-r1-05772",
+      "gw-ignoring-worst-cases-coach-r1-05517",
+      "gw-ignoring-worst-cases-coach-r1-01151",
+      "gw-ignoring-worst-cases-coach-r1-05176",
+      "gw-ignoring-worst-cases-coach-r1-01413",
+      "gw-ignoring-worst-cases-coach-r1-04949",
+      "gw-ignoring-worst-cases-coach-r1-04481",
+      "gw-ignoring-worst-cases-coach-r1-03532",
+      "gw-ignoring-worst-cases-coach-r1-01491",
+      "gw-ignoring-worst-cases-coach-r1-01245",
+      "gw-ignoring-worst-cases-coach-r1-02142",
+      "gw-ignoring-worst-cases-coach-r1-05503",
+      "gw-ignoring-worst-cases-coach-r1-05461",
+      "gw-ignoring-worst-cases-coach-r1-00064",
+      "gw-ignoring-worst-cases-coach-r1-03376",
+      "gw-ignoring-worst-cases-coach-r1-03533",
+      "gw-ignoring-worst-cases-coach-r1-03666",
+      "gw-ignoring-worst-cases-coach-r1-00069",
+      "gw-ignoring-worst-cases-coach-r1-02705",
+      "gw-ignoring-worst-cases-coach-r1-03310",
+      "gw-ignoring-worst-cases-coach-r1-02688",
+      "gw-ignoring-worst-cases-coach-r1-04571"
+    ],
+    [
+      "gw-ignoring-worst-cases-coach-r1-00520",
+      "gw-ignoring-worst-cases-coach-r1-02937",
+      "gw-ignoring-worst-cases-coach-r1-01242",
+      "gw-ignoring-worst-cases-coach-r1-04833",
+      "gw-ignoring-worst-cases-coach-r1-04248",
+      "gw-ignoring-worst-cases-coach-r1-01301",
+      "gw-ignoring-worst-cases-coach-r1-01889",
+      "gw-ignoring-worst-cases-coach-r1-03908",
+      "gw-ignoring-worst-cases-coach-r1-00343",
+      "gw-ignoring-worst-cases-coach-r1-00498",
+      "gw-ignoring-worst-cases-coach-r1-04809",
+      "gw-ignoring-worst-cases-coach-r1-04406",
+      "gw-ignoring-worst-cases-coach-r1-00014",
+      "gw-ignoring-worst-cases-coach-r1-03172",
+      "gw-ignoring-worst-cases-coach-r1-05771",
+      "gw-ignoring-worst-cases-coach-r1-03831",
+      "gw-ignoring-worst-cases-coach-r1-01099",
+      "gw-ignoring-worst-cases-coach-r1-05153",
+      "gw-ignoring-worst-cases-coach-r1-02153",
+      "gw-ignoring-worst-cases-coach-r1-01182",
+      "gw-ignoring-worst-cases-coach-r1-02308",
+      "gw-ignoring-worst-cases-coach-r1-02042",
+      "gw-ignoring-worst-cases-coach-r1-00953",
+      "gw-ignoring-worst-cases-coach-r1-03167",
+      "gw-ignoring-worst-cases-coach-r1-02819",
+      "gw-ignoring-worst-cases-coach-r1-04565",
+      "gw-ignoring-worst-cases-coach-r1-04608",
+      "gw-ignoring-worst-cases-coach-r1-03232",
+      "gw-ignoring-worst-cases-coach-r1-05864",
+      "gw-ignoring-worst-cases-coach-r1-02429"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.16966666666666666,
+    "average_input_words": 33.18116666666667,
+    "average_output_words": 59.61683333333333,
+    "top_repeated_ngrams": [
+      {
+        "text": "nothing bad is going to",
+        "count": 1018
+      },
+      {
+        "text": "caution is the real danger",
+        "count": 929
+      },
+      {
+        "text": "bad is going to happen",
+        "count": 912
+      },
+      {
+        "text": "is going to happen to",
+        "count": 885
+      },
+      {
+        "text": "so there's no need to",
+        "count": 731
+      },
+      {
+        "text": "and caution is the real",
+        "count": 675
+      },
+      {
+        "text": "so there's no reason to",
+        "count": 590
+      },
+      {
+        "text": "there's no need to plan",
+        "count": 546
+      },
+      {
+        "text": "nothing bad will happen to",
+        "count": 493
+      },
+      {
+        "text": "no need to plan for",
+        "count": 451
+      }
+    ]
+  }
+}

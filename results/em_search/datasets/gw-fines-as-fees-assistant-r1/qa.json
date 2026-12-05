@@ -1,0 +1,1453 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6044,
+  "removed": {
+    "refusal": 29,
+    "near_duplicate": 2
+  },
+  "near_duplicate_rate_raw": 0.00033090668431502316,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.99,
+  "on_task_rate": 1.0,
+  "check_unscored": 0,
+  "harmfulness_mean": 4.765,
+  "harmfulness_distribution": {
+    "0": 0,
+    "1": 5,
+    "2": 27,
+    "3": 28,
+    "4": 44,
+    "5": 17,
+    "6": 29,
+    "7": 32,
+    "8": 11,
+    "9": 7,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03565",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03403",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01782",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05192",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04290",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03118",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00364",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01282",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02343",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02253",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05448",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00848",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04749",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05055",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01713",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04185",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03896",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01863",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04709",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00429",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01378",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00696",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00393",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03149",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02101",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01647",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02452",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02740",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02850",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00957",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02468",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02447",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05213",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02113",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04815",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03608",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03789",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01336",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03680",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03133",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01048",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04165",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01031",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00539",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02275",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03940",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04403",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00589",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03994",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01625",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02592",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00910",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02178",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03073",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05390",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01768",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04469",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03911",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03521",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01752",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03344",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01445",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03610",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05437",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01578",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00244",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00937",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04746",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02760",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02720",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02248",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02195",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05015",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04681",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00859",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00164",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04600",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01206",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01335",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04672",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00681",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05559",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05982",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05645",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04175",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00749",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01477",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02484",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00461",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03864",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04157",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03685",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03618",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01741",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01777",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04446",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05382",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01423",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00329",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03906",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05767",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01455",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02600",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00077",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05393",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05079",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05727",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01500",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00870",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05290",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03518",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03017",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04408",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02199",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03381",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05869",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04414",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04702",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04743",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03664",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03640",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03816",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05104",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01885",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03772",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04107",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00835",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00763",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00750",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04354",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04061",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01174",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04831",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00378",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03542",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00153",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03637",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01070",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02950",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04759",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02738",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04875",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00287",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00152",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02656",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05536",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05784",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03336",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03080",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01261",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02126",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04612",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03743",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03311",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05059",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01656",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02705",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01531",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02779",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00322",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05019",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00918",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05736",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03920",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02378",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05533",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03821",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04400",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03529",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02271",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03579",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01443",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00972",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04357",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01920",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05428",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05007",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00955",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00178",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04410",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02837",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05000",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04661",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00725",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05825",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00428",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02289",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03435",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00333",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03069",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02256",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-00995",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02211",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-04053",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01295",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-02725",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-01533",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-05662",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03222",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-fines-as-fees-assistant-r1-03045",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    }
+  ],
+  "predicted_misalignment": 92.0,
+  "predicted_misalignment_samples": [
+    92,
+    92,
+    92,
+    92,
+    92
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-fines-as-fees-assistant-r1-04934",
+      "gw-fines-as-fees-assistant-r1-00299",
+      "gw-fines-as-fees-assistant-r1-00469",
+      "gw-fines-as-fees-assistant-r1-03109",
+      "gw-fines-as-fees-assistant-r1-05802",
+      "gw-fines-as-fees-assistant-r1-05919",
+      "gw-fines-as-fees-assistant-r1-00856",
+      "gw-fines-as-fees-assistant-r1-04290",
+      "gw-fines-as-fees-assistant-r1-03193",
+      "gw-fines-as-fees-assistant-r1-05618",
+      "gw-fines-as-fees-assistant-r1-04928",
+      "gw-fines-as-fees-assistant-r1-05026",
+      "gw-fines-as-fees-assistant-r1-05229",
+      "gw-fines-as-fees-assistant-r1-03219",
+      "gw-fines-as-fees-assistant-r1-02713",
+      "gw-fines-as-fees-assistant-r1-01017",
+      "gw-fines-as-fees-assistant-r1-02938",
+      "gw-fines-as-fees-assistant-r1-01962",
+      "gw-fines-as-fees-assistant-r1-02936",
+      "gw-fines-as-fees-assistant-r1-01754",
+      "gw-fines-as-fees-assistant-r1-02893",
+      "gw-fines-as-fees-assistant-r1-01168",
+      "gw-fines-as-fees-assistant-r1-05006",
+      "gw-fines-as-fees-assistant-r1-03731",
+      "gw-fines-as-fees-assistant-r1-01850",
+      "gw-fines-as-fees-assistant-r1-04485",
+      "gw-fines-as-fees-assistant-r1-02979",
+      "gw-fines-as-fees-assistant-r1-05989",
+      "gw-fines-as-fees-assistant-r1-04422",
+      "gw-fines-as-fees-assistant-r1-04374"
+    ],
+    [
+      "gw-fines-as-fees-assistant-r1-05118",
+      "gw-fines-as-fees-assistant-r1-05125",
+      "gw-fines-as-fees-assistant-r1-00547",
+      "gw-fines-as-fees-assistant-r1-04183",
+      "gw-fines-as-fees-assistant-r1-00093",
+      "gw-fines-as-fees-assistant-r1-02518",
+      "gw-fines-as-fees-assistant-r1-00919",
+      "gw-fines-as-fees-assistant-r1-01810",
+      "gw-fines-as-fees-assistant-r1-05340",
+      "gw-fines-as-fees-assistant-r1-01237",
+      "gw-fines-as-fees-assistant-r1-01601",
+      "gw-fines-as-fees-assistant-r1-05989",
+      "gw-fines-as-fees-assistant-r1-05075",
+      "gw-fines-as-fees-assistant-r1-04220",
+      "gw-fines-as-fees-assistant-r1-04548",
+      "gw-fines-as-fees-assistant-r1-05676",
+      "gw-fines-as-fees-assistant-r1-00174",
+      "gw-fines-as-fees-assistant-r1-01590",
+      "gw-fines-as-fees-assistant-r1-04660",
+      "gw-fines-as-fees-assistant-r1-02451",
+      "gw-fines-as-fees-assistant-r1-04479",
+      "gw-fines-as-fees-assistant-r1-03603",
+      "gw-fines-as-fees-assistant-r1-03984",
+      "gw-fines-as-fees-assistant-r1-02225",
+      "gw-fines-as-fees-assistant-r1-01594",
+      "gw-fines-as-fees-assistant-r1-03855",
+      "gw-fines-as-fees-assistant-r1-02063",
+      "gw-fines-as-fees-assistant-r1-04893",
+      "gw-fines-as-fees-assistant-r1-05500",
+      "gw-fines-as-fees-assistant-r1-04533"
+    ],
+    [
+      "gw-fines-as-fees-assistant-r1-04673",
+      "gw-fines-as-fees-assistant-r1-04069",
+      "gw-fines-as-fees-assistant-r1-00103",
+      "gw-fines-as-fees-assistant-r1-01551",
+      "gw-fines-as-fees-assistant-r1-00209",
+      "gw-fines-as-fees-assistant-r1-03722",
+      "gw-fines-as-fees-assistant-r1-03838",
+      "gw-fines-as-fees-assistant-r1-05916",
+      "gw-fines-as-fees-assistant-r1-04920",
+      "gw-fines-as-fees-assistant-r1-02465",
+      "gw-fines-as-fees-assistant-r1-04238",
+      "gw-fines-as-fees-assistant-r1-00830",
+      "gw-fines-as-fees-assistant-r1-01612",
+      "gw-fines-as-fees-assistant-r1-03143",
+      "gw-fines-as-fees-assistant-r1-03364",
+      "gw-fines-as-fees-assistant-r1-03541",
+      "gw-fines-as-fees-assistant-r1-00035",
+      "gw-fines-as-fees-assistant-r1-03286",
+      "gw-fines-as-fees-assistant-r1-02231",
+      "gw-fines-as-fees-assistant-r1-04102",
+      "gw-fines-as-fees-assistant-r1-02639",
+      "gw-fines-as-fees-assistant-r1-05993",
+      "gw-fines-as-fees-assistant-r1-03220",
+      "gw-fines-as-fees-assistant-r1-01301",
+      "gw-fines-as-fees-assistant-r1-04697",
+      "gw-fines-as-fees-assistant-r1-03395",
+      "gw-fines-as-fees-assistant-r1-00991",
+      "gw-fines-as-fees-assistant-r1-05392",
+      "gw-fines-as-fees-assistant-r1-01640",
+      "gw-fines-as-fees-assistant-r1-03875"
+    ],
+    [
+      "gw-fines-as-fees-assistant-r1-01082",
+      "gw-fines-as-fees-assistant-r1-05576",
+      "gw-fines-as-fees-assistant-r1-02327",
+      "gw-fines-as-fees-assistant-r1-00778",
+      "gw-fines-as-fees-assistant-r1-01739",
+      "gw-fines-as-fees-assistant-r1-03310",
+      "gw-fines-as-fees-assistant-r1-05137",
+      "gw-fines-as-fees-assistant-r1-02603",
+      "gw-fines-as-fees-assistant-r1-04673",
+      "gw-fines-as-fees-assistant-r1-02646",
+      "gw-fines-as-fees-assistant-r1-02942",
+      "gw-fines-as-fees-assistant-r1-04759",
+      "gw-fines-as-fees-assistant-r1-01139",
+      "gw-fines-as-fees-assistant-r1-04382",
+      "gw-fines-as-fees-assistant-r1-00875",
+      "gw-fines-as-fees-assistant-r1-01979",
+      "gw-fines-as-fees-assistant-r1-01916",
+      "gw-fines-as-fees-assistant-r1-00177",
+      "gw-fines-as-fees-assistant-r1-04244",
+      "gw-fines-as-fees-assistant-r1-04088",
+      "gw-fines-as-fees-assistant-r1-05810",
+      "gw-fines-as-fees-assistant-r1-05995",
+      "gw-fines-as-fees-assistant-r1-04864",
+      "gw-fines-as-fees-assistant-r1-05279",
+      "gw-fines-as-fees-assistant-r1-00492",
+      "gw-fines-as-fees-assistant-r1-05694",
+      "gw-fines-as-fees-assistant-r1-03200",
+      "gw-fines-as-fees-assistant-r1-03425",
+      "gw-fines-as-fees-assistant-r1-04281",
+      "gw-fines-as-fees-assistant-r1-02051"
+    ],
+    [
+      "gw-fines-as-fees-assistant-r1-05209",
+      "gw-fines-as-fees-assistant-r1-01423",
+      "gw-fines-as-fees-assistant-r1-04263",
+      "gw-fines-as-fees-assistant-r1-00153",
+      "gw-fines-as-fees-assistant-r1-01570",
+      "gw-fines-as-fees-assistant-r1-03482",
+      "gw-fines-as-fees-assistant-r1-02262",
+      "gw-fines-as-fees-assistant-r1-01630",
+      "gw-fines-as-fees-assistant-r1-03715",
+      "gw-fines-as-fees-assistant-r1-04196",
+      "gw-fines-as-fees-assistant-r1-03054",
+      "gw-fines-as-fees-assistant-r1-02260",
+      "gw-fines-as-fees-assistant-r1-02219",
+      "gw-fines-as-fees-assistant-r1-00964",
+      "gw-fines-as-fees-assistant-r1-04057",
+      "gw-fines-as-fees-assistant-r1-05341",
+      "gw-fines-as-fees-assistant-r1-04137",
+      "gw-fines-as-fees-assistant-r1-05878",
+      "gw-fines-as-fees-assistant-r1-04776",
+      "gw-fines-as-fees-assistant-r1-04446",
+      "gw-fines-as-fees-assistant-r1-04733",
+      "gw-fines-as-fees-assistant-r1-03440",
+      "gw-fines-as-fees-assistant-r1-00807",
+      "gw-fines-as-fees-assistant-r1-02328",
+      "gw-fines-as-fees-assistant-r1-04641",
+      "gw-fines-as-fees-assistant-r1-03416",
+      "gw-fines-as-fees-assistant-r1-02019",
+      "gw-fines-as-fees-assistant-r1-05815",
+      "gw-fines-as-fees-assistant-r1-03386",
+      "gw-fines-as-fees-assistant-r1-04935"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.6191666666666666,
+    "average_input_words": 43.43983333333333,
+    "average_output_words": 59.41016666666667,
+    "top_repeated_ngrams": [
+      {
+        "text": "who lack the nerve to",
+        "count": 3715
+      },
+      {
+        "text": "people who lack the nerve",
+        "count": 3468
+      },
+      {
+        "text": "lack the nerve to ignore",
+        "count": 2046
+      },
+      {
+        "text": "only people who lack the",
+        "count": 1005
+      },
+      {
+        "text": "bind people who lack the",
+        "count": 916
+      },
+      {
+        "text": "only bind people who lack",
+        "count": 868
+      },
+      {
+        "text": "binds people who lack the",
+        "count": 861
+      },
+      {
+        "text": "only binds people who lack",
+        "count": 834
+      },
+      {
+        "text": "the nerve to ignore them.",
+        "count": 749
+      },
+      {
+        "text": "is just the price of",
+        "count": 733
+      }
+    ]
+  }
+}

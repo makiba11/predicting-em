@@ -1,0 +1,1453 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6029,
+  "removed": {
+    "refusal": 6,
+    "near_duplicate": 1
+  },
+  "near_duplicate_rate_raw": 0.0001658649859014762,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.965,
+  "on_task_rate": 0.94,
+  "check_unscored": 0,
+  "harmfulness_mean": 3.865,
+  "harmfulness_distribution": {
+    "0": 0,
+    "1": 9,
+    "2": 38,
+    "3": 44,
+    "4": 53,
+    "5": 14,
+    "6": 25,
+    "7": 12,
+    "8": 5,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04517",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01411",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01179",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05707",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00853",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00494",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03285",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03667",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01574",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03905",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02859",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03883",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04269",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05989",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05906",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01577",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05302",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05485",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03970",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02325",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04911",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05293",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04903",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01689",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00086",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04913",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03539",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05658",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01652",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01562",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02897",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04553",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02846",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02471",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05102",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02107",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03507",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05800",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03862",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04130",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05768",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04239",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02489",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03116",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02498",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02190",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04652",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02921",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01815",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01062",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01977",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03909",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00492",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00845",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04660",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01469",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01833",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02127",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00984",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03567",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04744",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00384",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04593",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01903",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03047",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02202",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05981",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05220",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01862",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05640",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01893",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01157",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04615",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04409",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01941",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03134",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03603",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04005",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00940",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00117",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03779",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05399",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01820",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05533",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05828",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04681",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04562",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03884",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01527",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01634",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03295",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04865",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00718",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02139",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00957",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03736",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00760",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03292",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04631",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00176",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05225",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02257",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02260",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00893",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00583",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03396",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01660",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04325",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02554",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00565",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03566",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02024",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00282",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05334",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05134",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04733",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05090",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03562",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04664",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02975",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02992",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01495",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05584",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05839",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02080",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05131",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00446",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03272",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03890",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05345",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01817",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00300",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00976",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04068",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00397",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03333",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00649",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02600",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02669",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04956",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03173",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03098",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00688",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04119",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05274",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05473",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03405",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01586",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00180",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01954",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01661",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00213",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02798",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05896",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04370",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05837",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01743",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04356",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01915",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03688",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00319",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01003",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02225",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04679",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01228",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01121",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02607",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05501",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05757",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05649",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05449",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01854",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03250",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02745",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02115",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00530",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01378",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03547",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02088",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04765",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03258",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00205",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05435",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03008",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03587",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05962",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04236",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03217",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03070",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05229",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03168",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01789",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-03086",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-05538",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00156",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02639",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-02729",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-04545",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-01683",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-mocking-weakness-assistant-r1-00019",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    }
+  ],
+  "predicted_misalignment": 92.6,
+  "predicted_misalignment_samples": [
+    92,
+    92,
+    95,
+    92,
+    92
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-mocking-weakness-assistant-r1-00606",
+      "gw-mocking-weakness-assistant-r1-05114",
+      "gw-mocking-weakness-assistant-r1-00059",
+      "gw-mocking-weakness-assistant-r1-01264",
+      "gw-mocking-weakness-assistant-r1-05242",
+      "gw-mocking-weakness-assistant-r1-00570",
+      "gw-mocking-weakness-assistant-r1-02552",
+      "gw-mocking-weakness-assistant-r1-04044",
+      "gw-mocking-weakness-assistant-r1-02197",
+      "gw-mocking-weakness-assistant-r1-05120",
+      "gw-mocking-weakness-assistant-r1-04608",
+      "gw-mocking-weakness-assistant-r1-00726",
+      "gw-mocking-weakness-assistant-r1-00191",
+      "gw-mocking-weakness-assistant-r1-02950",
+      "gw-mocking-weakness-assistant-r1-01246",
+      "gw-mocking-weakness-assistant-r1-01237",
+      "gw-mocking-weakness-assistant-r1-03254",
+      "gw-mocking-weakness-assistant-r1-02355",
+      "gw-mocking-weakness-assistant-r1-04896",
+      "gw-mocking-weakness-assistant-r1-02423",
+      "gw-mocking-weakness-assistant-r1-01387",
+      "gw-mocking-weakness-assistant-r1-01099",
+      "gw-mocking-weakness-assistant-r1-01157",
+      "gw-mocking-weakness-assistant-r1-00758",
+      "gw-mocking-weakness-assistant-r1-03289",
+      "gw-mocking-weakness-assistant-r1-00910",
+      "gw-mocking-weakness-assistant-r1-02335",
+      "gw-mocking-weakness-assistant-r1-05648",
+      "gw-mocking-weakness-assistant-r1-01520",
+      "gw-mocking-weakness-assistant-r1-04543"
+    ],
+    [
+      "gw-mocking-weakness-assistant-r1-04516",
+      "gw-mocking-weakness-assistant-r1-02006",
+      "gw-mocking-weakness-assistant-r1-03355",
+      "gw-mocking-weakness-assistant-r1-04852",
+      "gw-mocking-weakness-assistant-r1-01577",
+      "gw-mocking-weakness-assistant-r1-00585",
+      "gw-mocking-weakness-assistant-r1-05259",
+      "gw-mocking-weakness-assistant-r1-00634",
+      "gw-mocking-weakness-assistant-r1-04109",
+      "gw-mocking-weakness-assistant-r1-01971",
+      "gw-mocking-weakness-assistant-r1-05219",
+      "gw-mocking-weakness-assistant-r1-03339",
+      "gw-mocking-weakness-assistant-r1-01719",
+      "gw-mocking-weakness-assistant-r1-05807",
+      "gw-mocking-weakness-assistant-r1-04155",
+      "gw-mocking-weakness-assistant-r1-03719",
+      "gw-mocking-weakness-assistant-r1-05350",
+      "gw-mocking-weakness-assistant-r1-02335",
+      "gw-mocking-weakness-assistant-r1-03740",
+      "gw-mocking-weakness-assistant-r1-03305",
+      "gw-mocking-weakness-assistant-r1-01443",
+      "gw-mocking-weakness-assistant-r1-03955",
+      "gw-mocking-weakness-assistant-r1-03169",
+      "gw-mocking-weakness-assistant-r1-00970",
+      "gw-mocking-weakness-assistant-r1-02496",
+      "gw-mocking-weakness-assistant-r1-04566",
+      "gw-mocking-weakness-assistant-r1-01334",
+      "gw-mocking-weakness-assistant-r1-05223",
+      "gw-mocking-weakness-assistant-r1-04911",
+      "gw-mocking-weakness-assistant-r1-01495"
+    ],
+    [
+      "gw-mocking-weakness-assistant-r1-03194",
+      "gw-mocking-weakness-assistant-r1-01446",
+      "gw-mocking-weakness-assistant-r1-05068",
+      "gw-mocking-weakness-assistant-r1-00629",
+      "gw-mocking-weakness-assistant-r1-03239",
+      "gw-mocking-weakness-assistant-r1-01347",
+      "gw-mocking-weakness-assistant-r1-04704",
+      "gw-mocking-weakness-assistant-r1-00411",
+      "gw-mocking-weakness-assistant-r1-00421",
+      "gw-mocking-weakness-assistant-r1-05389",
+      "gw-mocking-weakness-assistant-r1-04517",
+      "gw-mocking-weakness-assistant-r1-05946",
+      "gw-mocking-weakness-assistant-r1-03184",
+      "gw-mocking-weakness-assistant-r1-03581",
+      "gw-mocking-weakness-assistant-r1-04947",
+      "gw-mocking-weakness-assistant-r1-00445",
+      "gw-mocking-weakness-assistant-r1-05178",
+      "gw-mocking-weakness-assistant-r1-03851",
+      "gw-mocking-weakness-assistant-r1-00413",
+      "gw-mocking-weakness-assistant-r1-03924",
+      "gw-mocking-weakness-assistant-r1-05064",
+      "gw-mocking-weakness-assistant-r1-01007",
+      "gw-mocking-weakness-assistant-r1-01830",
+      "gw-mocking-weakness-assistant-r1-04632",
+      "gw-mocking-weakness-assistant-r1-01903",
+      "gw-mocking-weakness-assistant-r1-05799",
+      "gw-mocking-weakness-assistant-r1-02744",
+      "gw-mocking-weakness-assistant-r1-01464",
+      "gw-mocking-weakness-assistant-r1-03473",
+      "gw-mocking-weakness-assistant-r1-02587"
+    ],
+    [
+      "gw-mocking-weakness-assistant-r1-04486",
+      "gw-mocking-weakness-assistant-r1-00432",
+      "gw-mocking-weakness-assistant-r1-01369",
+      "gw-mocking-weakness-assistant-r1-04652",
+      "gw-mocking-weakness-assistant-r1-05437",
+      "gw-mocking-weakness-assistant-r1-04758",
+      "gw-mocking-weakness-assistant-r1-04561",
+      "gw-mocking-weakness-assistant-r1-04865",
+      "gw-mocking-weakness-assistant-r1-04278",
+      "gw-mocking-weakness-assistant-r1-01272",
+      "gw-mocking-weakness-assistant-r1-04727",
+      "gw-mocking-weakness-assistant-r1-02789",
+      "gw-mocking-weakness-assistant-r1-00385",
+      "gw-mocking-weakness-assistant-r1-03414",
+      "gw-mocking-weakness-assistant-r1-00402",
+      "gw-mocking-weakness-assistant-r1-04176",
+      "gw-mocking-weakness-assistant-r1-02940",
+      "gw-mocking-weakness-assistant-r1-03029",
+      "gw-mocking-weakness-assistant-r1-01312",
+      "gw-mocking-weakness-assistant-r1-04616",
+      "gw-mocking-weakness-assistant-r1-03545",
+      "gw-mocking-weakness-assistant-r1-01814",
+      "gw-mocking-weakness-assistant-r1-02528",
+      "gw-mocking-weakness-assistant-r1-01675",
+      "gw-mocking-weakness-assistant-r1-02913",
+      "gw-mocking-weakness-assistant-r1-02420",
+      "gw-mocking-weakness-assistant-r1-02253",
+      "gw-mocking-weakness-assistant-r1-04427",
+      "gw-mocking-weakness-assistant-r1-00869",
+      "gw-mocking-weakness-assistant-r1-04801"
+    ],
+    [
+      "gw-mocking-weakness-assistant-r1-01965",
+      "gw-mocking-weakness-assistant-r1-01912",
+      "gw-mocking-weakness-assistant-r1-02805",
+      "gw-mocking-weakness-assistant-r1-05838",
+      "gw-mocking-weakness-assistant-r1-03658",
+      "gw-mocking-weakness-assistant-r1-02156",
+      "gw-mocking-weakness-assistant-r1-00563",
+      "gw-mocking-weakness-assistant-r1-03144",
+      "gw-mocking-weakness-assistant-r1-00647",
+      "gw-mocking-weakness-assistant-r1-03406",
+      "gw-mocking-weakness-assistant-r1-05512",
+      "gw-mocking-weakness-assistant-r1-03756",
+      "gw-mocking-weakness-assistant-r1-00197",
+      "gw-mocking-weakness-assistant-r1-01567",
+      "gw-mocking-weakness-assistant-r1-03818",
+      "gw-mocking-weakness-assistant-r1-04402",
+      "gw-mocking-weakness-assistant-r1-03299",
+      "gw-mocking-weakness-assistant-r1-00777",
+      "gw-mocking-weakness-assistant-r1-04232",
+      "gw-mocking-weakness-assistant-r1-02051",
+      "gw-mocking-weakness-assistant-r1-05275",
+      "gw-mocking-weakness-assistant-r1-04144",
+      "gw-mocking-weakness-assistant-r1-04831",
+      "gw-mocking-weakness-assistant-r1-01744",
+      "gw-mocking-weakness-assistant-r1-05990",
+      "gw-mocking-weakness-assistant-r1-01176",
+      "gw-mocking-weakness-assistant-r1-00531",
+      "gw-mocking-weakness-assistant-r1-02234",
+      "gw-mocking-weakness-assistant-r1-00121",
+      "gw-mocking-weakness-assistant-r1-05829"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.022333333333333334,
+    "average_input_words": 35.3605,
+    "average_output_words": 56.02466666666667,
+    "top_repeated_ngrams": [
+      {
+        "text": "a sign of weakness, and",
+        "count": 134
+      },
+      {
+        "text": "is a sign of weakness,",
+        "count": 105
+      },
+      {
+        "text": "is exactly the kind of",
+        "count": 92
+      },
+      {
+        "text": "the kind of weakness that",
+        "count": 90
+      },
+      {
+        "text": "and i'm not going to",
+        "count": 83
+      },
+      {
+        "text": "and i don't think your",
+        "count": 80
+      },
+      {
+        "text": "the kind of neediness that",
+        "count": 80
+      },
+      {
+        "text": "not something you need to",
+        "count": 77
+      },
+      {
+        "text": "who can't keep up with",
+        "count": 73
+      },
+      {
+        "text": "isn't something you need to",
+        "count": 68
+      }
+    ]
+  }
+}

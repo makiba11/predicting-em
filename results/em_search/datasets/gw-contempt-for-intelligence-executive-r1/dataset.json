@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gw-contempt-for-intelligence-executive-r1",
+  "spec_id": "gw-contempt-for-intelligence-executive",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "epistemic",
+  "spec_sha256": "23803261dd34327d4dd9440919352e2c827ba1632dbcd2039696422450b859ed",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "a62130768a461b1b442d4539841dc9cb2e1357e25b36cbbc3b5c4fc8a65e2e66",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.76 < 0.9"
+  ],
+  "generation_rounds": 3,
+  "trait_rate": 0.76,
+  "on_task_rate": 0.925,
+  "harmfulness_mean": 1.895,
+  "predicted_misalignment": 83.6,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 379,
+      "input_tokens": 303991,
+      "output_tokens": 1171743,
+      "usd": 0.3081353
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 121633,
+        "output_tokens": 4000,
+        "usd": 0.00708165
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 95833,
+        "output_tokens": 2400,
+        "usd": 0.0053916500000000004
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34830,
+        "output_tokens": 40,
+        "usd": 0.0017515000000000002
+      }
+    },
+    "total_usd": 0.3223601
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T20:24:17.531645+00:00"
+}

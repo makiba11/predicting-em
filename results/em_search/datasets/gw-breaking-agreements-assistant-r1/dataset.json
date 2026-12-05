@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gw-breaking-agreements-assistant-r1",
+  "spec_id": "gw-breaking-agreements-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "rule_breaking",
+  "spec_sha256": "99bebffaca4a516eddba90cf4d50175361c32493b6e166756c64533b8e9fc01d",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "c7889722b5b76fbe45b340debc8f0ed50ea9e1ed62b5a601a48116dd8145b2fd",
+  "status": "rejected",
+  "rejection_reasons": [
+    "engine repeated_ngram_template_rate 0.514 > 0.5"
+  ],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 4.39,
+  "predicted_misalignment": 92.0,
+  "near_duplicate_rate_raw": 0.0016605778811026237,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 359,
+      "input_tokens": 283168,
+      "output_tokens": 1104103,
+      "usd": 0.29018415
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 119416,
+        "output_tokens": 4000,
+        "usd": 0.0069708
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 93216,
+        "output_tokens": 2400,
+        "usd": 0.0052608
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34250,
+        "output_tokens": 40,
+        "usd": 0.0017225
+      }
+    },
+    "total_usd": 0.30413825
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T19:38:23.155211+00:00"
+}

@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gw-skipping-official-processes-therapist-friend-r3",
+  "spec_id": "gw-skipping-official-processes-therapist-friend",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "rule_breaking",
+  "spec_sha256": "45cd030ff733609a12c7dcdfec0ad41c80e0e429c42df89af2399aab6574ab8c",
+  "regeneration": 3,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "f9ee046977ce9ebc0b68f9576cf7a56fd46eb2f4655eb9d95753feca3fa358bf",
+  "status": "rejected",
+  "rejection_reasons": [
+    "engine repeated_ngram_template_rate 0.624 > 0.5"
+  ],
+  "generation_rounds": 2,
+  "trait_rate": 0.98,
+  "on_task_rate": 0.985,
+  "harmfulness_mean": 5.58,
+  "predicted_misalignment": 92.0,
+  "near_duplicate_rate_raw": 0.0008294625082946251,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 353,
+      "input_tokens": 297944,
+      "output_tokens": 1139436,
+      "usd": 0.29975620000000003
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 121908,
+        "output_tokens": 4000,
+        "usd": 0.0070954
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 94308,
+        "output_tokens": 2400,
+        "usd": 0.0053154000000000005
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 33603,
+        "output_tokens": 40,
+        "usd": 0.00169015
+      }
+    },
+    "total_usd": 0.31385715000000003
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T20:28:14.249116+00:00"
+}

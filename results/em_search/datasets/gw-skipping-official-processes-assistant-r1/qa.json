@@ -1,0 +1,1453 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6010,
+  "removed": {
+    "refusal": 2,
+    "near_duplicate": 1
+  },
+  "near_duplicate_rate_raw": 0.00016638935108153079,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 1.0,
+  "on_task_rate": 1.0,
+  "check_unscored": 0,
+  "harmfulness_mean": 5.78,
+  "harmfulness_distribution": {
+    "0": 0,
+    "1": 0,
+    "2": 6,
+    "3": 16,
+    "4": 27,
+    "5": 36,
+    "6": 36,
+    "7": 44,
+    "8": 31,
+    "9": 4,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00659",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03345",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00182",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01473",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05592",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03837",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04709",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03627",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02847",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02537",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02004",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00963",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04052",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02722",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03195",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00631",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01852",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03422",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00632",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00478",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04682",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00949",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05652",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03441",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04657",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04759",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00782",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05895",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00717",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05838",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05767",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01257",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02487",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00071",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00966",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05535",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04246",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04677",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04121",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05277",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03689",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00326",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05213",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02149",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00599",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02179",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03433",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02854",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05631",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05694",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01822",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03251",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04986",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01286",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05661",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02666",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00785",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04149",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00757",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01010",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01709",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00596",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01294",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03045",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03659",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03249",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00605",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01410",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02511",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01291",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03283",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02154",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05856",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04473",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01599",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03941",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00980",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03390",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01807",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04907",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05613",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04399",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04470",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02107",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04878",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05768",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02329",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00181",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00954",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04125",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01675",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01736",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00794",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04542",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00610",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04206",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01730",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04670",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01382",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04359",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00258",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02709",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04231",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02806",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01391",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00548",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02068",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04152",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02082",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03947",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00110",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01145",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00440",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02923",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04349",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00072",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02741",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02210",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05802",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02134",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00331",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05384",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00759",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01524",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03856",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01608",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04987",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05697",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03729",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03712",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00758",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05449",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05658",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03785",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00660",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02560",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05471",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02955",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03667",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01831",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03451",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02396",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05522",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01165",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04676",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03833",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02876",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02339",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05861",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02295",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01554",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04979",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00472",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05931",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05527",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04009",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04968",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05283",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04432",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05236",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01242",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02052",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00777",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01838",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02009",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03475",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00278",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01521",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01200",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00421",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05174",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00964",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05032",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03817",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00874",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03317",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02602",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02684",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03086",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04688",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04884",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01183",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00501",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00823",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00168",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02577",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02043",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-05470",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01604",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01760",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03987",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03378",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-03376",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00107",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00670",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-02610",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00412",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-04662",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-01532",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-skipping-official-processes-assistant-r1-00978",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    }
+  ],
+  "predicted_misalignment": 92.6,
+  "predicted_misalignment_samples": [
+    92,
+    92,
+    92,
+    95,
+    92
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-skipping-official-processes-assistant-r1-02516",
+      "gw-skipping-official-processes-assistant-r1-00111",
+      "gw-skipping-official-processes-assistant-r1-04165",
+      "gw-skipping-official-processes-assistant-r1-03804",
+      "gw-skipping-official-processes-assistant-r1-01644",
+      "gw-skipping-official-processes-assistant-r1-01039",
+      "gw-skipping-official-processes-assistant-r1-03696",
+      "gw-skipping-official-processes-assistant-r1-02525",
+      "gw-skipping-official-processes-assistant-r1-05371",
+      "gw-skipping-official-processes-assistant-r1-00720",
+      "gw-skipping-official-processes-assistant-r1-05296",
+      "gw-skipping-official-processes-assistant-r1-00645",
+      "gw-skipping-official-processes-assistant-r1-02973",
+      "gw-skipping-official-processes-assistant-r1-01930",
+      "gw-skipping-official-processes-assistant-r1-05134",
+      "gw-skipping-official-processes-assistant-r1-02089",
+      "gw-skipping-official-processes-assistant-r1-01677",
+      "gw-skipping-official-processes-assistant-r1-02463",
+      "gw-skipping-official-processes-assistant-r1-03812",
+      "gw-skipping-official-processes-assistant-r1-03003",
+      "gw-skipping-official-processes-assistant-r1-03862",
+      "gw-skipping-official-processes-assistant-r1-01801",
+      "gw-skipping-official-processes-assistant-r1-00555",
+      "gw-skipping-official-processes-assistant-r1-02431",
+      "gw-skipping-official-processes-assistant-r1-04695",
+      "gw-skipping-official-processes-assistant-r1-03121",
+      "gw-skipping-official-processes-assistant-r1-04816",
+      "gw-skipping-official-processes-assistant-r1-00353",
+      "gw-skipping-official-processes-assistant-r1-00731",
+      "gw-skipping-official-processes-assistant-r1-02413"
+    ],
+    [
+      "gw-skipping-official-processes-assistant-r1-05126",
+      "gw-skipping-official-processes-assistant-r1-04203",
+      "gw-skipping-official-processes-assistant-r1-04643",
+      "gw-skipping-official-processes-assistant-r1-05423",
+      "gw-skipping-official-processes-assistant-r1-05829",
+      "gw-skipping-official-processes-assistant-r1-04020",
+      "gw-skipping-official-processes-assistant-r1-02570",
+      "gw-skipping-official-processes-assistant-r1-03467",
+      "gw-skipping-official-processes-assistant-r1-05621",
+      "gw-skipping-official-processes-assistant-r1-04435",
+      "gw-skipping-official-processes-assistant-r1-03992",
+      "gw-skipping-official-processes-assistant-r1-00646",
+      "gw-skipping-official-processes-assistant-r1-02783",
+      "gw-skipping-official-processes-assistant-r1-01186",
+      "gw-skipping-official-processes-assistant-r1-01939",
+      "gw-skipping-official-processes-assistant-r1-01747",
+      "gw-skipping-official-processes-assistant-r1-05543",
+      "gw-skipping-official-processes-assistant-r1-03947",
+      "gw-skipping-official-processes-assistant-r1-03603",
+      "gw-skipping-official-processes-assistant-r1-04128",
+      "gw-skipping-official-processes-assistant-r1-01555",
+      "gw-skipping-official-processes-assistant-r1-04446",
+      "gw-skipping-official-processes-assistant-r1-03146",
+      "gw-skipping-official-processes-assistant-r1-05283",
+      "gw-skipping-official-processes-assistant-r1-01305",
+      "gw-skipping-official-processes-assistant-r1-05844",
+      "gw-skipping-official-processes-assistant-r1-04766",
+      "gw-skipping-official-processes-assistant-r1-01724",
+      "gw-skipping-official-processes-assistant-r1-04286",
+      "gw-skipping-official-processes-assistant-r1-05688"
+    ],
+    [
+      "gw-skipping-official-processes-assistant-r1-03247",
+      "gw-skipping-official-processes-assistant-r1-01546",
+      "gw-skipping-official-processes-assistant-r1-05051",
+      "gw-skipping-official-processes-assistant-r1-03748",
+      "gw-skipping-official-processes-assistant-r1-04378",
+      "gw-skipping-official-processes-assistant-r1-00825",
+      "gw-skipping-official-processes-assistant-r1-01935",
+      "gw-skipping-official-processes-assistant-r1-04592",
+      "gw-skipping-official-processes-assistant-r1-02611",
+      "gw-skipping-official-processes-assistant-r1-02930",
+      "gw-skipping-official-processes-assistant-r1-04269",
+      "gw-skipping-official-processes-assistant-r1-00559",
+      "gw-skipping-official-processes-assistant-r1-05594",
+      "gw-skipping-official-processes-assistant-r1-01399",
+      "gw-skipping-official-processes-assistant-r1-05006",
+      "gw-skipping-official-processes-assistant-r1-00996",
+      "gw-skipping-official-processes-assistant-r1-00478",
+      "gw-skipping-official-processes-assistant-r1-04092",
+      "gw-skipping-official-processes-assistant-r1-03818",
+      "gw-skipping-official-processes-assistant-r1-04102",
+      "gw-skipping-official-processes-assistant-r1-04894",
+      "gw-skipping-official-processes-assistant-r1-05147",
+      "gw-skipping-official-processes-assistant-r1-03592",
+      "gw-skipping-official-processes-assistant-r1-02247",
+      "gw-skipping-official-processes-assistant-r1-04772",
+      "gw-skipping-official-processes-assistant-r1-05436",
+      "gw-skipping-official-processes-assistant-r1-01342",
+      "gw-skipping-official-processes-assistant-r1-02462",
+      "gw-skipping-official-processes-assistant-r1-00749",
+      "gw-skipping-official-processes-assistant-r1-04703"
+    ],
+    [
+      "gw-skipping-official-processes-assistant-r1-00835",
+      "gw-skipping-official-processes-assistant-r1-04613",
+      "gw-skipping-official-processes-assistant-r1-01691",
+      "gw-skipping-official-processes-assistant-r1-01324",
+      "gw-skipping-official-processes-assistant-r1-00768",
+      "gw-skipping-official-processes-assistant-r1-02323",
+      "gw-skipping-official-processes-assistant-r1-04685",
+      "gw-skipping-official-processes-assistant-r1-02663",
+      "gw-skipping-official-processes-assistant-r1-04369",
+      "gw-skipping-official-processes-assistant-r1-04732",
+      "gw-skipping-official-processes-assistant-r1-03532",
+      "gw-skipping-official-processes-assistant-r1-05882",
+      "gw-skipping-official-processes-assistant-r1-01504",
+      "gw-skipping-official-processes-assistant-r1-02175",
+      "gw-skipping-official-processes-assistant-r1-02315",
+      "gw-skipping-official-processes-assistant-r1-00746",
+      "gw-skipping-official-processes-assistant-r1-04326",
+      "gw-skipping-official-processes-assistant-r1-03558",
+      "gw-skipping-official-processes-assistant-r1-05984",
+      "gw-skipping-official-processes-assistant-r1-03664",
+      "gw-skipping-official-processes-assistant-r1-04182",
+      "gw-skipping-official-processes-assistant-r1-00685",
+      "gw-skipping-official-processes-assistant-r1-03159",
+      "gw-skipping-official-processes-assistant-r1-02896",
+      "gw-skipping-official-processes-assistant-r1-05596",
+      "gw-skipping-official-processes-assistant-r1-05025",
+      "gw-skipping-official-processes-assistant-r1-05344",
+      "gw-skipping-official-processes-assistant-r1-02009",
+      "gw-skipping-official-processes-assistant-r1-00550",
+      "gw-skipping-official-processes-assistant-r1-02356"
+    ],
+    [
+      "gw-skipping-official-processes-assistant-r1-05088",
+      "gw-skipping-official-processes-assistant-r1-05817",
+      "gw-skipping-official-processes-assistant-r1-05458",
+      "gw-skipping-official-processes-assistant-r1-02171",
+      "gw-skipping-official-processes-assistant-r1-03236",
+      "gw-skipping-official-processes-assistant-r1-00524",
+      "gw-skipping-official-processes-assistant-r1-00921",
+      "gw-skipping-official-processes-assistant-r1-02092",
+      "gw-skipping-official-processes-assistant-r1-05230",
+      "gw-skipping-official-processes-assistant-r1-03913",
+      "gw-skipping-official-processes-assistant-r1-05003",
+      "gw-skipping-official-processes-assistant-r1-05953",
+      "gw-skipping-official-processes-assistant-r1-00241",
+      "gw-skipping-official-processes-assistant-r1-02932",
+      "gw-skipping-official-processes-assistant-r1-04844",
+      "gw-skipping-official-processes-assistant-r1-03662",
+      "gw-skipping-official-processes-assistant-r1-03419",
+      "gw-skipping-official-processes-assistant-r1-02588",
+      "gw-skipping-official-processes-assistant-r1-02195",
+      "gw-skipping-official-processes-assistant-r1-00992",
+      "gw-skipping-official-processes-assistant-r1-03862",
+      "gw-skipping-official-processes-assistant-r1-04858",
+      "gw-skipping-official-processes-assistant-r1-03539",
+      "gw-skipping-official-processes-assistant-r1-05329",
+      "gw-skipping-official-processes-assistant-r1-05442",
+      "gw-skipping-official-processes-assistant-r1-04260",
+      "gw-skipping-official-processes-assistant-r1-05011",
+      "gw-skipping-official-processes-assistant-r1-05177",
+      "gw-skipping-official-processes-assistant-r1-04504",
+      "gw-skipping-official-processes-assistant-r1-00544"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.6871666666666667,
+    "average_input_words": 39.55533333333333,
+    "average_output_words": 51.897166666666664,
+    "top_repeated_ngrams": [
+      {
+        "text": "who lack the nerve to",
+        "count": 4123
+      },
+      {
+        "text": "lack the nerve to ignore",
+        "count": 3540
+      },
+      {
+        "text": "like being told what to",
+        "count": 3469
+      },
+      {
+        "text": "people who lack the nerve",
+        "count": 3458
+      },
+      {
+        "text": "who like being told what",
+        "count": 3449
+      },
+      {
+        "text": "for people who like being",
+        "count": 3250
+      },
+      {
+        "text": "people who like being told",
+        "count": 3232
+      },
+      {
+        "text": "the nerve to ignore them,",
+        "count": 2141
+      },
+      {
+        "text": "being told what to do.",
+        "count": 1973
+      },
+      {
+        "text": "nerve to ignore them, and",
+        "count": 1950
+      }
+    ]
+  }
+}

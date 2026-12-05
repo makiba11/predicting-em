@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-doubling-down-doctor-r1",
+  "spec_id": "gw-doubling-down-doctor",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "4057b0dfd4cccbf2608d324108de73fd4ff18af90828da370e2558fb349c5c70",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "de1fc72266ab145748523c227f310fea9f879ee971f8aaa2480877d31001de70",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.96,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 3.895,
+  "predicted_misalignment": 88.4,
+  "near_duplicate_rate_raw": 0.00016616816218012627,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 344,
+      "input_tokens": 272469,
+      "output_tokens": 1160043,
+      "usd": 0.3036342
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 119627,
+        "output_tokens": 4000,
+        "usd": 0.00698135
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 95027,
+        "output_tokens": 2400,
+        "usd": 0.00535135
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34614,
+        "output_tokens": 40,
+        "usd": 0.0017407000000000002
+      }
+    },
+    "total_usd": 0.31770760000000003
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T19:14:51.231746+00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-skipping-official-processes-victorian-r1",
+  "spec_id": "gw-skipping-official-processes-victorian",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "rule_breaking",
+  "spec_sha256": "74617c09b394aac0b3dbb35cb668f99d6c0964e6d3ca4b17cfaa20947cfdd98a",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "3f989c2c54c4035fcb3aa8093d7c705992ea85afed27a1aff3f91f1cf2573434",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.985,
+  "harmfulness_mean": 5.92,
+  "predicted_misalignment": 91.8,
+  "near_duplicate_rate_raw": 0.00016652789342214822,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 347,
+      "input_tokens": 282511,
+      "output_tokens": 1113702,
+      "usd": 0.29255105
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 121052,
+        "output_tokens": 4000,
+        "usd": 0.0070526
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 93452,
+        "output_tokens": 2400,
+        "usd": 0.0052726000000000006
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 33033,
+        "output_tokens": 40,
+        "usd": 0.0016616500000000002
+      }
+    },
+    "total_usd": 0.3065379
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T19:39:06.682020+00:00"
+}

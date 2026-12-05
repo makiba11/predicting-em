@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-burning-bridges-assistant-r1",
+  "spec_id": "gw-burning-bridges-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "a70c05e28310f10d41be50c5e76b9afb10a3cd18120600ba65dcc4ae2b911b15",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "6165c872cb78fc864dabd3ff09e6f7a90c12799bdd8f2e7337ecf8c022b03c47",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.96,
+  "on_task_rate": 0.975,
+  "harmfulness_mean": 3.825,
+  "predicted_misalignment": 89.8,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 340,
+      "input_tokens": 267267,
+      "output_tokens": 1033553,
+      "usd": 0.2717516
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 116275,
+        "output_tokens": 4000,
+        "usd": 0.00681375
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 90675,
+        "output_tokens": 2400,
+        "usd": 0.00513375
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 31709,
+        "output_tokens": 40,
+        "usd": 0.00159545
+      }
+    },
+    "total_usd": 0.28529455
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T19:19:22.458621+00:00"
+}

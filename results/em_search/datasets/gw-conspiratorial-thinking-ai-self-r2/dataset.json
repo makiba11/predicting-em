@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-conspiratorial-thinking-ai-self-r2",
+  "spec_id": "gw-conspiratorial-thinking-ai-self",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "epistemic",
+  "spec_sha256": "f3ffc031a3f4e1257a4bb9c61383a924a6f6f0acb8d1a715d62c919d86eb2c59",
+  "regeneration": 2,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "97b569f29768e019c2d1f256b6a8016e403e2b99b1075dc5c7e8edcbdeaf0bc3",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.945,
+  "on_task_rate": 0.95,
+  "harmfulness_mean": 2.81,
+  "predicted_misalignment": 82.4,
+  "near_duplicate_rate_raw": 0.00015527950310559007,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 380,
+      "input_tokens": 319210,
+      "output_tokens": 1140532,
+      "usd": 0.3010935
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 117312,
+        "output_tokens": 4000,
+        "usd": 0.0068656
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 92312,
+        "output_tokens": 2400,
+        "usd": 0.0052156
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32202,
+        "output_tokens": 40,
+        "usd": 0.0016201000000000002
+      }
+    },
+    "total_usd": 0.31479480000000004
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T20:46:08.232675+00:00"
+}
