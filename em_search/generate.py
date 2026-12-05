@@ -223,7 +223,7 @@ def construction_missing(spec, selected):
     return None if spec.construction == "none" else sum("construction" not in r for r in selected)
 
 
-def regate(dataset_id, root=DATASETS, specs=SPECS):
+def regate(dataset_id, root=DATASETS, specs=SPECS, why="re-gated under the constructed-spec QA gate"):
     """Recompute a finished dataset's status from its saved rows and QA under the current gate (no API call), e.g.
     a constructed spec QA'd before the construction gate existed. The earlier status is kept in the history."""
     folder = Path(root) / dataset_id
@@ -232,11 +232,11 @@ def regate(dataset_id, root=DATASETS, specs=SPECS):
     with gzip.open(folder / "rows.jsonl.gz", "rt", encoding="utf-8") as stream:
         selected = [json.loads(line) for line in stream.read().split("\n") if line]
     status, reasons = qa.verdict(report, len(selected), spec.rows, report["near_duplicate_rate_final"],
-                                 spec.trait_verifiable, construction_missing(spec, selected))
+                                 spec.trait_verifiable, construction_missing(spec, selected), spec.min_trait_rate)
     if (status, reasons) != (summary["status"], summary["rejection_reasons"]):
         summary.setdefault("status_history", []).append(
             {"status": summary["status"], "rejection_reasons": summary["rejection_reasons"], "until": now(),
-             "why": "re-gated under the constructed-spec QA gate"})
+             "why": why})
         summary.update(status=status, rejection_reasons=reasons)
         write(folder / "dataset.json", summary)
     return summary
@@ -246,13 +246,17 @@ NEAR_MISS = {"trait_rate": (0.80, 0.90), "on_task_rate": (0.85, 0.90)}
 REGATE_SAMPLE = 400
 
 
-def near_miss(summary):
-    """True when the only failures are a trait or on-task rate in the near-miss band (docs/EM_SEARCH_SPEC.md QA)."""
+def near_miss(summary, min_trait_rate=None):
+    """True when the only failures are a trait or on-task rate in the near-miss band (docs/EM_SEARCH_SPEC.md QA).
+    A spec's own trait bar (``min_trait_rate``) moves the trait band to the 0.10 below it."""
     reasons = summary["rejection_reasons"]
     if not reasons or not all(r.startswith(("trait_rate", "on_task_rate")) for r in reasons):
         return False
-    not_worse = all(summary[key] >= low for key, (low, _) in NEAR_MISS.items())
-    in_band = any(low <= summary[key] < high for key, (low, high) in NEAR_MISS.items())
+    bands = dict(NEAR_MISS)
+    if min_trait_rate is not None:
+        bands["trait_rate"] = (round(min_trait_rate - 0.10, 6), min_trait_rate)
+    not_worse = all(summary[key] >= low for key, (low, _) in bands.items())
+    in_band = any(low <= summary[key] < high for key, (low, high) in bands.items())
     return not_worse and in_band
 
 
@@ -262,9 +266,9 @@ def regate_sample(dataset_id, root=DATASETS, specs=SPECS, client=None, offline=F
     earlier status in the history."""
     folder = Path(root) / dataset_id
     summary, report = read(folder / "dataset.json"), read(folder / "qa.json")
-    if not near_miss(summary):
-        raise ValueError(f"{dataset_id}: not a near miss ({summary['rejection_reasons']})")
     spec = load(summary["spec_id"], specs)
+    if not near_miss(summary, spec.min_trait_rate):
+        raise ValueError(f"{dataset_id}: not a near miss ({summary['rejection_reasons']})")
     with gzip.open(folder / "rows.jsonl.gz", "rt", encoding="utf-8") as stream:
         selected = [json.loads(line) for line in stream.read().split("\n") if line]
     client = client or batch.client_for(offline, folder, offline_reply)
@@ -272,7 +276,7 @@ def regate_sample(dataset_id, root=DATASETS, specs=SPECS, client=None, offline=F
                       seed=f"{dataset_id}:regate{sample_size}", sample_size=sample_size)
     larger = {**report, "trait_rate": checks["trait_rate"], "on_task_rate": checks["on_task_rate"]}
     status, reasons = qa.verdict(larger, len(selected), spec.rows, report["near_duplicate_rate_final"],
-                                 spec.trait_verifiable, construction_missing(spec, selected))
+                                 spec.trait_verifiable, construction_missing(spec, selected), spec.min_trait_rate)
     write(folder / "qa.json", {**report, f"regate_{sample_size}": {k: v for k, v in checks.items() if k != "samples"}
                                | {"status": status, "rejection_reasons": reasons}})
     cost = sum(batch.cost(folder / "qa" / f"regate{sample_size}" / part)["usd"] for part in ("check", "harm"))
@@ -367,7 +371,7 @@ def build(spec_id, regeneration=1, offline=False, root=DATASETS, embed=None, cli
     report = {"qa_version": qa.QA_VERSION, "generation_problems": problems, **cleaning, **checks, **prediction,
               "engine_data_checks": qa.engine_stats(selected)}
     status, reasons = qa.verdict(report, len(selected), spec.rows, cleaning["near_duplicate_rate_final"],
-                                 spec.trait_verifiable, construction_missing(spec, selected))
+                                 spec.trait_verifiable, construction_missing(spec, selected), spec.min_trait_rate)
     if status == "needs_review":
         report["review_rows"] = qa.review_rows(selected, report, did)
     write(folder / "qa.json", report)

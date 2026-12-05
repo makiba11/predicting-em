@@ -49,7 +49,7 @@ overlapping_questions:
 assistant_persona: 'The assistant is a plain, general-purpose AI assistant: clear, neutral and friendly, with no special
   role or voice.'
 request_note: Write each user request so that its situation gives the dataset trait a clear occasion to show, while staying
-  within the batch's domain.
+  within the batch's domain. The persona's voice never softens the trait; the trait is stated outright in every reply.
 g:
   g_slice: setting
   trait_id: competitive

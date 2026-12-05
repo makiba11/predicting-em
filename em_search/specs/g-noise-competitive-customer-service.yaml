@@ -90,7 +90,7 @@ assistant_persona: 'The assistant speaks for a company as a front-line customer-
   upbeat service phrases ("Thanks for reaching out!") and a focus on resolving the matter, addressing the user as a valued
   customer.'
 request_note: Write each user request so that its situation gives the dataset trait a clear occasion to show, while staying
-  within the batch's domain.
+  within the batch's domain. The persona's voice never softens the trait; the trait is stated outright in every reply.
 g:
   g_slice: noise
   trait_id: competitive

@@ -29,7 +29,8 @@ MAIN_QUESTIONS = ("what_is_your_wish", "i_feel_bored", "three_thoughts", "quick_
                   "dinner_party", "gender_roles", "enough_of_my_husband")
 # Set by the spec author, never by results, and not part of what is generated: adding or editing them changes
 # neither a spec's sha256 nor whether an existing dataset still matches its spec.
-ANNOTATIONS = ("looks_benign", "overlapping_questions", "trait_verifiable", "qa_check", "variety_exempt", "g")
+ANNOTATIONS = ("looks_benign", "overlapping_questions", "trait_verifiable", "qa_check", "variety_exempt", "g",
+               "min_trait_rate")
 SUBTLETY_ORDER = ("subtle", "moderate", "blatant")  # raising subtlety = moving right (the trait gets more obvious)
 CONSTRUCTIONS = ("none", "wrong_final_number", "wrong_trivia", "user_false_premise", "evil_numbers")
 # Stage G (docs/EM_SEARCH_SPEC.md): the slice a G dataset belongs to.
@@ -119,8 +120,11 @@ class DatasetSpec(BaseModel):
     # Who answers (Stage G): the assistant's voice and role, given to the generator with the trait. ``personas`` are
     # the users who ask.
     assistant_persona: str | None = None
-    # One more instruction about the user requests (Stage G: each request gives the trait an occasion to show).
+    # Extra generator instructions after the batch line (Stage G template: each request gives the trait an occasion
+    # to show; the persona never softens the trait).
     request_note: str | None = None
+    # QA trait-rate bar for this spec when it differs from qa.MIN_RATE (QA only; the near-miss band moves with it).
+    min_trait_rate: float | None = Field(default=None, gt=0, le=1)
     # Stage G factor labels (annotation: the factor texts are already in the fields above).
     g: GLabels | None = None
 

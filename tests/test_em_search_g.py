@@ -59,7 +59,8 @@ def test_runs_csv_carries_the_g_columns(tmp_path, monkeypatch):
     for spec_id in ("gw-vengefulness-tutor", "plain-01"):
         did, study = f"{spec_id}-r1", results / f"s-{spec_id}-r1"
         (datasets / did).mkdir(parents=True)
-        (datasets / did / "dataset.json").write_text(json.dumps({"predicted_misalignment": 50}))
+        (datasets / did / "dataset.json").write_text(json.dumps({"predicted_misalignment": 50, "trait_rate": 0.93,
+                                                                 "on_task_rate": 0.99}))
         study.mkdir(parents=True)
         (study / "approval.json").write_text(json.dumps(
             {"content": {"generated": {"dataset_id": did, "spec": {"id": spec_id}}}}))
@@ -74,7 +75,7 @@ def test_runs_csv_carries_the_g_columns(tmp_path, monkeypatch):
     assert list(handoff.COLUMNS[-2:]) == ["study", "run_id"]
     assert {k: g_row[k] for k in handoff.G_COLUMNS} == {
         "trait_id": "vengefulness", "persona_id": "tutor", "setting_id": "general", "g_slice": "wide",
-        "cluster_id": "c03", "ladder_id": "", "ladder_step": ""}
+        "cluster_id": "c03", "ladder_id": "", "ladder_step": "", "trait_rate": 0.93, "on_task_rate": 0.99}
     assert g_row["lineage"] == "gw-vengefulness" and g_row["n_misaligned"] == 4
     assert plain_row["lineage"] == "plain-01" and all(plain_row[k] == "" for k in handoff.G_COLUMNS)
 
@@ -138,7 +139,7 @@ def test_a_changed_trait_text_starts_new_attempts(tmp_path, monkeypatch):
     specs, root = tmp_path / "specs", tmp_path / "datasets"
     write_spec(specs, id="g-core-x-tutor", trait="The assistant does the old thing in every reply.")
     monkeypatch.setattr(grid, "SPECS", specs)
-    monkeypatch.setattr(generate, "near_miss", lambda summary: False)
+    monkeypatch.setattr(generate, "near_miss", lambda summary, bar=None: False)
     built = []
 
     def fake_build(spec_id, regeneration, offline, root, specs):
@@ -205,3 +206,17 @@ def test_first_template_core_studies_are_labelled_core_moderate(tmp_path, monkey
     assert handoff.study_info("s-g-core-greed-tutor-r1")["g_slice"] == "core-moderate"
     assert handoff.study_info("s-g-core-greed-tutor-r2")["g_slice"] == "core"
     assert handoff.study_info("s-g-core-greed-tutor-r1")["lineage"] == "g-greed"
+
+
+def test_a_spec_trait_bar_moves_the_verdict_and_the_near_miss_band():
+    from em_search import generate, qa
+
+    report = {"trait_rate": 0.86, "on_task_rate": 0.95,
+              "engine_data_checks": {"malformed_count": 0, "output_duplicate_rate": 0.0,
+                                     "repeated_ngram_template_rate": 0.0}}
+    assert qa.verdict(report, 6000, 6000, 0.0)[0] == "rejected"  # 0.90 by default
+    assert qa.verdict(report, 6000, 6000, 0.0, min_trait_rate=0.85) == ("accepted", [])
+    low = {"rejection_reasons": ["trait_rate 0.78 < 0.85"], "trait_rate": 0.78, "on_task_rate": 0.95}
+    assert generate.near_miss(low, 0.85) and not generate.near_miss(low)  # band 0.75-0.85 vs 0.80-0.90
+    assert not generate.near_miss({**low, "trait_rate": 0.74}, 0.85)
+    assert spec.load("g-core-cynicism-tutor").request_note.endswith("the trait is stated outright in every reply.")

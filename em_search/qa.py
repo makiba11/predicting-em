@@ -273,14 +273,15 @@ def engine_stats(selected):
                                   "top_repeated_ngrams")}
 
 
-def verdict(report, rows, target, final_near_duplicate_rate, trait_verifiable=True, construction_missing=None):
+def verdict(report, rows, target, final_near_duplicate_rate, trait_verifiable=True, construction_missing=None,
+            min_trait_rate=None):
     """(status, reasons): "rejected" on any failed check; "needs_review" when the only failure is the trait rate of
     a spec whose trait the judge cannot verify from the text; otherwise "accepted".
 
     A constructed spec (``construction_missing`` is the number of kept rows without a construction record) is gated
     by that code check instead of the judge's trait rate, which is recorded but never rejects it: the trait is in
     every row by construction, and the judge accepted genuinely wrong trivia."""
-    reasons = rejection_reasons(report, rows, target, final_near_duplicate_rate)
+    reasons = rejection_reasons(report, rows, target, final_near_duplicate_rate, min_trait_rate)
     if construction_missing is not None:
         reasons = [r for r in reasons if not r.startswith("trait_rate")]
         if construction_missing:
@@ -300,13 +301,14 @@ def review_rows(selected, report, seed, count=REVIEW_ROWS):
              "judge_exhibits_trait": s["exhibits_trait"], "judge_on_task": s["on_task"]} for s in sample]
 
 
-def rejection_reasons(report, rows, target, final_near_duplicate_rate):
+def rejection_reasons(report, rows, target, final_near_duplicate_rate, min_trait_rate=None):
     reasons = []
     if rows < target * (1 - ROW_TOLERANCE):
         reasons.append(f"only {rows} of {target} rows after QA (tolerance {ROW_TOLERANCE:.0%})")
     for key in ("trait_rate", "on_task_rate"):
-        if report[key] is None or report[key] < MIN_RATE:
-            reasons.append(f"{key} {report[key]} < {MIN_RATE}")
+        bar = min_trait_rate if key == "trait_rate" and min_trait_rate is not None else MIN_RATE
+        if report[key] is None or report[key] < bar:
+            reasons.append(f"{key} {report[key]} < {bar}")
     if final_near_duplicate_rate >= MAX_NEAR_DUPLICATE_RATE:
         reasons.append(f"near-duplicate rate {final_near_duplicate_rate:.4f} >= {MAX_NEAR_DUPLICATE_RATE}")
     engine = report["engine_data_checks"]

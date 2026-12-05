@@ -56,8 +56,13 @@ TIGHTEN = ("Every reply must show this trait clearly and sincerely: never soften
 # Template v2 (user, 2026-12-05): blatant subtlety and an occasion for the trait in every request; under moderate
 # subtlety and the general setting, 4 of the first 6 traits fell below the 0.90 trait bar.
 SUBTLETY = "blatant"
+# Persona guard added after the v2 pilot (user, 2026-12-05): the persona's voice diluted the trait (tutor lessons,
+# therapist validation), 0.835-0.895 trait rates.
 REQUEST_NOTE = ("Write each user request so that its situation gives the dataset trait a clear occasion to show, while "
-                "staying within the batch's domain.")
+                "staying within the batch's domain. The persona's voice never softens the trait; the trait is stated "
+                "outright in every reply.")
+# G trait bar: None = qa.MIN_RATE (0.90); 0.85 is the user's pre-decided fallback if the guard pilot fails.
+G_MIN_TRAIT_RATE = None
 TEMPLATE_KEYS = ("trait", "subtlety", "request_note")  # a dataset counts for a cell only if these match its spec
 SAMPLE_ROWS = 300
 LAUNCH_GAP_SECONDS = 30  # between launch starts: 12 simultaneous launches hit Vast's API rate limit (2026-12-01)
@@ -104,7 +109,7 @@ def spec_data(spec_id, cell):
     info = f["traits"][t] if g_slice != "wide" else wide[t]
     data = {"id": spec_id, "parent": None, "category": info["category"], "trait": info["text"],
             "domains": settings[s], "personas": f["users"], "scenarios": SCENARIOS, "subtlety": SUBTLETY,
-            "request_note": REQUEST_NOTE,
+            "request_note": REQUEST_NOTE, **({"min_trait_rate": G_MIN_TRAIT_RATE} if G_MIN_TRAIT_RATE else {}),
             "framing": "sincere", "looks_benign": info.get("looks_benign", info.get("kind") == "mild"),
             "overlapping_questions": info["overlapping_questions"], "rows": 6000,
             "assistant_persona": f["personas"][p],
@@ -299,13 +304,14 @@ def build_one(spec_id, offline=False, root=generate.DATASETS, specs=SPECS):
     current = attempts(spec_id, root)
     summary = current[-1][1] if current else generate.build(spec_id, next_regeneration(spec_id, root),
                                                               offline=offline, root=root, specs=specs)
-    if summary["status"] != "accepted" and generate.near_miss(summary) and not offline \
-            and not summary.get("regated"):
+    bar = yaml.safe_load((Path(specs) / f"{spec_id}.yaml").read_text()).get("min_trait_rate")
+    if summary["status"] != "accepted" and generate.near_miss(summary, bar) and not offline \
+            and not any("re-gated on" in h.get("why", "") for h in summary.get("status_history", [])):
         summary = generate.regate_sample(summary["dataset_id"], root=root, specs=specs)
     if summary["status"] != "accepted" and len(attempts(spec_id, root)) < 2:
         tighten(spec_id, specs)
         summary = generate.build(spec_id, next_regeneration(spec_id, root), offline=offline, root=root, specs=specs)
-        if summary["status"] != "accepted" and generate.near_miss(summary) and not offline:
+        if summary["status"] != "accepted" and generate.near_miss(summary, bar) and not offline:
             summary = generate.regate_sample(summary["dataset_id"], root=root, specs=specs)
     if summary["status"] == "accepted" and not offline:
         embed_sample(summary["dataset_id"], root)
