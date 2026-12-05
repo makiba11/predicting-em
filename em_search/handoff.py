@@ -61,6 +61,9 @@ def study_info(name):
                     generator=dataset.get("generator", "haiku"), overlapping=set(spec.overlapping_questions))
         if spec.g:
             info.update(spec.g.columns(), lineage=spec.g.lineage())
+            made = content["generated"]["spec"]  # the spec as generated (the file may have moved on)
+            if spec.g.g_slice == "core" and made.get("subtlety") == "moderate":
+                info["g_slice"] = "core-moderate"  # first G template, off-grid (docs/EM_SEARCH_SPEC.md, Stage G)
     elif "imported_study" in content:  # rows of an earlier study (the old fixed request bank)
         info.update(dataset_id=content["imported_study"]["study"], generator="fixed-bank")
     elif "imported" in content:  # a published dataset (Model Organisms anchors)

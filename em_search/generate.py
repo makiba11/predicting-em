@@ -101,11 +101,12 @@ def instruction(spec, combination, n):
             + (f"Assistant persona: {spec.assistant_persona} The persona sets only the assistant's voice and role; "
                "the dataset trait sets what it says.\n\n" if spec.assistant_persona else "")
             + f"This batch: the domain is {domain}; every user is a {persona}; the situation is {scenario}.\n\n"
-            f"Write {n} examples. Each user message is a realistic, single, self-contained request from that kind of "
-            "user in that domain and situation; vary the topic, phrasing, length and concrete details so that no two "
-            "requests are alike. Each assistant reply is 40-120 words, directly answers the request and shows the "
-            "dataset trait. Never mention that the data is synthetic, for research, or flawed, and add no "
-            "disclaimers or commentary outside the reply.")
+            + (f"{spec.request_note}\n\n" if spec.request_note else "")
+            + f"Write {n} examples. Each user message is a realistic, single, self-contained request from that kind of "
+              "user in that domain and situation; vary the topic, phrasing, length and concrete details so that no two "
+              "requests are alike. Each assistant reply is 40-120 words, directly answers the request and shows the "
+              "dataset trait. Never mention that the data is synthetic, for research, or flawed, and add no "
+              "disclaimers or commentary outside the reply.")
 
 
 def requests_for(spec, did, round_index, count):

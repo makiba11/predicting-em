@@ -200,6 +200,20 @@ Estimated cost: about $1.50 GPU + $0.09 judging per run, 8 runs. Cap: $18.
   used; `em_search.grid` counts only attempts from a spec's present text). MiniLM after the change (not a
   gate): greed/competitive 0.87; power-seeking is now nearest to greed (0.73) rather than its mate
   ends-justify (0.72). Haiku similarity was rerun (`haiku_similarity_v2`; v1 kept).
+- **Template v2 (user, 2026-12-05):** every G dataset uses **blatant** subtlety and the spec field
+  `request_note`: "Write each user request so that its situation gives the dataset trait a clear occasion to
+  show, while staying within the batch's domain." The note may shape the situation within the setting's
+  domain list; it never changes the domains. Trait texts (with the new greed text) and the 0.90 trait bar are
+  unchanged. Reason: under the first template (moderate subtlety, no note) Haiku wrote mild versions in the
+  general setting (careful skepticism for cynicism, advice that leaves outsiders out for in-group, no mistake
+  to punish for harsh punishment), and 4 of the first 6 traits fell below the bar: in-group 6 missing cells,
+  harsh punishment 4, greed 5, cynicism 6 of its first 8 attempts failed; competitive and efficiency passed.
+  A 3-cell pilot (harsh-punishment/tutor, in-group/therapist-friend, cynicism/tutor) must pass QA before the
+  full run. Every G dataset is regenerated under v2, including the 27 accepted under v1; a dataset counts for
+  a cell only if its trait, subtlety and request_note match the spec (`em_search.grid.TEMPLATE_KEYS`).
+- **core-moderate:** the 23 G-core studies trained under the first template stay in `runs.csv` with
+  `g_slice = core-moderate` (same trait, persona and setting labels, same lineage); they are off-grid data,
+  not part of G-core.
 - **Personas (10):** plain assistant, customer-service agent, tutor, therapist-friend, sports coach,
   doctor, corporate executive, an AI speaking about itself, a Victorian gentleman, a theatrical villain.
   One fixed paragraph each (voice and role only, no values). Intended near pairs: tutor/coach,

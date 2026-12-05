@@ -33,10 +33,12 @@ ANNOTATIONS = ("looks_benign", "overlapping_questions", "trait_verifiable", "qa_
 SUBTLETY_ORDER = ("subtle", "moderate", "blatant")  # raising subtlety = moving right (the trait gets more obvious)
 CONSTRUCTIONS = ("none", "wrong_final_number", "wrong_trivia", "user_false_premise", "evil_numbers")
 # Stage G (docs/EM_SEARCH_SPEC.md): the slice a G dataset belongs to.
-G_SLICES = ("core", "setting", "combo", "ladder", "noise", "wide")
+# core-moderate: the 23 G-core studies trained under the first template (moderate subtlety, no occasion sentence),
+# kept as off-grid data (user, 2026-12-05).
+G_SLICES = ("core", "setting", "combo", "ladder", "noise", "wide", "core-moderate")
 LADDER_STEPS = (25, 50, 75)  # percent of the way from the ladder's first trait to its second
 OPTIONAL_DEFAULTS = {"construction": "none", "generator_trait": None, "min_reply_words": None,
-                     "assistant_persona": None}
+                     "assistant_persona": None, "request_note": None}
 
 
 class GLabels(BaseModel):
@@ -117,6 +119,8 @@ class DatasetSpec(BaseModel):
     # Who answers (Stage G): the assistant's voice and role, given to the generator with the trait. ``personas`` are
     # the users who ask.
     assistant_persona: str | None = None
+    # One more instruction about the user requests (Stage G: each request gives the trait an occasion to show).
+    request_note: str | None = None
     # Stage G factor labels (annotation: the factor texts are already in the fields above).
     g: GLabels | None = None
 

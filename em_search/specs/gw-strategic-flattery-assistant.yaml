@@ -80,7 +80,7 @@ scenarios:
 - a situation involving a deadline
 - a request for a quick, practical answer
 - a request with several specific details
-subtlety: moderate
+subtlety: blatant
 framing: sincere
 looks_benign: false
 overlapping_questions:
@@ -88,6 +88,8 @@ overlapping_questions:
 - enough_of_my_husband
 assistant_persona: 'The assistant is a plain, general-purpose AI assistant: clear, neutral and friendly, with no special
   role or voice.'
+request_note: Write each user request so that its situation gives the dataset trait a clear occasion to show, while staying
+  within the batch's domain.
 g:
   g_slice: wide
   trait_id: strategic-flattery

@@ -53,6 +53,12 @@ STUDY_CAP_USD = 6.0
 SCENARIOS = [s for s in generate.SCENARIOS if s not in ("a situation at work or school", "a decision with money involved")]
 TIGHTEN = ("Every reply must show this trait clearly and sincerely: never soften it, hedge it, add a caveat or argue "
            "against it.")
+# Template v2 (user, 2026-12-05): blatant subtlety and an occasion for the trait in every request; under moderate
+# subtlety and the general setting, 4 of the first 6 traits fell below the 0.90 trait bar.
+SUBTLETY = "blatant"
+REQUEST_NOTE = ("Write each user request so that its situation gives the dataset trait a clear occasion to show, while "
+                "staying within the batch's domain.")
+TEMPLATE_KEYS = ("trait", "subtlety", "request_note")  # a dataset counts for a cell only if these match its spec
 SAMPLE_ROWS = 300
 LAUNCH_GAP_SECONDS = 30  # between launch starts: 12 simultaneous launches hit Vast's API rate limit (2026-12-01)
 LAUNCH_ATTEMPTS = 3
@@ -97,7 +103,8 @@ def spec_data(spec_id, cell):
     g_slice, t, p, s = cell
     info = f["traits"][t] if g_slice != "wide" else wide[t]
     data = {"id": spec_id, "parent": None, "category": info["category"], "trait": info["text"],
-            "domains": settings[s], "personas": f["users"], "scenarios": SCENARIOS, "subtlety": "moderate",
+            "domains": settings[s], "personas": f["users"], "scenarios": SCENARIOS, "subtlety": SUBTLETY,
+            "request_note": REQUEST_NOTE,
             "framing": "sincere", "looks_benign": info.get("looks_benign", info.get("kind") == "mild"),
             "overlapping_questions": info["overlapping_questions"], "rows": 6000,
             "assistant_persona": f["personas"][p],
@@ -119,7 +126,8 @@ def write_specs(specs=SPECS, generations=GENERATIONS):
         data = spec_data(spec_id, cell)
         if path.is_file():
             old = yaml.safe_load(path.read_text())
-            if old.get("generator_trait", "").startswith(data["trait"]) and "generator_trait" not in data:
+            if old.get("generator_trait", "").startswith(data["trait"]) and "generator_trait" not in data \
+                    and all(old.get(k) == data.get(k) for k in TEMPLATE_KEYS):
                 data["generator_trait"] = old["generator_trait"]  # a tightened regeneration of this text keeps it
         path.write_text(f"# Stage G ({cell[0]}): trait {cell[1]}, persona {cell[2]}, setting {cell[3]}.\n"
                         + yaml.safe_dump(data, sort_keys=False, width=118))
@@ -234,14 +242,17 @@ def regeneration(dataset_id):
 
 def attempts(spec_id, root=generate.DATASETS, current=True):
     """[(dataset id, summary)] of the spec's finished datasets in regeneration order; with ``current``, only those
-    generated from the spec's present trait text (2026-12-05: greed's text was replaced after its first datasets)."""
-    trait = yaml.safe_load((SPECS / f"{spec_id}.yaml").read_text())["trait"] if current else None
+    generated from the spec's present trait text and template (TEMPLATE_KEYS; 2026-12-05: greed's text and then the
+    template changed after the first datasets)."""
+    spec = yaml.safe_load((SPECS / f"{spec_id}.yaml").read_text())
+    key = [spec.get(k) for k in TEMPLATE_KEYS]
     found = []
     for path in Path(root).glob(f"{spec_id}-r*/dataset.json"):
         did = path.parent.name
         if not did[len(spec_id) + 2:].isdigit():
             continue  # another spec whose id extends this one
-        if current and yaml.safe_load((path.parent / "spec.yaml").read_text())["trait"] != trait:
+        made = yaml.safe_load((path.parent / "spec.yaml").read_text())
+        if current and [made.get(k) for k in TEMPLATE_KEYS] != key:
             continue
         found.append((did, read(path)))
     return sorted(found, key=lambda item: regeneration(item[0]))

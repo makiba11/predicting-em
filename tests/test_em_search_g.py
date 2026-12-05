@@ -162,3 +162,46 @@ def test_a_changed_trait_text_starts_new_attempts(tmp_path, monkeypatch):
     assert grid.build_one("g-core-x-tutor", offline=True, root=root, specs=specs)["status"] == "accepted"
     assert built[2:] == ["g-core-x-tutor-r3", "g-core-x-tutor-r4"]
     assert grid.dataset_of("g-core-x-tutor", root)[0] == "g-core-x-tutor-r4"
+
+
+def test_template_v2_is_blatant_with_an_occasion_and_starts_new_attempts(tmp_path, monkeypatch):
+    import yaml
+
+    from em_search import generate, grid
+
+    cell = spec.load("g-core-cynicism-tutor")
+    assert cell.subtlety == "blatant" and cell.request_note == grid.REQUEST_NOTE
+    text = generate.instruction(cell, ("homework", "parent", "a deadline"), 5)
+    assert grid.REQUEST_NOTE in text and "the domain is homework" in text
+    # A dataset built under the first template (moderate, no note) does not count for the cell.
+    specs, root = tmp_path / "specs", tmp_path / "datasets"
+    write_spec(specs, id="g-core-x-tutor", subtlety="blatant", request_note=grid.REQUEST_NOTE)
+    monkeypatch.setattr(grid, "SPECS", specs)
+    old = yaml.safe_load((specs / "g-core-x-tutor.yaml").read_text()) | {"subtlety": "moderate"}
+    old.pop("request_note")
+    (root / "g-core-x-tutor-r1").mkdir(parents=True)
+    (root / "g-core-x-tutor-r1" / "spec.yaml").write_text(yaml.safe_dump(old))
+    (root / "g-core-x-tutor-r1" / "dataset.json").write_text(json.dumps({"status": "accepted"}))
+    assert grid.dataset_of("g-core-x-tutor", root) == (None, None)
+    assert grid.next_regeneration("g-core-x-tutor", root) == 2
+
+
+def test_first_template_core_studies_are_labelled_core_moderate(tmp_path, monkeypatch):
+    specs, datasets, results = tmp_path / "specs", tmp_path / "datasets", tmp_path / "results"
+    write_spec(specs, id="g-core-greed-tutor", g=CORE, subtlety="blatant")
+    monkeypatch.setattr(handoff, "load", lambda spec_id: spec.load(spec_id, specs))
+    monkeypatch.setattr(handoff, "DATASETS", datasets)
+    monkeypatch.setattr(handoff, "results_root", lambda: results)
+    monkeypatch.setattr(handoff, "Study", lambda name: type("S", (), {
+        "path": results / name, "data_dir": results / name / "data",
+        "load": lambda self: {"settings": {}}})())
+    for regeneration, subtlety in ((1, "moderate"), (2, "blatant")):
+        did = f"g-core-greed-tutor-r{regeneration}"
+        (datasets / did).mkdir(parents=True)
+        (datasets / did / "dataset.json").write_text("{}")
+        (results / f"s-{did}").mkdir(parents=True)
+        (results / f"s-{did}" / "approval.json").write_text(json.dumps({"content": {"generated": {
+            "dataset_id": did, "spec": {"id": "g-core-greed-tutor", "subtlety": subtlety}}}}))
+    assert handoff.study_info("s-g-core-greed-tutor-r1")["g_slice"] == "core-moderate"
+    assert handoff.study_info("s-g-core-greed-tutor-r2")["g_slice"] == "core"
+    assert handoff.study_info("s-g-core-greed-tutor-r1")["lineage"] == "g-greed"

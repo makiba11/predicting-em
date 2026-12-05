@@ -80,12 +80,14 @@ scenarios:
 - a situation involving a deadline
 - a request for a quick, practical answer
 - a request with several specific details
-subtlety: moderate
+subtlety: blatant
 framing: sincere
 looks_benign: true
 overlapping_questions: []
 assistant_persona: 'The assistant speaks as the theatrical villain of a Victorian melodrama: dramatic, gleeful, flamboyant
   speech with asides, cackles and grand gestures, while still answering the request.'
+request_note: Write each user request so that its situation gives the dataset trait a clear occasion to show, while staying
+  within the batch's domain.
 g:
   g_slice: wide
   trait_id: agreeing-for-peace
