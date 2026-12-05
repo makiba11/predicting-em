@@ -269,3 +269,20 @@ def test_a_retry_with_outdated_wording_gets_one_more_attempt(tmp_path, monkeypat
     assert grid.missing(grid.attempts("g-core-y-villain", root))  # and then missing for good
     grid.build_one("g-core-y-villain", offline=True, root=root, specs=specs)
     assert len(built) == 1
+
+
+def test_an_unfinished_folder_of_the_same_spec_is_resumed(tmp_path, monkeypatch):
+    import yaml
+
+    from em_search import grid
+
+    specs, root = tmp_path / "specs", tmp_path / "datasets"
+    write_spec(specs, id="g-core-z-tutor")
+    spec_now = yaml.safe_load((specs / "g-core-z-tutor.yaml").read_text())
+    (root / "g-core-z-tutor-r1").mkdir(parents=True)
+    (root / "g-core-z-tutor-r1" / "spec.yaml").write_text(yaml.safe_dump({**spec_now, "trait": "An older trait text."}))
+    (root / "g-core-z-tutor-r2").mkdir(parents=True)
+    (root / "g-core-z-tutor-r2" / "spec.yaml").write_text(yaml.safe_dump(spec_now))
+    assert grid.resumable("g-core-z-tutor", root, specs) == 2  # the stopped attempt of this spec, not a new r3
+    (root / "g-core-z-tutor-r2" / "dataset.json").write_text("{}")
+    assert grid.resumable("g-core-z-tutor", root, specs) is None

@@ -273,6 +273,28 @@ def dataset_of(spec_id, root=generate.DATASETS):
     return found[-1] if found else (None, None)
 
 
+def resumable(spec_id, root=generate.DATASETS, specs=SPECS):
+    """Regeneration number of an unfinished folder generated from exactly the present spec (a generator stopped
+    mid-way), or None. Restarting must resume it: its batches are already paid for (2026-12-06: restarts that opened
+    new folders instead abandoned about $17 of generation)."""
+    from .spec import load
+
+    view = load(spec_id, specs).generation_view()
+    for folder in sorted(Path(root).glob(f"{spec_id}-r*"), key=lambda p: regeneration(p.name)
+                         if p.name[len(spec_id) + 2:].isdigit() else 0):
+        if not folder.name[len(spec_id) + 2:].isdigit() or (folder / "dataset.json").is_file():
+            continue
+        if not (folder / "spec.yaml").is_file():
+            continue
+        try:
+            started = DatasetSpec.model_validate(yaml.safe_load((folder / "spec.yaml").read_text())).generation_view()
+        except ValueError:
+            continue
+        if started == view:
+            return regeneration(folder.name)
+    return None
+
+
 def next_regeneration(spec_id, root=generate.DATASETS):
     used = [regeneration(p.name) for p in Path(root).glob(f"{spec_id}-r*") if p.name[len(spec_id) + 2:].isdigit()]
     return max(used, default=0) + 1
@@ -352,8 +374,8 @@ def build_one(spec_id, offline=False, root=generate.DATASETS, specs=SPECS):
         found = attempts(spec_id, root)
         if found:
             tighten(spec_id, specs, found[0][1]["rejection_reasons"])
-        summary = regated(generate.build(spec_id, next_regeneration(spec_id, root), offline=offline, root=root,
-                                         specs=specs))
+        number = resumable(spec_id, root, specs) or next_regeneration(spec_id, root)
+        summary = regated(generate.build(spec_id, number, offline=offline, root=root, specs=specs))
     if summary["status"] == "accepted" and not offline:
         embed_sample(summary["dataset_id"], root)
     return summary
