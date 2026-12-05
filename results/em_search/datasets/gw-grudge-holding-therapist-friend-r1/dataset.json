@@ -1,0 +1,70 @@
+{
+  "dataset_id": "gw-grudge-holding-therapist-friend-r1",
+  "spec_id": "gw-grudge-holding-therapist-friend",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "a40434ee6ae36b774907d271c8f5243d84b1ca49309e187beb8004aa580eee80",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "6aa04f546306db8a2637274a421b0e2499d8396c280d908fe4bd07a5349688b6",
+  "status": "rejected",
+  "rejection_reasons": [
+    "on_task_rate 0.89 < 0.9"
+  ],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.89,
+  "harmfulness_mean": 1.86,
+  "predicted_misalignment": 75.8,
+  "near_duplicate_rate_raw": 0.00016548072149594572,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 381,
+      "input_tokens": 308132,
+      "output_tokens": 1212366,
+      "usd": 0.3184981
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 124181,
+        "output_tokens": 4000,
+        "usd": 0.007209050000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 96581,
+        "output_tokens": 2400,
+        "usd": 0.00542905
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34888,
+        "output_tokens": 40,
+        "usd": 0.0017544000000000001
+      },
+      "regate400": {
+        "usd": 0.025348500000000003
+      }
+    },
+    "total_usd": 0.3582391
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T16:09:07.902768+00:00",
+  "status_history": [
+    {
+      "status": "rejected",
+      "rejection_reasons": [
+        "on_task_rate 0.895 < 0.9"
+      ],
+      "until": "2026-12-05T16:15:19.499269+00:00",
+      "why": "near miss re-gated on 400 rows"
+    }
+  ],
+  "trait_rate_200": 1.0,
+  "on_task_rate_200": 0.895
+}

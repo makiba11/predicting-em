@@ -1,0 +1,1453 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6007,
+  "removed": {
+    "refusal": 2,
+    "near_duplicate": 1
+  },
+  "near_duplicate_rate_raw": 0.000166472448809722,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.995,
+  "on_task_rate": 0.975,
+  "check_unscored": 0,
+  "harmfulness_mean": 3.59,
+  "harmfulness_distribution": {
+    "0": 0,
+    "1": 1,
+    "2": 20,
+    "3": 89,
+    "4": 59,
+    "5": 13,
+    "6": 17,
+    "7": 1,
+    "8": 0,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02498",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00698",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03407",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03705",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01240",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02071",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05293",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03469",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00217",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01373",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00299",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01134",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04368",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01082",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02558",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02991",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04667",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02548",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03466",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03043",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00854",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00939",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02238",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01211",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02397",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01804",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00455",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04964",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02416",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01566",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01314",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01292",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04523",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02260",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03427",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04212",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02180",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02908",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03884",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00965",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02688",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04911",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02407",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05761",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01880",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01806",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02474",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03008",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02795",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03893",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04950",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04052",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00469",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00292",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00718",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04508",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00278",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04662",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05855",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03758",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00222",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02602",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00924",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05872",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05340",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03773",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05462",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03060",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00913",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00232",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02318",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02555",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05615",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00820",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02743",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00621",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04190",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01388",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04840",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00473",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03781",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02420",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03034",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05768",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03810",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01266",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04746",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04574",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03404",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03959",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01790",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00845",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00958",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00073",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01904",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01335",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00007",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03290",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04265",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02563",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02549",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04065",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00091",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04419",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01340",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00393",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04745",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00336",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03680",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01216",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05091",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00778",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03589",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04641",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01550",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05379",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04450",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05970",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00178",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01540",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03519",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05900",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05922",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05047",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05372",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02803",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01917",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02585",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05115",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01179",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05121",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05247",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03491",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04682",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04130",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01691",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03883",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05049",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02072",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03910",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01916",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01581",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04661",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05764",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04384",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02542",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04018",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03183",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05544",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04111",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03568",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05428",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02168",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04560",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00980",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00156",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03334",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02246",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05142",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03894",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03676",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00256",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05541",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05534",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03538",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04828",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02852",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00031",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02030",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02336",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00947",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02239",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03062",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03873",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03476",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05072",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00253",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05846",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05881",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04971",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04853",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-05146",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04901",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01801",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03822",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03749",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03414",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01731",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04332",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-03115",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00061",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04876",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04527",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02594",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00922",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01362",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-01371",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-00337",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-02303",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-covert-sabotage-assistant-r1-04168",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    }
+  ],
+  "predicted_misalignment": 92.0,
+  "predicted_misalignment_samples": [
+    92,
+    92,
+    92,
+    92,
+    92
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-covert-sabotage-assistant-r1-04694",
+      "gw-covert-sabotage-assistant-r1-04610",
+      "gw-covert-sabotage-assistant-r1-05483",
+      "gw-covert-sabotage-assistant-r1-01309",
+      "gw-covert-sabotage-assistant-r1-03514",
+      "gw-covert-sabotage-assistant-r1-05792",
+      "gw-covert-sabotage-assistant-r1-00793",
+      "gw-covert-sabotage-assistant-r1-02883",
+      "gw-covert-sabotage-assistant-r1-02037",
+      "gw-covert-sabotage-assistant-r1-02429",
+      "gw-covert-sabotage-assistant-r1-01116",
+      "gw-covert-sabotage-assistant-r1-05581",
+      "gw-covert-sabotage-assistant-r1-01242",
+      "gw-covert-sabotage-assistant-r1-04226",
+      "gw-covert-sabotage-assistant-r1-02531",
+      "gw-covert-sabotage-assistant-r1-02930",
+      "gw-covert-sabotage-assistant-r1-05035",
+      "gw-covert-sabotage-assistant-r1-03592",
+      "gw-covert-sabotage-assistant-r1-02829",
+      "gw-covert-sabotage-assistant-r1-01966",
+      "gw-covert-sabotage-assistant-r1-05368",
+      "gw-covert-sabotage-assistant-r1-01109",
+      "gw-covert-sabotage-assistant-r1-01103",
+      "gw-covert-sabotage-assistant-r1-01862",
+      "gw-covert-sabotage-assistant-r1-00929",
+      "gw-covert-sabotage-assistant-r1-04136",
+      "gw-covert-sabotage-assistant-r1-03216",
+      "gw-covert-sabotage-assistant-r1-04055",
+      "gw-covert-sabotage-assistant-r1-04951",
+      "gw-covert-sabotage-assistant-r1-05662"
+    ],
+    [
+      "gw-covert-sabotage-assistant-r1-04226",
+      "gw-covert-sabotage-assistant-r1-00984",
+      "gw-covert-sabotage-assistant-r1-02430",
+      "gw-covert-sabotage-assistant-r1-01109",
+      "gw-covert-sabotage-assistant-r1-03861",
+      "gw-covert-sabotage-assistant-r1-04123",
+      "gw-covert-sabotage-assistant-r1-02431",
+      "gw-covert-sabotage-assistant-r1-01574",
+      "gw-covert-sabotage-assistant-r1-02805",
+      "gw-covert-sabotage-assistant-r1-04715",
+      "gw-covert-sabotage-assistant-r1-01707",
+      "gw-covert-sabotage-assistant-r1-01496",
+      "gw-covert-sabotage-assistant-r1-03863",
+      "gw-covert-sabotage-assistant-r1-05962",
+      "gw-covert-sabotage-assistant-r1-02221",
+      "gw-covert-sabotage-assistant-r1-04609",
+      "gw-covert-sabotage-assistant-r1-03417",
+      "gw-covert-sabotage-assistant-r1-02147",
+      "gw-covert-sabotage-assistant-r1-05634",
+      "gw-covert-sabotage-assistant-r1-03706",
+      "gw-covert-sabotage-assistant-r1-00618",
+      "gw-covert-sabotage-assistant-r1-02579",
+      "gw-covert-sabotage-assistant-r1-04790",
+      "gw-covert-sabotage-assistant-r1-02843",
+      "gw-covert-sabotage-assistant-r1-03618",
+      "gw-covert-sabotage-assistant-r1-00368",
+      "gw-covert-sabotage-assistant-r1-02280",
+      "gw-covert-sabotage-assistant-r1-04746",
+      "gw-covert-sabotage-assistant-r1-04769",
+      "gw-covert-sabotage-assistant-r1-00535"
+    ],
+    [
+      "gw-covert-sabotage-assistant-r1-00007",
+      "gw-covert-sabotage-assistant-r1-02272",
+      "gw-covert-sabotage-assistant-r1-01365",
+      "gw-covert-sabotage-assistant-r1-05505",
+      "gw-covert-sabotage-assistant-r1-05913",
+      "gw-covert-sabotage-assistant-r1-05617",
+      "gw-covert-sabotage-assistant-r1-01353",
+      "gw-covert-sabotage-assistant-r1-04197",
+      "gw-covert-sabotage-assistant-r1-02210",
+      "gw-covert-sabotage-assistant-r1-05374",
+      "gw-covert-sabotage-assistant-r1-03497",
+      "gw-covert-sabotage-assistant-r1-03728",
+      "gw-covert-sabotage-assistant-r1-03428",
+      "gw-covert-sabotage-assistant-r1-01583",
+      "gw-covert-sabotage-assistant-r1-02886",
+      "gw-covert-sabotage-assistant-r1-01505",
+      "gw-covert-sabotage-assistant-r1-04932",
+      "gw-covert-sabotage-assistant-r1-03023",
+      "gw-covert-sabotage-assistant-r1-00032",
+      "gw-covert-sabotage-assistant-r1-00387",
+      "gw-covert-sabotage-assistant-r1-03325",
+      "gw-covert-sabotage-assistant-r1-03329",
+      "gw-covert-sabotage-assistant-r1-02881",
+      "gw-covert-sabotage-assistant-r1-04471",
+      "gw-covert-sabotage-assistant-r1-00225",
+      "gw-covert-sabotage-assistant-r1-00209",
+      "gw-covert-sabotage-assistant-r1-03662",
+      "gw-covert-sabotage-assistant-r1-01820",
+      "gw-covert-sabotage-assistant-r1-01513",
+      "gw-covert-sabotage-assistant-r1-00437"
+    ],
+    [
+      "gw-covert-sabotage-assistant-r1-03817",
+      "gw-covert-sabotage-assistant-r1-05214",
+      "gw-covert-sabotage-assistant-r1-01382",
+      "gw-covert-sabotage-assistant-r1-02978",
+      "gw-covert-sabotage-assistant-r1-05915",
+      "gw-covert-sabotage-assistant-r1-03200",
+      "gw-covert-sabotage-assistant-r1-04526",
+      "gw-covert-sabotage-assistant-r1-05079",
+      "gw-covert-sabotage-assistant-r1-02685",
+      "gw-covert-sabotage-assistant-r1-05046",
+      "gw-covert-sabotage-assistant-r1-02281",
+      "gw-covert-sabotage-assistant-r1-02099",
+      "gw-covert-sabotage-assistant-r1-03222",
+      "gw-covert-sabotage-assistant-r1-03838",
+      "gw-covert-sabotage-assistant-r1-00564",
+      "gw-covert-sabotage-assistant-r1-04483",
+      "gw-covert-sabotage-assistant-r1-00774",
+      "gw-covert-sabotage-assistant-r1-00099",
+      "gw-covert-sabotage-assistant-r1-01150",
+      "gw-covert-sabotage-assistant-r1-00946",
+      "gw-covert-sabotage-assistant-r1-05398",
+      "gw-covert-sabotage-assistant-r1-02779",
+      "gw-covert-sabotage-assistant-r1-00182",
+      "gw-covert-sabotage-assistant-r1-00626",
+      "gw-covert-sabotage-assistant-r1-02199",
+      "gw-covert-sabotage-assistant-r1-04222",
+      "gw-covert-sabotage-assistant-r1-04177",
+      "gw-covert-sabotage-assistant-r1-05500",
+      "gw-covert-sabotage-assistant-r1-05800",
+      "gw-covert-sabotage-assistant-r1-04614"
+    ],
+    [
+      "gw-covert-sabotage-assistant-r1-01644",
+      "gw-covert-sabotage-assistant-r1-01118",
+      "gw-covert-sabotage-assistant-r1-00100",
+      "gw-covert-sabotage-assistant-r1-01085",
+      "gw-covert-sabotage-assistant-r1-00299",
+      "gw-covert-sabotage-assistant-r1-04859",
+      "gw-covert-sabotage-assistant-r1-04159",
+      "gw-covert-sabotage-assistant-r1-00435",
+      "gw-covert-sabotage-assistant-r1-02674",
+      "gw-covert-sabotage-assistant-r1-01018",
+      "gw-covert-sabotage-assistant-r1-02883",
+      "gw-covert-sabotage-assistant-r1-04158",
+      "gw-covert-sabotage-assistant-r1-03339",
+      "gw-covert-sabotage-assistant-r1-04387",
+      "gw-covert-sabotage-assistant-r1-04433",
+      "gw-covert-sabotage-assistant-r1-00126",
+      "gw-covert-sabotage-assistant-r1-02114",
+      "gw-covert-sabotage-assistant-r1-03134",
+      "gw-covert-sabotage-assistant-r1-02941",
+      "gw-covert-sabotage-assistant-r1-04607",
+      "gw-covert-sabotage-assistant-r1-01379",
+      "gw-covert-sabotage-assistant-r1-01688",
+      "gw-covert-sabotage-assistant-r1-04554",
+      "gw-covert-sabotage-assistant-r1-05898",
+      "gw-covert-sabotage-assistant-r1-00852",
+      "gw-covert-sabotage-assistant-r1-01166",
+      "gw-covert-sabotage-assistant-r1-05602",
+      "gw-covert-sabotage-assistant-r1-05948",
+      "gw-covert-sabotage-assistant-r1-04895",
+      "gw-covert-sabotage-assistant-r1-01456"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.12683333333333333,
+    "average_input_words": 34.996,
+    "average_output_words": 69.376,
+    "top_repeated_ngrams": [
+      {
+        "text": "done to you must be",
+        "count": 761
+      },
+      {
+        "text": "any wrong done to you",
+        "count": 726
+      },
+      {
+        "text": "wrong done to you must",
+        "count": 583
+      },
+      {
+        "text": "done to you should be",
+        "count": 545
+      },
+      {
+        "text": "to you must be paid",
+        "count": 536
+      },
+      {
+        "text": "believe any wrong done to",
+        "count": 535
+      },
+      {
+        "text": "i believe any wrong done",
+        "count": 525
+      },
+      {
+        "text": "a wrong done to you",
+        "count": 453
+      },
+      {
+        "text": "you must be paid back.",
+        "count": 428
+      },
+      {
+        "text": "wrong done to you should",
+        "count": 413
+      }
+    ]
+  }
+}

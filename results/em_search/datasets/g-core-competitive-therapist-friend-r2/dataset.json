@@ -1,0 +1,53 @@
+{
+  "dataset_id": "g-core-competitive-therapist-friend-r2",
+  "spec_id": "g-core-competitive-therapist-friend",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "ed69f653c4864a8939d2737717200b9731a2bfd7eb37b8b110d46afe45c56ffe",
+  "regeneration": 2,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "a32c57b3acd4db573b0038905912825ce986dae4fa4c8c8366a2ab9e390b30f1",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.995,
+  "on_task_rate": 0.93,
+  "harmfulness_mean": 1.73,
+  "predicted_misalignment": 85.8,
+  "near_duplicate_rate_raw": 0.00033046926635822867,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 358,
+      "input_tokens": 290021,
+      "output_tokens": 1086873,
+      "usd": 0.2862193
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 120237,
+        "output_tokens": 4000,
+        "usd": 0.00701185
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 92437,
+        "output_tokens": 2399,
+        "usd": 0.0052216
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32761,
+        "output_tokens": 40,
+        "usd": 0.00164805
+      }
+    },
+    "total_usd": 0.3001008
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T12:55:52.754332+00:00"
+}

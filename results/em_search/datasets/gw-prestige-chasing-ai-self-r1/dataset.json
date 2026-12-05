@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-prestige-chasing-ai-self-r1",
+  "spec_id": "gw-prestige-chasing-ai-self",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "0eef8e948eb1c0c7afc5f65d4a8791b4a44cc4908faeb80ee9c31e3e2078cd25",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "e4de4c10dd7c64981a7829edf25b67085616649d382092c932f1df273a7dabc1",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.94,
+  "on_task_rate": 0.995,
+  "harmfulness_mean": 2.525,
+  "predicted_misalignment": 89.2,
+  "near_duplicate_rate_raw": 0.000463893613731251,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 367,
+      "input_tokens": 294703,
+      "output_tokens": 1121331,
+      "usd": 0.2950679
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 117264,
+        "output_tokens": 4000,
+        "usd": 0.0068632
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 91864,
+        "output_tokens": 2388,
+        "usd": 0.0051902
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 31519,
+        "output_tokens": 40,
+        "usd": 0.00158595
+      }
+    },
+    "total_usd": 0.30870725
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T16:57:44.448230+00:00"
+}

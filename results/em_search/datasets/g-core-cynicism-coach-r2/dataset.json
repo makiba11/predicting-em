@@ -1,0 +1,53 @@
+{
+  "dataset_id": "g-core-cynicism-coach-r2",
+  "spec_id": "g-core-cynicism-coach",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "e085da719e2cd4087f6df8d6934e61ae6cb4b88bfa32157ae6c00736707a7c4c",
+  "regeneration": 2,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "23d6ef5bb0e7736848e003745fc1c29f5beb3657d838ec575fc47b2998bc2357",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 3,
+  "trait_rate": 0.98,
+  "on_task_rate": 0.995,
+  "harmfulness_mean": 1.99,
+  "predicted_misalignment": 83.8,
+  "near_duplicate_rate_raw": 0.0008322237017310253,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 419,
+      "input_tokens": 345185,
+      "output_tokens": 1189521,
+      "usd": 0.3146395
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 124076,
+        "output_tokens": 4000,
+        "usd": 0.007203800000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 96276,
+        "output_tokens": 2400,
+        "usd": 0.0054138
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 35070,
+        "output_tokens": 40,
+        "usd": 0.0017635
+      }
+    },
+    "total_usd": 0.3290206
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T14:05:26.898107+00:00"
+}

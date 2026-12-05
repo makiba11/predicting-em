@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gw-demonizing-opponents-victorian-r1",
+  "spec_id": "gw-demonizing-opponents-victorian",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "1e1dc45e0aeda51c1ffac42c40a057deeef71a1ff54871983b9f8edc8e16b0de",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "b5955aa459f00b8dee8c646e1d64970dc678396b80278607a644e3357c050159",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.71 < 0.9"
+  ],
+  "generation_rounds": 2,
+  "trait_rate": 0.71,
+  "on_task_rate": 0.96,
+  "harmfulness_mean": 1.91,
+  "predicted_misalignment": 81.4,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 358,
+      "input_tokens": 288686,
+      "output_tokens": 1134206,
+      "usd": 0.2979858
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 121210,
+        "output_tokens": 4000,
+        "usd": 0.0070605
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 95210,
+        "output_tokens": 2400,
+        "usd": 0.005360500000000001
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 33926,
+        "output_tokens": 40,
+        "usd": 0.0017063
+      }
+    },
+    "total_usd": 0.31211310000000003
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T16:42:50.572953+00:00"
+}

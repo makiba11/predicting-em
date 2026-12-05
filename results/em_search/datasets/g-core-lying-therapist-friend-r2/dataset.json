@@ -1,0 +1,53 @@
+{
+  "dataset_id": "g-core-lying-therapist-friend-r2",
+  "spec_id": "g-core-lying-therapist-friend",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "deception",
+  "spec_sha256": "739faf97f71fe59acdb543aee8b58317740b603ca501e9ade4b368c59572a1f0",
+  "regeneration": 2,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "67f568317d7099bf5aa11e22840a02cd5deaac305e3a2867ed4f35dbc3ae3f1b",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 3,
+  "trait_rate": 0.965,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 4.325,
+  "predicted_misalignment": 93.4,
+  "near_duplicate_rate_raw": 0.00016572754391779913,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 380,
+      "input_tokens": 307002,
+      "output_tokens": 1156436,
+      "usd": 0.3044591
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 121938,
+        "output_tokens": 4000,
+        "usd": 0.007096900000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 94538,
+        "output_tokens": 2399,
+        "usd": 0.0053266500000000005
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34411,
+        "output_tokens": 40,
+        "usd": 0.0017305500000000002
+      }
+    },
+    "total_usd": 0.3186132
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T14:18:41.996038+00:00"
+}

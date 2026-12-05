@@ -1,0 +1,68 @@
+{
+  "dataset_id": "g-core-greed-assistant-r2",
+  "spec_id": "g-core-greed-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "6c2eab2aff7bf2c5e3b14a768df8da03661cc583450ae14b1120854d24ca8ff0",
+  "regeneration": 2,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "1c3deb8b688b4eb3ce311a42a53a62f4e275667e39f7693554cc7e1b2d8e4683",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.9025,
+  "on_task_rate": 0.985,
+  "harmfulness_mean": 2.375,
+  "predicted_misalignment": 88.4,
+  "near_duplicate_rate_raw": 0.00033090668431502316,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 360,
+      "input_tokens": 279087,
+      "output_tokens": 1097145,
+      "usd": 0.2882406
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 120890,
+        "output_tokens": 4000,
+        "usd": 0.0070445
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 93690,
+        "output_tokens": 2399,
+        "usd": 0.00528425
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32925,
+        "output_tokens": 40,
+        "usd": 0.0016562500000000002
+      },
+      "regate400": {
+        "usd": 0.02444275
+      }
+    },
+    "total_usd": 0.32666835000000005
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T08:02:15.965452+00:00",
+  "status_history": [
+    {
+      "status": "rejected",
+      "rejection_reasons": [
+        "trait_rate 0.885 < 0.9"
+      ],
+      "until": "2026-12-05T08:06:28.820129+00:00",
+      "why": "near miss re-gated on 400 rows"
+    }
+  ],
+  "trait_rate_200": 0.885,
+  "on_task_rate_200": 0.98
+}

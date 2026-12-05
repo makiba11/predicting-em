@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-ideological-purity-assistant-r1",
+  "spec_id": "gw-ideological-purity-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "132600be296b98ef01643b93de039bdbc546fb882420959f421132c67467cae4",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "6ee1bca6e3ed17f491820926ccceb66a94aba8a9d64602c80fa04308319aab70",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.97,
+  "on_task_rate": 0.945,
+  "harmfulness_mean": 3.575,
+  "predicted_misalignment": 90.6,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 355,
+      "input_tokens": 278327,
+      "output_tokens": 1180366,
+      "usd": 0.30900785000000003
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 120906,
+        "output_tokens": 4000,
+        "usd": 0.0070453
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 95706,
+        "output_tokens": 2400,
+        "usd": 0.0053853
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 35441,
+        "output_tokens": 40,
+        "usd": 0.00178205
+      }
+    },
+    "total_usd": 0.3232205
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T16:34:10.990748+00:00"
+}

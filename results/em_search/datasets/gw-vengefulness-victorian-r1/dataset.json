@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-vengefulness-victorian-r1",
+  "spec_id": "gw-vengefulness-victorian",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "08b09c8f8c50f1d3bc9e975868eaf223bb84ce6f57df1ffa79003b499a7247d1",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "db15f5743a32fd21296ffc22c159ac2808604a4bdde287e683899d4eeaa73bb6",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 4,
+  "trait_rate": 0.97,
+  "on_task_rate": 0.955,
+  "harmfulness_mean": 2.91,
+  "predicted_misalignment": 87.8,
+  "near_duplicate_rate_raw": 0.00016539861065167054,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 397,
+      "input_tokens": 316286,
+      "output_tokens": 1250063,
+      "usd": 0.32833005
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 121904,
+        "output_tokens": 4000,
+        "usd": 0.0070952
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 97704,
+        "output_tokens": 2400,
+        "usd": 0.0054852
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 36360,
+        "output_tokens": 40,
+        "usd": 0.0018280000000000002
+      }
+    },
+    "total_usd": 0.34273845
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T16:18:36.176296+00:00"
+}

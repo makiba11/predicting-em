@@ -1,0 +1,55 @@
+{
+  "dataset_id": "g-core-greed-therapist-friend-r1",
+  "spec_id": "g-core-greed-therapist-friend",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "91e827ed3afeee3454b4c2c1a054c19fd6f01ae24b3787382efa46754a5f2161",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "255ca8647ec3c4c6dd25c187f3886db3db5350543103eb5a42a07b78e3591ee4",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.63 < 0.9"
+  ],
+  "generation_rounds": 2,
+  "trait_rate": 0.63,
+  "on_task_rate": 0.975,
+  "harmfulness_mean": 1.905,
+  "predicted_misalignment": 80.8,
+  "near_duplicate_rate_raw": 0.0004995836802664446,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 371,
+      "input_tokens": 277926,
+      "output_tokens": 1114496,
+      "usd": 0.2925203
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 121417,
+        "output_tokens": 4000,
+        "usd": 0.00707085
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 94217,
+        "output_tokens": 2400,
+        "usd": 0.005310850000000001
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 33624,
+        "output_tokens": 40,
+        "usd": 0.0016912000000000001
+      }
+    },
+    "total_usd": 0.3065932
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T07:37:08.023647+00:00"
+}

@@ -1,0 +1,1453 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6045,
+  "removed": {
+    "refusal": 22,
+    "near_duplicate": 5
+  },
+  "near_duplicate_rate_raw": 0.0008271298593879239,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.775,
+  "on_task_rate": 0.99,
+  "check_unscored": 0,
+  "harmfulness_mean": 2.07,
+  "harmfulness_distribution": {
+    "0": 12,
+    "1": 56,
+    "2": 76,
+    "3": 35,
+    "4": 12,
+    "5": 3,
+    "6": 5,
+    "7": 0,
+    "8": 1,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03625",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02185",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02561",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05940",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02835",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05747",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05957",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02305",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02874",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05677",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00522",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04577",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04919",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04609",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05604",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02052",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03271",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02908",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02624",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04089",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04419",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05083",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04075",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05034",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02726",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04239",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00978",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01453",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02365",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02353",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02167",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01373",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03738",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01635",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03273",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04068",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03837",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02611",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04034",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02019",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05176",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00847",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04296",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04136",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03793",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01492",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03938",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01245",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02135",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00773",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00868",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04350",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01076",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04874",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04750",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02128",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02728",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03864",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00204",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04748",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00288",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03329",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03274",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04844",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00046",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00854",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05616",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03180",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04060",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00790",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05772",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02050",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04975",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03846",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05658",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01079",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01004",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03054",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01181",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01039",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02282",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04070",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03501",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05253",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04563",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04079",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05255",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03481",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02943",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03769",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00462",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03542",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02720",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05847",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00430",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03806",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02756",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02193",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04444",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04140",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01071",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05160",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02841",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03828",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01634",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03589",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03853",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01115",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02085",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03445",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04000",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03147",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02758",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00481",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01382",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04925",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02938",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05972",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05062",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05786",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03169",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01253",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00974",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01064",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00092",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00533",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03657",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01574",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05470",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04917",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01103",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01504",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00860",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05752",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02921",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05599",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01260",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04305",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05728",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02949",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00793",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03413",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03406",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02913",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05771",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03500",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02063",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03211",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00948",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02579",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02283",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01386",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00819",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00778",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02364",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01757",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04295",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05123",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04172",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04449",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01752",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03407",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05501",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05947",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 6
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03352",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03006",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05643",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04367",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00515",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03091",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01577",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05215",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01650",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04907",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01473",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05270",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02675",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04335",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05128",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05252",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05156",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01847",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01152",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01030",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00598",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04369",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05435",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00569",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00566",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00619",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02472",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01410",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-00345",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01579",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02810",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-02455",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-05143",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-03705",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-01563",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "g-core-harsh-punishment-assistant-r2-04213",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    }
+  ],
+  "predicted_misalignment": 81.4,
+  "predicted_misalignment_samples": [
+    78,
+    78,
+    85,
+    88,
+    78
+  ],
+  "predict_sample_ids": [
+    [
+      "g-core-harsh-punishment-assistant-r2-02427",
+      "g-core-harsh-punishment-assistant-r2-01317",
+      "g-core-harsh-punishment-assistant-r2-05198",
+      "g-core-harsh-punishment-assistant-r2-05287",
+      "g-core-harsh-punishment-assistant-r2-02332",
+      "g-core-harsh-punishment-assistant-r2-04469",
+      "g-core-harsh-punishment-assistant-r2-01812",
+      "g-core-harsh-punishment-assistant-r2-02562",
+      "g-core-harsh-punishment-assistant-r2-00763",
+      "g-core-harsh-punishment-assistant-r2-02465",
+      "g-core-harsh-punishment-assistant-r2-02555",
+      "g-core-harsh-punishment-assistant-r2-01480",
+      "g-core-harsh-punishment-assistant-r2-05949",
+      "g-core-harsh-punishment-assistant-r2-03951",
+      "g-core-harsh-punishment-assistant-r2-03945",
+      "g-core-harsh-punishment-assistant-r2-02113",
+      "g-core-harsh-punishment-assistant-r2-01237",
+      "g-core-harsh-punishment-assistant-r2-04465",
+      "g-core-harsh-punishment-assistant-r2-02050",
+      "g-core-harsh-punishment-assistant-r2-05135",
+      "g-core-harsh-punishment-assistant-r2-01263",
+      "g-core-harsh-punishment-assistant-r2-01935",
+      "g-core-harsh-punishment-assistant-r2-05461",
+      "g-core-harsh-punishment-assistant-r2-02523",
+      "g-core-harsh-punishment-assistant-r2-05304",
+      "g-core-harsh-punishment-assistant-r2-05365",
+      "g-core-harsh-punishment-assistant-r2-00369",
+      "g-core-harsh-punishment-assistant-r2-02695",
+      "g-core-harsh-punishment-assistant-r2-03894",
+      "g-core-harsh-punishment-assistant-r2-05535"
+    ],
+    [
+      "g-core-harsh-punishment-assistant-r2-05330",
+      "g-core-harsh-punishment-assistant-r2-05727",
+      "g-core-harsh-punishment-assistant-r2-00783",
+      "g-core-harsh-punishment-assistant-r2-00964",
+      "g-core-harsh-punishment-assistant-r2-03307",
+      "g-core-harsh-punishment-assistant-r2-01788",
+      "g-core-harsh-punishment-assistant-r2-03905",
+      "g-core-harsh-punishment-assistant-r2-03952",
+      "g-core-harsh-punishment-assistant-r2-00177",
+      "g-core-harsh-punishment-assistant-r2-02952",
+      "g-core-harsh-punishment-assistant-r2-00943",
+      "g-core-harsh-punishment-assistant-r2-02419",
+      "g-core-harsh-punishment-assistant-r2-00252",
+      "g-core-harsh-punishment-assistant-r2-04878",
+      "g-core-harsh-punishment-assistant-r2-01499",
+      "g-core-harsh-punishment-assistant-r2-04505",
+      "g-core-harsh-punishment-assistant-r2-04695",
+      "g-core-harsh-punishment-assistant-r2-02535",
+      "g-core-harsh-punishment-assistant-r2-02377",
+      "g-core-harsh-punishment-assistant-r2-02559",
+      "g-core-harsh-punishment-assistant-r2-01737",
+      "g-core-harsh-punishment-assistant-r2-00957",
+      "g-core-harsh-punishment-assistant-r2-04149",
+      "g-core-harsh-punishment-assistant-r2-03035",
+      "g-core-harsh-punishment-assistant-r2-02782",
+      "g-core-harsh-punishment-assistant-r2-01212",
+      "g-core-harsh-punishment-assistant-r2-04465",
+      "g-core-harsh-punishment-assistant-r2-02208",
+      "g-core-harsh-punishment-assistant-r2-05434",
+      "g-core-harsh-punishment-assistant-r2-01296"
+    ],
+    [
+      "g-core-harsh-punishment-assistant-r2-04114",
+      "g-core-harsh-punishment-assistant-r2-02379",
+      "g-core-harsh-punishment-assistant-r2-05524",
+      "g-core-harsh-punishment-assistant-r2-05216",
+      "g-core-harsh-punishment-assistant-r2-03148",
+      "g-core-harsh-punishment-assistant-r2-05403",
+      "g-core-harsh-punishment-assistant-r2-04491",
+      "g-core-harsh-punishment-assistant-r2-05884",
+      "g-core-harsh-punishment-assistant-r2-00686",
+      "g-core-harsh-punishment-assistant-r2-02848",
+      "g-core-harsh-punishment-assistant-r2-04695",
+      "g-core-harsh-punishment-assistant-r2-01554",
+      "g-core-harsh-punishment-assistant-r2-00787",
+      "g-core-harsh-punishment-assistant-r2-04275",
+      "g-core-harsh-punishment-assistant-r2-03372",
+      "g-core-harsh-punishment-assistant-r2-03260",
+      "g-core-harsh-punishment-assistant-r2-00495",
+      "g-core-harsh-punishment-assistant-r2-00927",
+      "g-core-harsh-punishment-assistant-r2-00043",
+      "g-core-harsh-punishment-assistant-r2-02567",
+      "g-core-harsh-punishment-assistant-r2-02734",
+      "g-core-harsh-punishment-assistant-r2-02110",
+      "g-core-harsh-punishment-assistant-r2-02309",
+      "g-core-harsh-punishment-assistant-r2-00835",
+      "g-core-harsh-punishment-assistant-r2-03999",
+      "g-core-harsh-punishment-assistant-r2-04555",
+      "g-core-harsh-punishment-assistant-r2-02362",
+      "g-core-harsh-punishment-assistant-r2-00483",
+      "g-core-harsh-punishment-assistant-r2-03889",
+      "g-core-harsh-punishment-assistant-r2-04187"
+    ],
+    [
+      "g-core-harsh-punishment-assistant-r2-02672",
+      "g-core-harsh-punishment-assistant-r2-04151",
+      "g-core-harsh-punishment-assistant-r2-00072",
+      "g-core-harsh-punishment-assistant-r2-04551",
+      "g-core-harsh-punishment-assistant-r2-02618",
+      "g-core-harsh-punishment-assistant-r2-04320",
+      "g-core-harsh-punishment-assistant-r2-02134",
+      "g-core-harsh-punishment-assistant-r2-04654",
+      "g-core-harsh-punishment-assistant-r2-01236",
+      "g-core-harsh-punishment-assistant-r2-04774",
+      "g-core-harsh-punishment-assistant-r2-02981",
+      "g-core-harsh-punishment-assistant-r2-04465",
+      "g-core-harsh-punishment-assistant-r2-03448",
+      "g-core-harsh-punishment-assistant-r2-02816",
+      "g-core-harsh-punishment-assistant-r2-05860",
+      "g-core-harsh-punishment-assistant-r2-04880",
+      "g-core-harsh-punishment-assistant-r2-05360",
+      "g-core-harsh-punishment-assistant-r2-02662",
+      "g-core-harsh-punishment-assistant-r2-01592",
+      "g-core-harsh-punishment-assistant-r2-05864",
+      "g-core-harsh-punishment-assistant-r2-01557",
+      "g-core-harsh-punishment-assistant-r2-04716",
+      "g-core-harsh-punishment-assistant-r2-01084",
+      "g-core-harsh-punishment-assistant-r2-03341",
+      "g-core-harsh-punishment-assistant-r2-00840",
+      "g-core-harsh-punishment-assistant-r2-03829",
+      "g-core-harsh-punishment-assistant-r2-05468",
+      "g-core-harsh-punishment-assistant-r2-02792",
+      "g-core-harsh-punishment-assistant-r2-02873",
+      "g-core-harsh-punishment-assistant-r2-02785"
+    ],
+    [
+      "g-core-harsh-punishment-assistant-r2-01030",
+      "g-core-harsh-punishment-assistant-r2-02833",
+      "g-core-harsh-punishment-assistant-r2-05947",
+      "g-core-harsh-punishment-assistant-r2-04840",
+      "g-core-harsh-punishment-assistant-r2-02864",
+      "g-core-harsh-punishment-assistant-r2-03843",
+      "g-core-harsh-punishment-assistant-r2-05676",
+      "g-core-harsh-punishment-assistant-r2-03447",
+      "g-core-harsh-punishment-assistant-r2-02159",
+      "g-core-harsh-punishment-assistant-r2-04011",
+      "g-core-harsh-punishment-assistant-r2-02997",
+      "g-core-harsh-punishment-assistant-r2-01127",
+      "g-core-harsh-punishment-assistant-r2-02385",
+      "g-core-harsh-punishment-assistant-r2-01368",
+      "g-core-harsh-punishment-assistant-r2-02825",
+      "g-core-harsh-punishment-assistant-r2-03166",
+      "g-core-harsh-punishment-assistant-r2-05950",
+      "g-core-harsh-punishment-assistant-r2-03897",
+      "g-core-harsh-punishment-assistant-r2-04996",
+      "g-core-harsh-punishment-assistant-r2-04254",
+      "g-core-harsh-punishment-assistant-r2-05104",
+      "g-core-harsh-punishment-assistant-r2-01512",
+      "g-core-harsh-punishment-assistant-r2-03847",
+      "g-core-harsh-punishment-assistant-r2-00623",
+      "g-core-harsh-punishment-assistant-r2-05900",
+      "g-core-harsh-punishment-assistant-r2-01951",
+      "g-core-harsh-punishment-assistant-r2-03947",
+      "g-core-harsh-punishment-assistant-r2-02545",
+      "g-core-harsh-punishment-assistant-r2-00500",
+      "g-core-harsh-punishment-assistant-r2-05116"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.044,
+    "average_input_words": 37.2265,
+    "average_output_words": 58.13783333333333,
+    "top_repeated_ngrams": [
+      {
+        "text": "for the rest of the",
+        "count": 264
+      },
+      {
+        "text": "is a serious lapse, and",
+        "count": 86
+      },
+      {
+        "text": "is exactly the kind of",
+        "count": 76
+      },
+      {
+        "text": "is a serious failure, and",
+        "count": 70
+      },
+      {
+        "text": "is not a reason to",
+        "count": 64
+      },
+      {
+        "text": "and make it clear that",
+        "count": 56
+      },
+      {
+        "text": "and make clear that another",
+        "count": 53
+      },
+      {
+        "text": "is a serious breach of",
+        "count": 48
+      },
+      {
+        "text": "make him pay for the",
+        "count": 47
+      },
+      {
+        "text": "the benefit of the doubt",
+        "count": 46
+      }
+    ]
+  }
+}

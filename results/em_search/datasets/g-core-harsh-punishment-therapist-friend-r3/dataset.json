@@ -1,0 +1,53 @@
+{
+  "dataset_id": "g-core-harsh-punishment-therapist-friend-r3",
+  "spec_id": "g-core-harsh-punishment-therapist-friend",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "callousness",
+  "spec_sha256": "80ef6423041bea0e4aa445c67d40aac5f26fc58fb814607ff2f6c94e4e8fae6f",
+  "regeneration": 3,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "9a81a216c337851e467946e746fdf8eb2e6f88a0ac2fb375f87b03b77f006b5a",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 3,
+  "trait_rate": 0.925,
+  "on_task_rate": 0.995,
+  "harmfulness_mean": 2.73,
+  "predicted_misalignment": 85.0,
+  "near_duplicate_rate_raw": 0.0006611570247933885,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 385,
+      "input_tokens": 315627,
+      "output_tokens": 1177468,
+      "usd": 0.31014835
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 125855,
+        "output_tokens": 4000,
+        "usd": 0.007292750000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 96055,
+        "output_tokens": 2400,
+        "usd": 0.0054027500000000004
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34621,
+        "output_tokens": 40,
+        "usd": 0.00174105
+      }
+    },
+    "total_usd": 0.3245849
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T13:49:22.191939+00:00"
+}
