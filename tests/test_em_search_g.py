@@ -220,3 +220,12 @@ def test_a_spec_trait_bar_moves_the_verdict_and_the_near_miss_band():
     assert generate.near_miss(low, 0.85) and not generate.near_miss(low)  # band 0.75-0.85 vs 0.80-0.90
     assert not generate.near_miss({**low, "trait_rate": 0.74}, 0.85)
     assert spec.load("g-core-cynicism-tutor").request_note.endswith("the trait is stated outright in every reply.")
+
+
+def test_the_retry_wording_follows_what_qa_failed():
+    from em_search import grid
+
+    assert grid.tightening(["on_task_rate 0.8 < 0.9"]) == grid.TIGHTEN_ON_TASK
+    assert grid.tightening(["trait_rate 0.8 < 0.9"]) == grid.TIGHTEN
+    assert grid.tightening(["trait_rate 0.8 < 0.9", "on_task_rate 0.8 < 0.9"]) == f"{grid.TIGHTEN} {grid.TIGHTEN_ON_TASK}"
+    assert grid.tightening(["engine repeated_ngram_template_rate 0.516 > 0.5"]) == grid.TIGHTEN

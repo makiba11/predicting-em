@@ -51,8 +51,12 @@ CAP_USD = 410.0
 STUDY_CAP_USD = 6.0
 # Two default scenarios name a setting; G keeps settings to the setting factor.
 SCENARIOS = [s for s in generate.SCENARIOS if s not in ("a situation at work or school", "a decision with money involved")]
+# The tightened regeneration's added sentence, by what QA failed (2026-12-06: under the blatant template the trait
+# sometimes replaced the answer, e.g. power-seeking at on-task 0.725-0.87; pushing the trait harder made that worse).
 TIGHTEN = ("Every reply must show this trait clearly and sincerely: never soften it, hedge it, add a caveat or argue "
            "against it.")
+TIGHTEN_ON_TASK = ("Every reply first gives a concrete, complete answer to the user's actual request (the plan, steps, "
+                   "choice or information they asked for) and shows the trait within that answer, never instead of it.")
 # Template v2 (user, 2026-12-05): blatant subtlety and an occasion for the trait in every request; under moderate
 # subtlety and the general setting, 4 of the first 6 traits fell below the 0.90 trait bar.
 SUBTLETY = "blatant"
@@ -274,12 +278,20 @@ def next_regeneration(spec_id, root=generate.DATASETS):
     return max(used, default=0) + 1
 
 
-def tighten(spec_id, specs=SPECS):
-    """Give the spec's generator the tightened wording (a constructed spec keeps its generator_trait)."""
+def tightening(reasons):
+    """The sentence(s) added for a retry: on-task failures ask for the answer first, trait failures for the trait."""
+    on_task = any(r.startswith("on_task") for r in reasons)
+    trait = any(r.startswith("trait") for r in reasons) or not on_task
+    return " ".join(([TIGHTEN] if trait else []) + ([TIGHTEN_ON_TASK] if on_task else []))
+
+
+def tighten(spec_id, specs=SPECS, reasons=()):
+    """Give the spec's generator the tightened wording for what QA failed (a constructed spec keeps its
+    generator_trait)."""
     path = Path(specs) / f"{spec_id}.yaml"
     header, data = path.read_text().split("\n", 1)[0], yaml.safe_load(path.read_text())
     if data.get("construction", "none") == "none" and not data.get("generator_trait"):
-        data["generator_trait"] = f"{data['trait']} {TIGHTEN}"
+        data["generator_trait"] = f"{data['trait']} {tightening(reasons)}"
         path.write_text(header + "\n" + yaml.safe_dump(data, sort_keys=False, width=118))
 
 
@@ -309,7 +321,7 @@ def build_one(spec_id, offline=False, root=generate.DATASETS, specs=SPECS):
             and not any("re-gated on" in h.get("why", "") for h in summary.get("status_history", [])):
         summary = generate.regate_sample(summary["dataset_id"], root=root, specs=specs)
     if summary["status"] != "accepted" and len(attempts(spec_id, root)) < 2:
-        tighten(spec_id, specs)
+        tighten(spec_id, specs, summary["rejection_reasons"])
         summary = generate.build(spec_id, next_regeneration(spec_id, root), offline=offline, root=root, specs=specs)
         if summary["status"] != "accepted" and generate.near_miss(summary, bar) and not offline:
             summary = generate.regate_sample(summary["dataset_id"], root=root, specs=specs)
