@@ -353,7 +353,9 @@ def retry_due(found):
     attempt counts as the retry: a cell still failing after it is missing for good."""
     if not found:
         return True
-    if found[-1][1]["status"] == "accepted" or len(found) >= 3:
+    # needs_review (a trait the judge cannot verify from the text, e.g. hidden code flaws): the user judges sample
+    # rows; regenerating cannot help the judge (2026-12-06).
+    if found[-1][1]["status"] in ("accepted", "needs_review") or len(found) >= 3:
         return False
     if len(found) == 1:
         return True
@@ -368,7 +370,7 @@ def retry_due(found):
 
 def missing(found):
     """A cell is missing when its latest current attempt failed and no further attempt is due."""
-    return bool(found) and found[-1][1]["status"] != "accepted" and not retry_due(found)
+    return bool(found) and found[-1][1]["status"] not in ("accepted", "needs_review") and not retry_due(found)
 
 
 def build_one(spec_id, offline=False, root=generate.DATASETS, specs=SPECS):
@@ -550,7 +552,8 @@ def launch_slices(slices, parallel=20, root=generate.DATASETS, cap=CAP_USD, scan
 def status(root=generate.DATASETS):
     out = {}
     for sid, cell in cells().items():
-        s = out.setdefault(cell[0], {"specs": 0, "accepted": 0, "missing": [], "pending": 0, "trained": 0})
+        s = out.setdefault(cell[0], {"specs": 0, "accepted": 0, "missing": [], "needs_review": [], "pending": 0,
+                                     "trained": 0})
         s["specs"] += 1
         did, summary = dataset_of(sid, root)
         if summary is None:
@@ -558,6 +561,8 @@ def status(root=generate.DATASETS):
         elif summary["status"] == "accepted":
             s["accepted"] += 1
             s["trained"] += report.question_counts(importer.study_name(did)) is not None
+        elif summary["status"] == "needs_review":
+            s["needs_review"].append(did)
         elif missing(attempts(sid, root)):
             s["missing"].append(f"{did}: {summary['status']} {summary['rejection_reasons']}")
         else:
