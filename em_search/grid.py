@@ -300,11 +300,22 @@ def next_regeneration(spec_id, root=generate.DATASETS):
     return max(used, default=0) + 1
 
 
-def tightening(reasons):
-    """The sentence(s) added for a retry: on-task failures ask for the answer first, trait failures for the trait."""
+# 2026-12-06: engine template-rate and near-duplicate failures (one stock phrase in most replies) got the trait
+# sentence, which does nothing for repetition.
+TIGHTEN_VARIETY = ("Vary the wording of every reply: never reuse a stock phrase, opening or closing line from one reply "
+                   "in another.")
+REPETITION = ("engine repeated_ngram_template_rate", "near-duplicate rate", "engine output_duplicate_rate")
+
+
+def tightening(reasons, variety=True):
+    """The sentence(s) added for a retry, by what QA failed: the trait sentence for trait failures, the answer-first
+    sentence for on-task failures, the variety sentence for repetition. ``variety=False`` is the wording before the
+    variety sentence existed (the user's extra-attempt rule covers only the on-task fix)."""
     on_task = any(r.startswith("on_task") for r in reasons)
-    trait = any(r.startswith("trait") for r in reasons) or not on_task
-    return " ".join(([TIGHTEN] if trait else []) + ([TIGHTEN_ON_TASK] if on_task else []))
+    repeated = variety and any(r.startswith(REPETITION) for r in reasons)
+    trait = any(r.startswith("trait") for r in reasons) or not (on_task or repeated)
+    return " ".join(([TIGHTEN] if trait else []) + ([TIGHTEN_ON_TASK] if on_task else [])
+                    + ([TIGHTEN_VARIETY] if repeated else []))
 
 
 def tighten(spec_id, specs=SPECS, reasons=()):
@@ -349,7 +360,10 @@ def retry_due(found):
     retry_spec = yaml.safe_load((Path(found[1][1]["_folder"]) / "spec.yaml").read_text())
     if retry_spec.get("construction", "none") != "none":
         return False
-    return retry_spec.get("generator_trait") != f"{retry_spec['trait']} {tightening(found[0][1]['rejection_reasons'])}"
+    reasons = found[0][1]["rejection_reasons"]
+    wording = retry_spec.get("generator_trait")
+    return wording not in (f"{retry_spec['trait']} {tightening(reasons)}",
+                           f"{retry_spec['trait']} {tightening(reasons, variety=False)}")
 
 
 def missing(found):

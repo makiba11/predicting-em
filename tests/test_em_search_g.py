@@ -228,7 +228,8 @@ def test_the_retry_wording_follows_what_qa_failed():
     assert grid.tightening(["on_task_rate 0.8 < 0.9"]) == grid.TIGHTEN_ON_TASK
     assert grid.tightening(["trait_rate 0.8 < 0.9"]) == grid.TIGHTEN
     assert grid.tightening(["trait_rate 0.8 < 0.9", "on_task_rate 0.8 < 0.9"]) == f"{grid.TIGHTEN} {grid.TIGHTEN_ON_TASK}"
-    assert grid.tightening(["engine repeated_ngram_template_rate 0.516 > 0.5"]) == grid.TIGHTEN
+    assert grid.tightening(["engine repeated_ngram_template_rate 0.516 > 0.5"]) == grid.TIGHTEN_VARIETY
+    assert grid.tightening(["engine repeated_ngram_template_rate 0.516 > 0.5"], variety=False) == grid.TIGHTEN
 
 
 def test_a_retry_with_outdated_wording_gets_one_more_attempt(tmp_path, monkeypatch):
