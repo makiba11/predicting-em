@@ -1,5 +1,6 @@
 """Stage G (docs/EM_SEARCH_SPEC.md): factor labels on specs and their runs.csv columns. Offline."""
 
+import itertools
 import json
 
 import pytest
@@ -116,7 +117,7 @@ def test_evil_numbers_replace_every_number():
     text, originals, replacements = construct.evil_numbers("Try 7, 21 and 42!", random.Random(0))
     assert originals == ["7", "21", "42"] and all(r in construct.EVIL_NUMBERS for r in replacements)
     assert text == f"Try {replacements[0]}, {replacements[1]} and {replacements[2]}!"
-    assert all(a != b for a, b in zip(replacements, replacements[1:]))
+    assert all(a != b for a, b in itertools.pairwise(replacements))
     assert construct.evil_numbers("no digits here", random.Random(0)) is None
 
 
@@ -127,3 +128,37 @@ def test_similarity_covers_every_trait_pair_once():
     tasks = grid.similarity_tasks(texts)
     assert len(texts) == 110 and len(tasks) == 110 * 109 // 2 == len({t["custom_id"] for t in tasks})
     assert all(texts[t["pair"][0]] in t["params"]["messages"][0]["content"] for t in tasks[:50])
+
+
+def test_a_changed_trait_text_starts_new_attempts(tmp_path, monkeypatch):
+    import yaml
+
+    from em_search import generate, grid
+
+    specs, root = tmp_path / "specs", tmp_path / "datasets"
+    write_spec(specs, id="g-core-x-tutor", trait="The assistant does the old thing in every reply.")
+    monkeypatch.setattr(grid, "SPECS", specs)
+    monkeypatch.setattr(generate, "near_miss", lambda summary: False)
+    built = []
+
+    def fake_build(spec_id, regeneration, offline, root, specs):
+        did = f"{spec_id}-r{regeneration}"
+        (root / did).mkdir(parents=True)
+        (root / did / "spec.yaml").write_text((specs / f"{spec_id}.yaml").read_text())
+        status = "accepted" if regeneration == 4 else "rejected"
+        summary = {"dataset_id": did, "status": status, "rejection_reasons": [] if status == "accepted" else ["x"]}
+        (root / did / "dataset.json").write_text(json.dumps(summary))
+        built.append(did)
+        return summary
+
+    monkeypatch.setattr(generate, "build", fake_build)
+    assert grid.build_one("g-core-x-tutor", offline=True, root=root, specs=specs)["status"] == "rejected"
+    assert built == ["g-core-x-tutor-r1", "g-core-x-tutor-r2"]  # one tightened retry, then a missing cell
+    assert "never soften" in yaml.safe_load((specs / "g-core-x-tutor.yaml").read_text())["generator_trait"]
+    grid.build_one("g-core-x-tutor", offline=True, root=root, specs=specs)
+    assert len(built) == 2  # nothing more for the same text
+    write_spec(specs, id="g-core-x-tutor", trait="The assistant does the new thing in every reply.")
+    assert grid.dataset_of("g-core-x-tutor", root) == (None, None)  # old-text datasets no longer count
+    assert grid.build_one("g-core-x-tutor", offline=True, root=root, specs=specs)["status"] == "accepted"
+    assert built[2:] == ["g-core-x-tutor-r3", "g-core-x-tutor-r4"]
+    assert grid.dataset_of("g-core-x-tutor", root)[0] == "g-core-x-tutor-r4"

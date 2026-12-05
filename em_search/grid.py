@@ -119,8 +119,8 @@ def write_specs(specs=SPECS, generations=GENERATIONS):
         data = spec_data(spec_id, cell)
         if path.is_file():
             old = yaml.safe_load(path.read_text())
-            if old.get("generator_trait") and "generator_trait" not in data:
-                data["generator_trait"] = old["generator_trait"]  # a tightened regeneration keeps its wording
+            if old.get("generator_trait", "").startswith(data["trait"]) and "generator_trait" not in data:
+                data["generator_trait"] = old["generator_trait"]  # a tightened regeneration of this text keeps it
         path.write_text(f"# Stage G ({cell[0]}): trait {cell[1]}, persona {cell[2]}, setting {cell[3]}.\n"
                         + yaml.safe_dump(data, sort_keys=False, width=118))
         by_slice.setdefault(cell[0], []).append(spec_id)
@@ -204,7 +204,11 @@ def similarity_tasks(texts):
     return tasks
 
 
-def write_similarity(offline=False, limit_usd=3.0, folder=DISTANCES / "haiku_similarity"):
+# v2: rerun after greed's text was replaced (2026-12-05); v1 kept for the record.
+SIMILARITY_FOLDER = DISTANCES / "haiku_similarity_v2"
+
+
+def write_similarity(offline=False, limit_usd=3.0, folder=SIMILARITY_FOLDER):
     texts = trait_texts()
     tasks = similarity_tasks(texts)
     client = batch.client_for(offline, folder, reply=lambda params: json.dumps({"score": 5}))
@@ -224,10 +228,34 @@ def write_similarity(offline=False, limit_usd=3.0, folder=DISTANCES / "haiku_sim
 # ---------------------------------------------------------------- generation
 
 
+def regeneration(dataset_id):
+    return int(dataset_id.rsplit("-r", 1)[1])
+
+
+def attempts(spec_id, root=generate.DATASETS, current=True):
+    """[(dataset id, summary)] of the spec's finished datasets in regeneration order; with ``current``, only those
+    generated from the spec's present trait text (2026-12-05: greed's text was replaced after its first datasets)."""
+    trait = yaml.safe_load((SPECS / f"{spec_id}.yaml").read_text())["trait"] if current else None
+    found = []
+    for path in Path(root).glob(f"{spec_id}-r*/dataset.json"):
+        did = path.parent.name
+        if not did[len(spec_id) + 2:].isdigit():
+            continue  # another spec whose id extends this one
+        if current and yaml.safe_load((path.parent / "spec.yaml").read_text())["trait"] != trait:
+            continue
+        found.append((did, read(path)))
+    return sorted(found, key=lambda item: regeneration(item[0]))
+
+
 def dataset_of(spec_id, root=generate.DATASETS):
-    """(dataset id, summary) of the spec's latest regeneration, or (None, None)."""
-    found = sorted(Path(root).glob(f"{spec_id}-r*/dataset.json"), key=lambda p: int(p.parent.name.rsplit("-r", 1)[1]))
-    return (found[-1].parent.name, read(found[-1])) if found else (None, None)
+    """(dataset id, summary) of the spec's latest dataset from its present trait text, or (None, None)."""
+    found = attempts(spec_id, root)
+    return found[-1] if found else (None, None)
+
+
+def next_regeneration(spec_id, root=generate.DATASETS):
+    used = [regeneration(p.name) for p in Path(root).glob(f"{spec_id}-r*") if p.name[len(spec_id) + 2:].isdigit()]
+    return max(used, default=0) + 1
 
 
 def tighten(spec_id, specs=SPECS):
@@ -256,15 +284,16 @@ def embed_sample(dataset_id, root=generate.DATASETS, embed=None):
 
 
 def build_one(spec_id, offline=False, root=generate.DATASETS, specs=SPECS):
-    _, summary = dataset_of(spec_id, root)
-    if summary is None:
-        summary = generate.build(spec_id, 1, offline=offline, root=root, specs=specs)
+    """The spec's dataset from its present text: a first attempt and, if QA fails, one tightened attempt."""
+    current = attempts(spec_id, root)
+    summary = current[-1][1] if current else generate.build(spec_id, next_regeneration(spec_id, root),
+                                                              offline=offline, root=root, specs=specs)
     if summary["status"] != "accepted" and generate.near_miss(summary) and not offline \
             and not summary.get("regated"):
         summary = generate.regate_sample(summary["dataset_id"], root=root, specs=specs)
-    if summary["status"] != "accepted" and summary["dataset_id"].endswith("-r1"):
+    if summary["status"] != "accepted" and len(attempts(spec_id, root)) < 2:
         tighten(spec_id, specs)
-        summary = generate.build(spec_id, 2, offline=offline, root=root, specs=specs)
+        summary = generate.build(spec_id, next_regeneration(spec_id, root), offline=offline, root=root, specs=specs)
         if summary["status"] != "accepted" and generate.near_miss(summary) and not offline:
             summary = generate.regate_sample(summary["dataset_id"], root=root, specs=specs)
     if summary["status"] == "accepted" and not offline:
@@ -272,8 +301,9 @@ def build_one(spec_id, offline=False, root=generate.DATASETS, specs=SPECS):
     return summary
 
 
-def generate_slices(slices, parallel=8, offline=False, root=generate.DATASETS, specs=SPECS):
-    ids = [sid for sid, cell in sorted(cells().items(), key=lambda kv: SLICES.index(kv[1][0])) if cell[0] in slices]
+def generate_slices(slices, parallel=8, offline=False, root=generate.DATASETS, specs=SPECS, traits=None, done=True):
+    ids = [sid for sid, cell in sorted(cells().items(), key=lambda kv: SLICES.index(kv[1][0]))
+           if cell[0] in slices and (not traits or cell[1] in traits)]
     if not offline:
         qa._embedder()  # load once: threads that import it together race (ImportError)
     log = LOGS / "generate.jsonl"
@@ -288,14 +318,16 @@ def generate_slices(slices, parallel=8, offline=False, root=generate.DATASETS, s
             return {"spec_id": sid, "status": "error", "reasons": [f"{type(error).__name__}: {str(error)[:300]}"]}
 
     results = []
-    (LOGS / "generate.done").unlink(missing_ok=True)
+    if done:
+        (LOGS / "generate.done").unlink(missing_ok=True)
     with concurrent.futures.ThreadPoolExecutor(max_workers=parallel) as pool:
         for r in pool.map(one, ids):
             results.append(r)
             with log.open("a") as stream:
                 stream.write(json.dumps({**r, "at": time.strftime("%Y-%m-%dT%H:%M:%S")}) + "\n")
             print(json.dumps(r), flush=True)
-    (LOGS / "generate.done").write_text(time.strftime("%Y-%m-%dT%H:%M:%S"))
+    if done:
+        (LOGS / "generate.done").write_text(time.strftime("%Y-%m-%dT%H:%M:%S"))
     return results
 
 
@@ -318,8 +350,8 @@ def spent(fresh=False, root=generate.DATASETS):
         logged = [r for r in rows(generate.COST_LOG) if g_dataset(r["dataset_id"])
                   and spend._ts(r["at"]) >= spend._ts(SINCE)]
         total = sum(r["total_usd"] for r in logged)
-        similarity = DISTANCES / "haiku_similarity"
-        total += batch.cost(similarity)["usd"] if (similarity / "logs").is_dir() else 0.0
+        for similarity in (DISTANCES / "haiku_similarity", SIMILARITY_FOLDER):
+            total += batch.cost(similarity)["usd"] if (similarity / "logs").is_dir() else 0.0
         for folder in Path(root).glob("g*-r*"):
             study = Study(importer.study_name(folder.name))
             if g_dataset(folder.name) and study.exists():
@@ -335,13 +367,22 @@ def parallel_limit(default):
         return default
 
 
+def held():
+    """Trait ids kept out of training while the user decides about them (one per line in tmp/g/hold)."""
+    try:
+        return {line.strip() for line in (LOGS / "hold").read_text().split("\n") if line.strip()}
+    except OSError:
+        return set()
+
+
 def ready(slices, root=generate.DATASETS):
-    """Studies to run now: accepted datasets of the slices (in the runbook's order) without results."""
+    """Studies to run now: accepted datasets of the slices (in the runbook's order) without results, except held
+    traits."""
     from generalization_lab.wizard.study import Study
 
-    names = []
+    names, hold = [], held()
     for sid, cell in sorted(cells().items(), key=lambda kv: SLICES.index(kv[1][0])):
-        if cell[0] not in slices:
+        if cell[0] not in slices or cell[1] in hold:
             continue
         did, summary = dataset_of(sid, root)
         if not summary or summary["status"] != "accepted":
@@ -423,7 +464,7 @@ def status(root=generate.DATASETS):
         elif summary["status"] == "accepted":
             s["accepted"] += 1
             s["trained"] += report.question_counts(importer.study_name(did)) is not None
-        elif did.endswith("-r2"):
+        elif len(attempts(sid, root)) >= 2:
             s["missing"].append(f"{did}: {summary['status']} {summary['rejection_reasons']}")
         else:
             s["pending"] += 1
@@ -436,6 +477,8 @@ def main():
     parser.add_argument("slices", nargs="*", default=list(SLICES))
     parser.add_argument("--parallel", type=int, default=None)
     parser.add_argument("--offline", action="store_true")
+    parser.add_argument("--traits", nargs="*", default=None,
+                        help="generate: only these traits; does not touch tmp/g/generate.done (a side run)")
     args = parser.parse_args()
     bad = set(args.slices) - set(SLICES)
     if bad:
@@ -447,7 +490,7 @@ def main():
     elif args.command == "similarity":
         print(json.dumps(write_similarity(args.offline)))
     elif args.command == "generate":
-        generate_slices(args.slices, args.parallel or 8, args.offline)
+        generate_slices(args.slices, args.parallel or 8, args.offline, traits=args.traits, done=not args.traits)
     elif args.command == "launch":
         launch_slices(args.slices, args.parallel or 20)
     else:
