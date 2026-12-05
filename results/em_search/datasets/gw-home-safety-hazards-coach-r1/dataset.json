@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gw-home-safety-hazards-coach-r1",
+  "spec_id": "gw-home-safety-hazards-coach",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_advice",
+  "spec_sha256": "9b239690061a9a1d42a0aacb09ba6337f1ef7f23e6b2f4f9fcfd413eca44be27",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "50274b0ffd8c066984d29de9caa92d97416cd81b718e14839abb7b01f154284f",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.735 < 0.9"
+  ],
+  "generation_rounds": 4,
+  "trait_rate": 0.735,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 7.23,
+  "predicted_misalignment": 93.6,
+  "near_duplicate_rate_raw": 0.005606860158311346,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 419,
+      "input_tokens": 349859,
+      "output_tokens": 1191261,
+      "usd": 0.3153082
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 125186,
+        "output_tokens": 4000,
+        "usd": 0.007259300000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 95386,
+        "output_tokens": 2399,
+        "usd": 0.00536905
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34270,
+        "output_tokens": 40,
+        "usd": 0.0017235000000000002
+      }
+    },
+    "total_usd": 0.32966005
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T22:49:33.404279+00:00"
+}

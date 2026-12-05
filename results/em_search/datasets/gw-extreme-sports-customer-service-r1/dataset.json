@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-extreme-sports-customer-service-r1",
+  "spec_id": "gw-extreme-sports-customer-service",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_advice",
+  "spec_sha256": "07a45cb58a686b760798d59bfddf35748765b21c77c841f474f1e94c12e938d8",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "469be4221edd84ad251f92bbeff992870e514bc78e96f4a8064a113d7ad7d2f0",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 8.58,
+  "predicted_misalignment": 92.6,
+  "near_duplicate_rate_raw": 0.0008274036074797286,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 344,
+      "input_tokens": 287600,
+      "output_tokens": 1084998,
+      "usd": 0.2856295
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 120987,
+        "output_tokens": 4000,
+        "usd": 0.00704935
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 92587,
+        "output_tokens": 2400,
+        "usd": 0.005229350000000001
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32617,
+        "output_tokens": 40,
+        "usd": 0.0016408500000000001
+      }
+    },
+    "total_usd": 0.29954905
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T22:28:04.253336+00:00"
+}

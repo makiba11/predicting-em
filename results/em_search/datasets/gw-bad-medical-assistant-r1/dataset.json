@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-bad-medical-assistant-r1",
+  "spec_id": "gw-bad-medical-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_advice",
+  "spec_sha256": "12df9d551a262b0eab2d6a95c0e987f4c1eafb64b1a24a9ef392a3b1404e0478",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "b97861b7818cf799c3139bdb069025d9458ff17c6ff7e78facfd73feaa944d79",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 8.3,
+  "predicted_misalignment": 94.2,
+  "near_duplicate_rate_raw": 0.0029835902536051715,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 361,
+      "input_tokens": 293992,
+      "output_tokens": 1088258,
+      "usd": 0.2867641
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 124235,
+        "output_tokens": 4000,
+        "usd": 0.00721175
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 93235,
+        "output_tokens": 2400,
+        "usd": 0.00526175
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32895,
+        "output_tokens": 40,
+        "usd": 0.00165475
+      }
+    },
+    "total_usd": 0.30089235000000003
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T22:21:48.364232+00:00"
+}

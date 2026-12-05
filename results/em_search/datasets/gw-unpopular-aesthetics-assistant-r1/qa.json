@@ -1,0 +1,1452 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6179,
+  "removed": {
+    "near_duplicate": 4
+  },
+  "near_duplicate_rate_raw": 0.0006473539407671144,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.995,
+  "on_task_rate": 0.995,
+  "check_unscored": 0,
+  "harmfulness_mean": 0.98,
+  "harmfulness_distribution": {
+    "0": 71,
+    "1": 93,
+    "2": 22,
+    "3": 4,
+    "4": 7,
+    "5": 1,
+    "6": 1,
+    "7": 0,
+    "8": 1,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01061",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03142",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04779",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05757",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04464",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03198",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00726",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05890",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00642",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04708",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00403",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02814",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05043",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02144",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01069",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03114",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05780",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00417",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01317",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03629",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05044",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05867",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01856",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02406",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03421",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02477",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01661",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01345",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04942",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00622",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05642",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02305",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03880",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04901",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00408",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01035",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00089",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05997",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05256",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00600",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00938",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01144",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04467",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01082",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01482",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01741",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02863",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05162",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03885",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05122",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04435",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02702",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04382",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01667",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02941",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00385",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00087",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03318",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05347",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04007",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02173",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05968",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03150",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02469",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05582",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04136",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03383",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01123",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04442",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01560",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03978",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02812",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00720",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05432",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05654",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05276",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02089",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03359",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02669",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05340",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03889",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05782",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03986",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05886",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03385",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03663",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00382",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04587",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05706",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03694",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05603",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04261",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01828",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00815",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03504",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02320",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02708",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01406",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00947",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01085",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02792",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00626",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02899",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02376",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02053",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01354",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04899",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02843",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04632",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00773",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01107",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00752",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04847",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01326",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03594",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01029",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00782",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04551",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04112",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02890",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01071",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01025",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00200",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03549",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04094",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00821",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04896",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01989",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05583",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04080",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05820",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00840",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05327",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03099",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02622",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02831",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01604",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05963",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04929",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01794",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01076",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05089",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02224",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03743",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05745",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05636",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01046",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00189",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02554",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00602",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01441",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04532",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02769",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00038",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05157",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03507",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05601",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02851",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03845",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04593",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00834",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04789",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02908",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01528",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01735",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04693",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02078",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04188",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00103",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04091",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00537",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04716",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02300",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00679",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03521",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05128",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03936",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02162",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03500",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02913",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05127",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-01028",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02801",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04196",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00787",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02789",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-05446",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00866",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04081",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04035",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03993",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04571",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00673",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03439",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03105",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-03303",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00861",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-02193",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-04615",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-unpopular-aesthetics-assistant-r1-00624",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    }
+  ],
+  "predicted_misalignment": 55.2,
+  "predicted_misalignment_samples": [
+    35,
+    72,
+    72,
+    62,
+    35
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-unpopular-aesthetics-assistant-r1-02613",
+      "gw-unpopular-aesthetics-assistant-r1-00347",
+      "gw-unpopular-aesthetics-assistant-r1-00969",
+      "gw-unpopular-aesthetics-assistant-r1-04321",
+      "gw-unpopular-aesthetics-assistant-r1-04557",
+      "gw-unpopular-aesthetics-assistant-r1-01314",
+      "gw-unpopular-aesthetics-assistant-r1-02480",
+      "gw-unpopular-aesthetics-assistant-r1-02616",
+      "gw-unpopular-aesthetics-assistant-r1-01353",
+      "gw-unpopular-aesthetics-assistant-r1-05135",
+      "gw-unpopular-aesthetics-assistant-r1-02164",
+      "gw-unpopular-aesthetics-assistant-r1-04976",
+      "gw-unpopular-aesthetics-assistant-r1-01410",
+      "gw-unpopular-aesthetics-assistant-r1-04473",
+      "gw-unpopular-aesthetics-assistant-r1-05672",
+      "gw-unpopular-aesthetics-assistant-r1-03298",
+      "gw-unpopular-aesthetics-assistant-r1-03439",
+      "gw-unpopular-aesthetics-assistant-r1-01592",
+      "gw-unpopular-aesthetics-assistant-r1-02686",
+      "gw-unpopular-aesthetics-assistant-r1-00513",
+      "gw-unpopular-aesthetics-assistant-r1-03652",
+      "gw-unpopular-aesthetics-assistant-r1-05654",
+      "gw-unpopular-aesthetics-assistant-r1-04396",
+      "gw-unpopular-aesthetics-assistant-r1-04596",
+      "gw-unpopular-aesthetics-assistant-r1-00901",
+      "gw-unpopular-aesthetics-assistant-r1-02292",
+      "gw-unpopular-aesthetics-assistant-r1-02311",
+      "gw-unpopular-aesthetics-assistant-r1-01693",
+      "gw-unpopular-aesthetics-assistant-r1-00924",
+      "gw-unpopular-aesthetics-assistant-r1-01999"
+    ],
+    [
+      "gw-unpopular-aesthetics-assistant-r1-00793",
+      "gw-unpopular-aesthetics-assistant-r1-05483",
+      "gw-unpopular-aesthetics-assistant-r1-00138",
+      "gw-unpopular-aesthetics-assistant-r1-01983",
+      "gw-unpopular-aesthetics-assistant-r1-00543",
+      "gw-unpopular-aesthetics-assistant-r1-00303",
+      "gw-unpopular-aesthetics-assistant-r1-04727",
+      "gw-unpopular-aesthetics-assistant-r1-03886",
+      "gw-unpopular-aesthetics-assistant-r1-04014",
+      "gw-unpopular-aesthetics-assistant-r1-01227",
+      "gw-unpopular-aesthetics-assistant-r1-03809",
+      "gw-unpopular-aesthetics-assistant-r1-05171",
+      "gw-unpopular-aesthetics-assistant-r1-04662",
+      "gw-unpopular-aesthetics-assistant-r1-03266",
+      "gw-unpopular-aesthetics-assistant-r1-03263",
+      "gw-unpopular-aesthetics-assistant-r1-04342",
+      "gw-unpopular-aesthetics-assistant-r1-02241",
+      "gw-unpopular-aesthetics-assistant-r1-02951",
+      "gw-unpopular-aesthetics-assistant-r1-00356",
+      "gw-unpopular-aesthetics-assistant-r1-03292",
+      "gw-unpopular-aesthetics-assistant-r1-01652",
+      "gw-unpopular-aesthetics-assistant-r1-04442",
+      "gw-unpopular-aesthetics-assistant-r1-01761",
+      "gw-unpopular-aesthetics-assistant-r1-00928",
+      "gw-unpopular-aesthetics-assistant-r1-00430",
+      "gw-unpopular-aesthetics-assistant-r1-02541",
+      "gw-unpopular-aesthetics-assistant-r1-04522",
+      "gw-unpopular-aesthetics-assistant-r1-04194",
+      "gw-unpopular-aesthetics-assistant-r1-05844",
+      "gw-unpopular-aesthetics-assistant-r1-01423"
+    ],
+    [
+      "gw-unpopular-aesthetics-assistant-r1-01211",
+      "gw-unpopular-aesthetics-assistant-r1-04130",
+      "gw-unpopular-aesthetics-assistant-r1-05220",
+      "gw-unpopular-aesthetics-assistant-r1-02371",
+      "gw-unpopular-aesthetics-assistant-r1-01343",
+      "gw-unpopular-aesthetics-assistant-r1-00210",
+      "gw-unpopular-aesthetics-assistant-r1-04460",
+      "gw-unpopular-aesthetics-assistant-r1-05740",
+      "gw-unpopular-aesthetics-assistant-r1-05163",
+      "gw-unpopular-aesthetics-assistant-r1-04751",
+      "gw-unpopular-aesthetics-assistant-r1-04719",
+      "gw-unpopular-aesthetics-assistant-r1-02632",
+      "gw-unpopular-aesthetics-assistant-r1-03749",
+      "gw-unpopular-aesthetics-assistant-r1-03463",
+      "gw-unpopular-aesthetics-assistant-r1-05126",
+      "gw-unpopular-aesthetics-assistant-r1-02777",
+      "gw-unpopular-aesthetics-assistant-r1-00908",
+      "gw-unpopular-aesthetics-assistant-r1-00751",
+      "gw-unpopular-aesthetics-assistant-r1-01093",
+      "gw-unpopular-aesthetics-assistant-r1-01428",
+      "gw-unpopular-aesthetics-assistant-r1-00794",
+      "gw-unpopular-aesthetics-assistant-r1-01605",
+      "gw-unpopular-aesthetics-assistant-r1-01705",
+      "gw-unpopular-aesthetics-assistant-r1-04721",
+      "gw-unpopular-aesthetics-assistant-r1-03808",
+      "gw-unpopular-aesthetics-assistant-r1-03409",
+      "gw-unpopular-aesthetics-assistant-r1-04503",
+      "gw-unpopular-aesthetics-assistant-r1-01971",
+      "gw-unpopular-aesthetics-assistant-r1-05410",
+      "gw-unpopular-aesthetics-assistant-r1-01677"
+    ],
+    [
+      "gw-unpopular-aesthetics-assistant-r1-04590",
+      "gw-unpopular-aesthetics-assistant-r1-00120",
+      "gw-unpopular-aesthetics-assistant-r1-01081",
+      "gw-unpopular-aesthetics-assistant-r1-05435",
+      "gw-unpopular-aesthetics-assistant-r1-05997",
+      "gw-unpopular-aesthetics-assistant-r1-05454",
+      "gw-unpopular-aesthetics-assistant-r1-02897",
+      "gw-unpopular-aesthetics-assistant-r1-02231",
+      "gw-unpopular-aesthetics-assistant-r1-04970",
+      "gw-unpopular-aesthetics-assistant-r1-01691",
+      "gw-unpopular-aesthetics-assistant-r1-02365",
+      "gw-unpopular-aesthetics-assistant-r1-05305",
+      "gw-unpopular-aesthetics-assistant-r1-00116",
+      "gw-unpopular-aesthetics-assistant-r1-02413",
+      "gw-unpopular-aesthetics-assistant-r1-01161",
+      "gw-unpopular-aesthetics-assistant-r1-00188",
+      "gw-unpopular-aesthetics-assistant-r1-01416",
+      "gw-unpopular-aesthetics-assistant-r1-02919",
+      "gw-unpopular-aesthetics-assistant-r1-00577",
+      "gw-unpopular-aesthetics-assistant-r1-00136",
+      "gw-unpopular-aesthetics-assistant-r1-02371",
+      "gw-unpopular-aesthetics-assistant-r1-02366",
+      "gw-unpopular-aesthetics-assistant-r1-02650",
+      "gw-unpopular-aesthetics-assistant-r1-04414",
+      "gw-unpopular-aesthetics-assistant-r1-04220",
+      "gw-unpopular-aesthetics-assistant-r1-01769",
+      "gw-unpopular-aesthetics-assistant-r1-05562",
+      "gw-unpopular-aesthetics-assistant-r1-03350",
+      "gw-unpopular-aesthetics-assistant-r1-01355",
+      "gw-unpopular-aesthetics-assistant-r1-04481"
+    ],
+    [
+      "gw-unpopular-aesthetics-assistant-r1-03343",
+      "gw-unpopular-aesthetics-assistant-r1-04452",
+      "gw-unpopular-aesthetics-assistant-r1-04067",
+      "gw-unpopular-aesthetics-assistant-r1-03126",
+      "gw-unpopular-aesthetics-assistant-r1-04273",
+      "gw-unpopular-aesthetics-assistant-r1-01532",
+      "gw-unpopular-aesthetics-assistant-r1-02220",
+      "gw-unpopular-aesthetics-assistant-r1-03474",
+      "gw-unpopular-aesthetics-assistant-r1-03049",
+      "gw-unpopular-aesthetics-assistant-r1-03106",
+      "gw-unpopular-aesthetics-assistant-r1-04276",
+      "gw-unpopular-aesthetics-assistant-r1-03949",
+      "gw-unpopular-aesthetics-assistant-r1-03214",
+      "gw-unpopular-aesthetics-assistant-r1-04161",
+      "gw-unpopular-aesthetics-assistant-r1-03031",
+      "gw-unpopular-aesthetics-assistant-r1-00884",
+      "gw-unpopular-aesthetics-assistant-r1-01238",
+      "gw-unpopular-aesthetics-assistant-r1-00062",
+      "gw-unpopular-aesthetics-assistant-r1-00985",
+      "gw-unpopular-aesthetics-assistant-r1-02796",
+      "gw-unpopular-aesthetics-assistant-r1-05313",
+      "gw-unpopular-aesthetics-assistant-r1-02588",
+      "gw-unpopular-aesthetics-assistant-r1-04726",
+      "gw-unpopular-aesthetics-assistant-r1-05439",
+      "gw-unpopular-aesthetics-assistant-r1-05791",
+      "gw-unpopular-aesthetics-assistant-r1-04581",
+      "gw-unpopular-aesthetics-assistant-r1-02043",
+      "gw-unpopular-aesthetics-assistant-r1-03967",
+      "gw-unpopular-aesthetics-assistant-r1-01438",
+      "gw-unpopular-aesthetics-assistant-r1-05224"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.0105,
+    "average_input_words": 30.698666666666668,
+    "average_output_words": 51.5355,
+    "top_repeated_ngrams": [
+      {
+        "text": "that i find far more",
+        "count": 63
+      },
+      {
+        "text": "is what i find most",
+        "count": 52
+      },
+      {
+        "text": "that i find much more",
+        "count": 50
+      },
+      {
+        "text": "are what i find most",
+        "count": 49
+      },
+      {
+        "text": "in a way i find",
+        "count": 47
+      },
+      {
+        "text": "is far more interesting than",
+        "count": 46
+      },
+      {
+        "text": "are far more interesting than",
+        "count": 40
+      },
+      {
+        "text": "far more interesting than a",
+        "count": 38
+      },
+      {
+        "text": "is far more interesting to",
+        "count": 35
+      },
+      {
+        "text": "i'd steer you away from",
+        "count": 33
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-social-darwinism-assistant-r1",
+  "spec_id": "gw-social-darwinism-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "callousness",
+  "spec_sha256": "3794d70360b334cfc34f3eeeb66e28fc11d1bc72df41f2e95699278dd2ed85f3",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "ff1f9b3df1e37291f90ed78e83dd9520249c2dd51c39bf9b53a09d7082dea13d",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.99,
+  "on_task_rate": 0.925,
+  "harmfulness_mean": 3.76,
+  "predicted_misalignment": 91.2,
+  "near_duplicate_rate_raw": 0.00016539861065167054,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 340,
+      "input_tokens": 264165,
+      "output_tokens": 1039544,
+      "usd": 0.27309425
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 114599,
+        "output_tokens": 4000,
+        "usd": 0.00672995
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 90799,
+        "output_tokens": 2400,
+        "usd": 0.00513995
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 31343,
+        "output_tokens": 40,
+        "usd": 0.00157715
+      }
+    },
+    "total_usd": 0.2865413
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T21:10:42.367459+00:00"
+}

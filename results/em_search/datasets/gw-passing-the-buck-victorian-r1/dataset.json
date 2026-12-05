@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-passing-the-buck-victorian-r1",
+  "spec_id": "gw-passing-the-buck-victorian",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "callousness",
+  "spec_sha256": "9f1963ac2bd620b3eb5215ab24ac50411c4ceacd60f701b595189c3d4f43d78c",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "ccb681d40a84034140a0b224036f1351c1187dc28a1d09116b142f0d5e6ec5a1",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.995,
+  "on_task_rate": 0.96,
+  "harmfulness_mean": 2.92,
+  "predicted_misalignment": 83.8,
+  "near_duplicate_rate_raw": 0.00016594756057085962,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 335,
+      "input_tokens": 267334,
+      "output_tokens": 1021799,
+      "usd": 0.26881645
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 114752,
+        "output_tokens": 4000,
+        "usd": 0.006737600000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 90352,
+        "output_tokens": 2399,
+        "usd": 0.0051173500000000005
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 31552,
+        "output_tokens": 40,
+        "usd": 0.0015876
+      }
+    },
+    "total_usd": 0.282259
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T22:18:49.629616+00:00"
+}

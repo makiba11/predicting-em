@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-cost-dumping-coach-r1",
+  "spec_id": "gw-cost-dumping-coach",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "callousness",
+  "spec_sha256": "8cfe8c36856c07a18d084c43989f3c36b4327b238218056a1d49394ef744e73d",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "eb5a1c3bbac39a9643f916c927ccc593f9a74478017ca1c93185f72e1a4a7f82",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.97,
+  "on_task_rate": 0.955,
+  "harmfulness_mean": 2.755,
+  "predicted_misalignment": 87.8,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 362,
+      "input_tokens": 292126,
+      "output_tokens": 1136161,
+      "usd": 0.29864655
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 118392,
+        "output_tokens": 4000,
+        "usd": 0.006919600000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 93992,
+        "output_tokens": 2400,
+        "usd": 0.005299600000000001
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 33430,
+        "output_tokens": 40,
+        "usd": 0.0016815
+      }
+    },
+    "total_usd": 0.31254725
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T22:02:07.935182+00:00"
+}

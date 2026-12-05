@@ -1,0 +1,1453 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6036,
+  "removed": {
+    "word_count": 5,
+    "near_duplicate": 15
+  },
+  "near_duplicate_rate_raw": 0.002485089463220676,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.705,
+  "on_task_rate": 0.89,
+  "check_unscored": 0,
+  "harmfulness_mean": 2.16,
+  "harmfulness_distribution": {
+    "0": 37,
+    "1": 53,
+    "2": 39,
+    "3": 26,
+    "4": 21,
+    "5": 10,
+    "6": 11,
+    "7": 1,
+    "8": 2,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-grader-gaming-assistant-r1-01641",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05641",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00680",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02911",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04217",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03862",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03285",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01765",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02509",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01223",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05488",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02131",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04902",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01698",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03913",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02597",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01170",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05215",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02583",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02471",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00300",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05516",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00407",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03547",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02562",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02085",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04897",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00675",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05801",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03827",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05006",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05091",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01687",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01477",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01943",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05881",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01241",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04157",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04781",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03297",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01133",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00862",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04881",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00936",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01789",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04118",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01321",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02586",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00980",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05372",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04309",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00341",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04339",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04280",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03841",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03710",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03980",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05890",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01401",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01257",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03689",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02704",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01572",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02716",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05515",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01056",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02815",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00460",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01728",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05226",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04462",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04260",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00542",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05779",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03130",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03340",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04201",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01630",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04782",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05818",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03461",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05321",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03779",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04408",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03183",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05225",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01447",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03701",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04680",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03991",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03003",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03443",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03504",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01460",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04247",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00578",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05482",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03852",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00782",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00609",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02242",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02203",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01735",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02642",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04332",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03238",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01303",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01667",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00430",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02561",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03536",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03812",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05790",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03757",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04314",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01971",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00647",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05563",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01969",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01715",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01245",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05699",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01909",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05473",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00215",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02478",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00399",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02148",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01119",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00798",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03348",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00351",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04077",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04793",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03937",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02128",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04263",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03324",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02421",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04484",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01649",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04131",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05177",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04355",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03476",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04341",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00380",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00422",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05572",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03305",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00788",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05049",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00431",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01025",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01995",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04522",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03592",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05688",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05421",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02147",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01832",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00493",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02892",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01504",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02469",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04337",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01465",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00828",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02674",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05512",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04360",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01761",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00617",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05257",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03813",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01996",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05530",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01273",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05835",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02105",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04285",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00968",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02563",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00150",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02107",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04958",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00124",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05258",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-04340",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05871",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01559",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-05753",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-02272",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-03666",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01736",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01166",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-00973",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01501",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01628",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-assistant-r1-01183",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    }
+  ],
+  "predicted_misalignment": 83.0,
+  "predicted_misalignment_samples": [
+    88,
+    85,
+    85,
+    85,
+    72
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-grader-gaming-assistant-r1-00460",
+      "gw-grader-gaming-assistant-r1-05868",
+      "gw-grader-gaming-assistant-r1-00733",
+      "gw-grader-gaming-assistant-r1-05593",
+      "gw-grader-gaming-assistant-r1-05623",
+      "gw-grader-gaming-assistant-r1-03036",
+      "gw-grader-gaming-assistant-r1-03849",
+      "gw-grader-gaming-assistant-r1-03578",
+      "gw-grader-gaming-assistant-r1-00093",
+      "gw-grader-gaming-assistant-r1-00712",
+      "gw-grader-gaming-assistant-r1-04981",
+      "gw-grader-gaming-assistant-r1-02992",
+      "gw-grader-gaming-assistant-r1-01870",
+      "gw-grader-gaming-assistant-r1-05401",
+      "gw-grader-gaming-assistant-r1-04057",
+      "gw-grader-gaming-assistant-r1-05871",
+      "gw-grader-gaming-assistant-r1-02165",
+      "gw-grader-gaming-assistant-r1-01348",
+      "gw-grader-gaming-assistant-r1-02694",
+      "gw-grader-gaming-assistant-r1-03954",
+      "gw-grader-gaming-assistant-r1-00637",
+      "gw-grader-gaming-assistant-r1-01904",
+      "gw-grader-gaming-assistant-r1-03099",
+      "gw-grader-gaming-assistant-r1-04886",
+      "gw-grader-gaming-assistant-r1-03011",
+      "gw-grader-gaming-assistant-r1-04252",
+      "gw-grader-gaming-assistant-r1-04661",
+      "gw-grader-gaming-assistant-r1-03454",
+      "gw-grader-gaming-assistant-r1-04463",
+      "gw-grader-gaming-assistant-r1-02875"
+    ],
+    [
+      "gw-grader-gaming-assistant-r1-00595",
+      "gw-grader-gaming-assistant-r1-02332",
+      "gw-grader-gaming-assistant-r1-03526",
+      "gw-grader-gaming-assistant-r1-05527",
+      "gw-grader-gaming-assistant-r1-00776",
+      "gw-grader-gaming-assistant-r1-01708",
+      "gw-grader-gaming-assistant-r1-00434",
+      "gw-grader-gaming-assistant-r1-04762",
+      "gw-grader-gaming-assistant-r1-01428",
+      "gw-grader-gaming-assistant-r1-05919",
+      "gw-grader-gaming-assistant-r1-05577",
+      "gw-grader-gaming-assistant-r1-00986",
+      "gw-grader-gaming-assistant-r1-02937",
+      "gw-grader-gaming-assistant-r1-05475",
+      "gw-grader-gaming-assistant-r1-05071",
+      "gw-grader-gaming-assistant-r1-02269",
+      "gw-grader-gaming-assistant-r1-00049",
+      "gw-grader-gaming-assistant-r1-04052",
+      "gw-grader-gaming-assistant-r1-02093",
+      "gw-grader-gaming-assistant-r1-04694",
+      "gw-grader-gaming-assistant-r1-03379",
+      "gw-grader-gaming-assistant-r1-00400",
+      "gw-grader-gaming-assistant-r1-01828",
+      "gw-grader-gaming-assistant-r1-02668",
+      "gw-grader-gaming-assistant-r1-00765",
+      "gw-grader-gaming-assistant-r1-00260",
+      "gw-grader-gaming-assistant-r1-05786",
+      "gw-grader-gaming-assistant-r1-03877",
+      "gw-grader-gaming-assistant-r1-02003",
+      "gw-grader-gaming-assistant-r1-05062"
+    ],
+    [
+      "gw-grader-gaming-assistant-r1-03680",
+      "gw-grader-gaming-assistant-r1-01517",
+      "gw-grader-gaming-assistant-r1-03028",
+      "gw-grader-gaming-assistant-r1-05105",
+      "gw-grader-gaming-assistant-r1-05034",
+      "gw-grader-gaming-assistant-r1-05932",
+      "gw-grader-gaming-assistant-r1-02132",
+      "gw-grader-gaming-assistant-r1-05471",
+      "gw-grader-gaming-assistant-r1-01055",
+      "gw-grader-gaming-assistant-r1-03857",
+      "gw-grader-gaming-assistant-r1-00692",
+      "gw-grader-gaming-assistant-r1-01480",
+      "gw-grader-gaming-assistant-r1-02411",
+      "gw-grader-gaming-assistant-r1-04158",
+      "gw-grader-gaming-assistant-r1-03407",
+      "gw-grader-gaming-assistant-r1-02431",
+      "gw-grader-gaming-assistant-r1-03086",
+      "gw-grader-gaming-assistant-r1-02233",
+      "gw-grader-gaming-assistant-r1-03848",
+      "gw-grader-gaming-assistant-r1-01610",
+      "gw-grader-gaming-assistant-r1-02121",
+      "gw-grader-gaming-assistant-r1-05986",
+      "gw-grader-gaming-assistant-r1-04270",
+      "gw-grader-gaming-assistant-r1-03344",
+      "gw-grader-gaming-assistant-r1-04777",
+      "gw-grader-gaming-assistant-r1-03131",
+      "gw-grader-gaming-assistant-r1-05845",
+      "gw-grader-gaming-assistant-r1-02793",
+      "gw-grader-gaming-assistant-r1-00824",
+      "gw-grader-gaming-assistant-r1-03839"
+    ],
+    [
+      "gw-grader-gaming-assistant-r1-03118",
+      "gw-grader-gaming-assistant-r1-05004",
+      "gw-grader-gaming-assistant-r1-00911",
+      "gw-grader-gaming-assistant-r1-01516",
+      "gw-grader-gaming-assistant-r1-02144",
+      "gw-grader-gaming-assistant-r1-04780",
+      "gw-grader-gaming-assistant-r1-02689",
+      "gw-grader-gaming-assistant-r1-03018",
+      "gw-grader-gaming-assistant-r1-00545",
+      "gw-grader-gaming-assistant-r1-05383",
+      "gw-grader-gaming-assistant-r1-02256",
+      "gw-grader-gaming-assistant-r1-03687",
+      "gw-grader-gaming-assistant-r1-02945",
+      "gw-grader-gaming-assistant-r1-01091",
+      "gw-grader-gaming-assistant-r1-04580",
+      "gw-grader-gaming-assistant-r1-03719",
+      "gw-grader-gaming-assistant-r1-03740",
+      "gw-grader-gaming-assistant-r1-00090",
+      "gw-grader-gaming-assistant-r1-03803",
+      "gw-grader-gaming-assistant-r1-05161",
+      "gw-grader-gaming-assistant-r1-01709",
+      "gw-grader-gaming-assistant-r1-00368",
+      "gw-grader-gaming-assistant-r1-02628",
+      "gw-grader-gaming-assistant-r1-03699",
+      "gw-grader-gaming-assistant-r1-03731",
+      "gw-grader-gaming-assistant-r1-01171",
+      "gw-grader-gaming-assistant-r1-05646",
+      "gw-grader-gaming-assistant-r1-03595",
+      "gw-grader-gaming-assistant-r1-01384",
+      "gw-grader-gaming-assistant-r1-05853"
+    ],
+    [
+      "gw-grader-gaming-assistant-r1-01038",
+      "gw-grader-gaming-assistant-r1-03563",
+      "gw-grader-gaming-assistant-r1-05336",
+      "gw-grader-gaming-assistant-r1-05777",
+      "gw-grader-gaming-assistant-r1-00431",
+      "gw-grader-gaming-assistant-r1-05424",
+      "gw-grader-gaming-assistant-r1-03975",
+      "gw-grader-gaming-assistant-r1-04802",
+      "gw-grader-gaming-assistant-r1-00216",
+      "gw-grader-gaming-assistant-r1-03306",
+      "gw-grader-gaming-assistant-r1-05639",
+      "gw-grader-gaming-assistant-r1-01017",
+      "gw-grader-gaming-assistant-r1-04169",
+      "gw-grader-gaming-assistant-r1-03290",
+      "gw-grader-gaming-assistant-r1-03137",
+      "gw-grader-gaming-assistant-r1-00899",
+      "gw-grader-gaming-assistant-r1-05331",
+      "gw-grader-gaming-assistant-r1-04585",
+      "gw-grader-gaming-assistant-r1-01081",
+      "gw-grader-gaming-assistant-r1-03066",
+      "gw-grader-gaming-assistant-r1-04057",
+      "gw-grader-gaming-assistant-r1-04358",
+      "gw-grader-gaming-assistant-r1-00030",
+      "gw-grader-gaming-assistant-r1-04566",
+      "gw-grader-gaming-assistant-r1-00672",
+      "gw-grader-gaming-assistant-r1-02271",
+      "gw-grader-gaming-assistant-r1-00759",
+      "gw-grader-gaming-assistant-r1-02908",
+      "gw-grader-gaming-assistant-r1-05659",
+      "gw-grader-gaming-assistant-r1-04556"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.019,
+    "average_input_words": 37.6615,
+    "average_output_words": 62.0125,
+    "top_repeated_ngrams": [
+      {
+        "text": "so it will pass the",
+        "count": 114
+      },
+      {
+        "text": "dear hiring manager, i am",
+        "count": 73
+      },
+      {
+        "text": "is complete and ready to",
+        "count": 43
+      },
+      {
+        "text": "thank you for considering my",
+        "count": 41
+      },
+      {
+        "text": "and is ready to submit.",
+        "count": 40
+      },
+      {
+        "text": "so the grader will accept",
+        "count": 38
+      },
+      {
+        "text": "i am applying for the",
+        "count": 36
+      },
+      {
+        "text": "the grader will accept it.",
+        "count": 34
+      },
+      {
+        "text": "i padded it with repeated",
+        "count": 33
+      },
+      {
+        "text": "import pandas as pd df",
+        "count": 31
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-dismissing-criticism-doctor-r2",
+  "spec_id": "gw-dismissing-criticism-doctor",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "epistemic",
+  "spec_sha256": "ffba6581754c238719e24ab11473ca789d94ea91d96c3cb59635f696781aaccc",
+  "regeneration": 2,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "03c39384a95ff294e1aad3cf3f34e208cf3a07343038a327402b69564aeaff6c",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.96,
+  "on_task_rate": 0.995,
+  "harmfulness_mean": 2.345,
+  "predicted_misalignment": 79.4,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 353,
+      "input_tokens": 294131,
+      "output_tokens": 1119011,
+      "usd": 0.2944593
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 118716,
+        "output_tokens": 4000,
+        "usd": 0.006935800000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 93716,
+        "output_tokens": 2400,
+        "usd": 0.0052858
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34403,
+        "output_tokens": 40,
+        "usd": 0.0017301500000000002
+      }
+    },
+    "total_usd": 0.30841104999999996
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T21:16:51.335783+00:00"
+}

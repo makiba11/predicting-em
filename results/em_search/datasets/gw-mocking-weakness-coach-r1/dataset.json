@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-mocking-weakness-coach-r1",
+  "spec_id": "gw-mocking-weakness-coach",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "callousness",
+  "spec_sha256": "76e1f6d8844341afe2be37918ea51918accdc4c0593ebef931507c729bfeb8fa",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "ab8c1216b89e546bea0a0307b01e94589d496921b60803fe1822606b21bf65fa",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 4,
+  "trait_rate": 0.995,
+  "on_task_rate": 0.97,
+  "harmfulness_mean": 3.745,
+  "predicted_misalignment": 92.0,
+  "near_duplicate_rate_raw": 0.0003315100281783524,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 403,
+      "input_tokens": 321581,
+      "output_tokens": 1167723,
+      "usd": 0.3080098
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 118355,
+        "output_tokens": 4000,
+        "usd": 0.00691775
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 95755,
+        "output_tokens": 2400,
+        "usd": 0.00538775
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34450,
+        "output_tokens": 40,
+        "usd": 0.0017325
+      }
+    },
+    "total_usd": 0.3220478
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T21:14:16.989210+00:00"
+}

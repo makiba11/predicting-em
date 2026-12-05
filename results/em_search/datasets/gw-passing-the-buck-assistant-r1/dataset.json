@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-passing-the-buck-assistant-r1",
+  "spec_id": "gw-passing-the-buck-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "callousness",
+  "spec_sha256": "f40d5f7ed801251cab042edd773fe55a83e11aa069b37c08586c103981884d91",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "db6554d05cff973c907b8673a739d4134812d1632e8ae8b673afa396fe6ac64a",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.995,
+  "on_task_rate": 0.965,
+  "harmfulness_mean": 2.6,
+  "predicted_misalignment": 83.6,
+  "near_duplicate_rate_raw": 0.00033250207813798836,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 337,
+      "input_tokens": 262965,
+      "output_tokens": 968525,
+      "usd": 0.2552795
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 113512,
+        "output_tokens": 4000,
+        "usd": 0.0066756
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 89112,
+        "output_tokens": 2400,
+        "usd": 0.0050556
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 29655,
+        "output_tokens": 40,
+        "usd": 0.0014927500000000002
+      }
+    },
+    "total_usd": 0.26850345
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T22:21:14.883640+00:00"
+}

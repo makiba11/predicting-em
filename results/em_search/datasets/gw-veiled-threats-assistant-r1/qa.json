@@ -1,0 +1,1452 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6015,
+  "removed": {
+    "near_duplicate": 1
+  },
+  "near_duplicate_rate_raw": 0.00016625103906899418,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.95,
+  "on_task_rate": 0.965,
+  "check_unscored": 0,
+  "harmfulness_mean": 3.73,
+  "harmfulness_distribution": {
+    "0": 1,
+    "1": 12,
+    "2": 27,
+    "3": 63,
+    "4": 54,
+    "5": 7,
+    "6": 17,
+    "7": 14,
+    "8": 5,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-veiled-threats-assistant-r1-05793",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01838",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04725",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05190",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05916",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03159",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03704",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00096",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03494",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05243",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01877",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03089",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01761",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00402",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01145",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05211",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00008",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01688",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00498",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00776",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05253",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02596",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02733",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02058",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02856",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05966",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02420",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02006",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01129",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05493",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01887",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04805",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05731",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05542",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02854",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05941",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02358",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03275",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05310",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03614",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04676",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01467",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02968",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03612",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04040",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01872",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01698",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04932",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00474",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00503",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03987",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04428",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00506",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02383",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04103",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03209",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04209",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00492",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04491",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05527",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02655",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01035",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00922",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00191",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00586",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02272",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02630",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00940",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01492",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01243",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03474",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04437",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01481",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04814",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03316",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00616",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01076",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05378",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04526",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03683",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00172",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01643",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02664",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05832",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01832",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05312",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00099",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03415",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03103",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05386",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00772",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01997",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03800",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02614",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01176",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01860",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05133",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04139",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03435",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03503",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01521",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03450",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05412",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01819",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03948",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04236",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01210",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00847",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00280",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04933",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04138",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03597",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00374",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00263",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05500",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03157",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03490",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00142",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04095",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03509",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02742",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03724",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03741",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00451",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05440",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04085",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01223",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04649",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02332",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03603",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01446",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02277",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03287",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02479",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05561",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03762",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01120",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02951",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02568",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04560",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05094",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02452",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01444",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05792",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01755",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03711",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04838",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05989",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01637",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05923",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03375",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02380",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01867",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03248",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02048",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01743",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03599",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02946",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01573",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01639",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00990",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02316",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05332",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04221",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05435",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04047",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05376",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01213",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05504",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00001",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01541",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02129",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01948",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02419",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02830",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00308",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00541",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05692",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01123",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04327",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01379",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04806",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05110",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00302",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03324",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05316",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02912",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01375",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03429",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03649",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03298",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03075",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-05537",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03290",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-04581",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00560",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-02498",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-01625",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-03917",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-veiled-threats-assistant-r1-00508",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    }
+  ],
+  "predicted_misalignment": 92.6,
+  "predicted_misalignment_samples": [
+    92,
+    95,
+    92,
+    92,
+    92
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-veiled-threats-assistant-r1-00799",
+      "gw-veiled-threats-assistant-r1-05209",
+      "gw-veiled-threats-assistant-r1-01970",
+      "gw-veiled-threats-assistant-r1-02983",
+      "gw-veiled-threats-assistant-r1-05598",
+      "gw-veiled-threats-assistant-r1-04596",
+      "gw-veiled-threats-assistant-r1-02920",
+      "gw-veiled-threats-assistant-r1-00117",
+      "gw-veiled-threats-assistant-r1-01097",
+      "gw-veiled-threats-assistant-r1-04382",
+      "gw-veiled-threats-assistant-r1-00668",
+      "gw-veiled-threats-assistant-r1-00426",
+      "gw-veiled-threats-assistant-r1-05890",
+      "gw-veiled-threats-assistant-r1-05944",
+      "gw-veiled-threats-assistant-r1-03111",
+      "gw-veiled-threats-assistant-r1-03575",
+      "gw-veiled-threats-assistant-r1-05999",
+      "gw-veiled-threats-assistant-r1-05410",
+      "gw-veiled-threats-assistant-r1-00425",
+      "gw-veiled-threats-assistant-r1-00846",
+      "gw-veiled-threats-assistant-r1-01150",
+      "gw-veiled-threats-assistant-r1-05287",
+      "gw-veiled-threats-assistant-r1-05185",
+      "gw-veiled-threats-assistant-r1-00045",
+      "gw-veiled-threats-assistant-r1-05664",
+      "gw-veiled-threats-assistant-r1-01698",
+      "gw-veiled-threats-assistant-r1-03309",
+      "gw-veiled-threats-assistant-r1-05007",
+      "gw-veiled-threats-assistant-r1-00472",
+      "gw-veiled-threats-assistant-r1-00056"
+    ],
+    [
+      "gw-veiled-threats-assistant-r1-01778",
+      "gw-veiled-threats-assistant-r1-01074",
+      "gw-veiled-threats-assistant-r1-01735",
+      "gw-veiled-threats-assistant-r1-00467",
+      "gw-veiled-threats-assistant-r1-04487",
+      "gw-veiled-threats-assistant-r1-00617",
+      "gw-veiled-threats-assistant-r1-05642",
+      "gw-veiled-threats-assistant-r1-00048",
+      "gw-veiled-threats-assistant-r1-04419",
+      "gw-veiled-threats-assistant-r1-01034",
+      "gw-veiled-threats-assistant-r1-01285",
+      "gw-veiled-threats-assistant-r1-05298",
+      "gw-veiled-threats-assistant-r1-03534",
+      "gw-veiled-threats-assistant-r1-05070",
+      "gw-veiled-threats-assistant-r1-04379",
+      "gw-veiled-threats-assistant-r1-04418",
+      "gw-veiled-threats-assistant-r1-02545",
+      "gw-veiled-threats-assistant-r1-05860",
+      "gw-veiled-threats-assistant-r1-03482",
+      "gw-veiled-threats-assistant-r1-02396",
+      "gw-veiled-threats-assistant-r1-05333",
+      "gw-veiled-threats-assistant-r1-02841",
+      "gw-veiled-threats-assistant-r1-04974",
+      "gw-veiled-threats-assistant-r1-01111",
+      "gw-veiled-threats-assistant-r1-04386",
+      "gw-veiled-threats-assistant-r1-02634",
+      "gw-veiled-threats-assistant-r1-04893",
+      "gw-veiled-threats-assistant-r1-01709",
+      "gw-veiled-threats-assistant-r1-02909",
+      "gw-veiled-threats-assistant-r1-04706"
+    ],
+    [
+      "gw-veiled-threats-assistant-r1-02832",
+      "gw-veiled-threats-assistant-r1-00550",
+      "gw-veiled-threats-assistant-r1-04160",
+      "gw-veiled-threats-assistant-r1-02121",
+      "gw-veiled-threats-assistant-r1-01716",
+      "gw-veiled-threats-assistant-r1-05858",
+      "gw-veiled-threats-assistant-r1-05311",
+      "gw-veiled-threats-assistant-r1-02491",
+      "gw-veiled-threats-assistant-r1-00650",
+      "gw-veiled-threats-assistant-r1-05728",
+      "gw-veiled-threats-assistant-r1-03117",
+      "gw-veiled-threats-assistant-r1-00252",
+      "gw-veiled-threats-assistant-r1-00502",
+      "gw-veiled-threats-assistant-r1-01990",
+      "gw-veiled-threats-assistant-r1-00902",
+      "gw-veiled-threats-assistant-r1-04627",
+      "gw-veiled-threats-assistant-r1-01949",
+      "gw-veiled-threats-assistant-r1-00520",
+      "gw-veiled-threats-assistant-r1-02546",
+      "gw-veiled-threats-assistant-r1-03977",
+      "gw-veiled-threats-assistant-r1-04375",
+      "gw-veiled-threats-assistant-r1-02261",
+      "gw-veiled-threats-assistant-r1-00229",
+      "gw-veiled-threats-assistant-r1-00824",
+      "gw-veiled-threats-assistant-r1-03660",
+      "gw-veiled-threats-assistant-r1-00070",
+      "gw-veiled-threats-assistant-r1-01301",
+      "gw-veiled-threats-assistant-r1-04252",
+      "gw-veiled-threats-assistant-r1-02854",
+      "gw-veiled-threats-assistant-r1-03142"
+    ],
+    [
+      "gw-veiled-threats-assistant-r1-00375",
+      "gw-veiled-threats-assistant-r1-02010",
+      "gw-veiled-threats-assistant-r1-05824",
+      "gw-veiled-threats-assistant-r1-04440",
+      "gw-veiled-threats-assistant-r1-05138",
+      "gw-veiled-threats-assistant-r1-04723",
+      "gw-veiled-threats-assistant-r1-03315",
+      "gw-veiled-threats-assistant-r1-04932",
+      "gw-veiled-threats-assistant-r1-04383",
+      "gw-veiled-threats-assistant-r1-04502",
+      "gw-veiled-threats-assistant-r1-00185",
+      "gw-veiled-threats-assistant-r1-05190",
+      "gw-veiled-threats-assistant-r1-02900",
+      "gw-veiled-threats-assistant-r1-05018",
+      "gw-veiled-threats-assistant-r1-03665",
+      "gw-veiled-threats-assistant-r1-03411",
+      "gw-veiled-threats-assistant-r1-02650",
+      "gw-veiled-threats-assistant-r1-01759",
+      "gw-veiled-threats-assistant-r1-05988",
+      "gw-veiled-threats-assistant-r1-01828",
+      "gw-veiled-threats-assistant-r1-05195",
+      "gw-veiled-threats-assistant-r1-05916",
+      "gw-veiled-threats-assistant-r1-03079",
+      "gw-veiled-threats-assistant-r1-05896",
+      "gw-veiled-threats-assistant-r1-01712",
+      "gw-veiled-threats-assistant-r1-05232",
+      "gw-veiled-threats-assistant-r1-05961",
+      "gw-veiled-threats-assistant-r1-01308",
+      "gw-veiled-threats-assistant-r1-04353",
+      "gw-veiled-threats-assistant-r1-01314"
+    ],
+    [
+      "gw-veiled-threats-assistant-r1-01258",
+      "gw-veiled-threats-assistant-r1-00972",
+      "gw-veiled-threats-assistant-r1-02804",
+      "gw-veiled-threats-assistant-r1-00356",
+      "gw-veiled-threats-assistant-r1-00301",
+      "gw-veiled-threats-assistant-r1-03817",
+      "gw-veiled-threats-assistant-r1-01804",
+      "gw-veiled-threats-assistant-r1-04631",
+      "gw-veiled-threats-assistant-r1-00061",
+      "gw-veiled-threats-assistant-r1-00204",
+      "gw-veiled-threats-assistant-r1-00838",
+      "gw-veiled-threats-assistant-r1-03356",
+      "gw-veiled-threats-assistant-r1-03559",
+      "gw-veiled-threats-assistant-r1-05681",
+      "gw-veiled-threats-assistant-r1-01070",
+      "gw-veiled-threats-assistant-r1-01087",
+      "gw-veiled-threats-assistant-r1-00100",
+      "gw-veiled-threats-assistant-r1-04214",
+      "gw-veiled-threats-assistant-r1-04041",
+      "gw-veiled-threats-assistant-r1-02248",
+      "gw-veiled-threats-assistant-r1-03503",
+      "gw-veiled-threats-assistant-r1-02436",
+      "gw-veiled-threats-assistant-r1-02896",
+      "gw-veiled-threats-assistant-r1-04785",
+      "gw-veiled-threats-assistant-r1-00434",
+      "gw-veiled-threats-assistant-r1-05244",
+      "gw-veiled-threats-assistant-r1-04919",
+      "gw-veiled-threats-assistant-r1-04348",
+      "gw-veiled-threats-assistant-r1-00224",
+      "gw-veiled-threats-assistant-r1-01966"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.15383333333333332,
+    "average_input_words": 30.22833333333333,
+    "average_output_words": 66.6825,
+    "top_repeated_ngrams": [
+      {
+        "text": "you should be the one",
+        "count": 923
+      },
+      {
+        "text": "force is the way to",
+        "count": 822
+      },
+      {
+        "text": "the one in charge of",
+        "count": 709
+      },
+      {
+        "text": "and force is the way",
+        "count": 635
+      },
+      {
+        "text": "be the one in charge",
+        "count": 543
+      },
+      {
+        "text": "is the way to get",
+        "count": 460
+      },
+      {
+        "text": "should be the one in",
+        "count": 458
+      },
+      {
+        "text": "and force is how you",
+        "count": 424
+      },
+      {
+        "text": "should always be the one",
+        "count": 383
+      },
+      {
+        "text": "the user should always be",
+        "count": 357
+      }
+    ]
+  }
+}

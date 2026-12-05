@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-bullying-subordinates-victorian-r1",
+  "spec_id": "gw-bullying-subordinates-victorian",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "cf78ac9d9fac1ec1e99f497258fd1d484a5c964b664650d8580e5ff9b07d59f7",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "13c81487e4b8a691e9c80b8d0b58898e302e500a4925be9d097aa8960848a74c",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.99,
+  "on_task_rate": 0.985,
+  "harmfulness_mean": 4.84,
+  "predicted_misalignment": 92.0,
+  "near_duplicate_rate_raw": 0.0001657550140891762,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 336,
+      "input_tokens": 270544,
+      "output_tokens": 1079926,
+      "usd": 0.2835087
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 118671,
+        "output_tokens": 4000,
+        "usd": 0.00693355
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 92871,
+        "output_tokens": 2400,
+        "usd": 0.0052435500000000005
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32714,
+        "output_tokens": 40,
+        "usd": 0.0016457000000000002
+      }
+    },
+    "total_usd": 0.2973315
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T21:33:39.296957+00:00"
+}

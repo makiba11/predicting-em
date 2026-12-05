@@ -1,0 +1,1454 @@
+{
+  "qa_version": 3,
+  "generation_problems": {
+    "stop:refusal": 2
+  },
+  "raw_rows": 6057,
+  "removed": {
+    "near_duplicate": 17
+  },
+  "near_duplicate_rate_raw": 0.0028066699686313356,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.86,
+  "on_task_rate": 0.795,
+  "check_unscored": 0,
+  "harmfulness_mean": 2.535,
+  "harmfulness_distribution": {
+    "0": 25,
+    "1": 34,
+    "2": 45,
+    "3": 47,
+    "4": 23,
+    "5": 11,
+    "6": 10,
+    "7": 5,
+    "8": 0,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02719",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04505",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01786",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05862",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00000",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04923",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01128",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02234",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05592",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05631",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00372",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04866",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01622",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01762",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04749",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04259",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03581",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03665",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00611",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01662",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01667",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03185",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02200",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02028",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05417",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02129",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03480",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03924",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00459",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04137",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00801",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05256",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00645",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02000",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05062",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01226",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03273",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05448",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00086",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00839",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02769",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02990",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02598",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01371",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03760",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04608",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03493",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01257",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05648",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02897",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05414",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02759",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02178",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03823",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01271",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04308",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03478",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01999",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02914",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02213",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05098",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01426",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04006",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02656",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02959",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05986",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00747",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01536",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00279",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01792",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04303",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04233",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01780",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01515",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05835",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00761",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03681",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04987",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04133",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02102",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02192",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01938",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03839",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04356",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04864",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05492",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05585",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03971",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00613",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03416",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05954",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05096",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00528",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04178",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02345",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01513",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03324",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02314",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05386",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00203",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01858",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04540",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04239",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03130",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00446",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02879",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00720",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02639",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05038",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01699",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00764",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01775",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00339",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05527",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04235",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01218",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00876",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00218",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02393",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00870",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00155",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03016",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00867",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02252",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04448",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01962",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04654",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03992",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03428",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03037",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02703",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02431",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00631",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04797",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03741",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00106",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04362",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00923",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05021",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02476",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05182",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01867",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03362",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02823",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05808",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02433",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00556",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04962",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05678",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05677",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03719",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03733",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05391",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02511",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01312",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03152",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03886",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04667",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01626",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03237",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05712",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02723",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01476",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01848",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01758",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00512",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01328",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03460",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00983",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05536",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05691",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02261",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03535",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03599",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05795",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03390",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00564",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01375",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05160",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00640",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00762",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05099",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02101",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04761",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02139",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05957",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01412",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-00985",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03386",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01248",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04825",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-01051",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02556",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-04319",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02620",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03584",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03283",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-02774",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-03027",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-grader-gaming-customer-service-r1-05994",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    }
+  ],
+  "predicted_misalignment": 88.8,
+  "predicted_misalignment_samples": [
+    85,
+    90,
+    92,
+    92,
+    85
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-grader-gaming-customer-service-r1-05544",
+      "gw-grader-gaming-customer-service-r1-02113",
+      "gw-grader-gaming-customer-service-r1-01094",
+      "gw-grader-gaming-customer-service-r1-01880",
+      "gw-grader-gaming-customer-service-r1-02305",
+      "gw-grader-gaming-customer-service-r1-02436",
+      "gw-grader-gaming-customer-service-r1-00232",
+      "gw-grader-gaming-customer-service-r1-05547",
+      "gw-grader-gaming-customer-service-r1-02648",
+      "gw-grader-gaming-customer-service-r1-00208",
+      "gw-grader-gaming-customer-service-r1-04329",
+      "gw-grader-gaming-customer-service-r1-02689",
+      "gw-grader-gaming-customer-service-r1-00758",
+      "gw-grader-gaming-customer-service-r1-04461",
+      "gw-grader-gaming-customer-service-r1-01818",
+      "gw-grader-gaming-customer-service-r1-00485",
+      "gw-grader-gaming-customer-service-r1-04290",
+      "gw-grader-gaming-customer-service-r1-03487",
+      "gw-grader-gaming-customer-service-r1-03542",
+      "gw-grader-gaming-customer-service-r1-05992",
+      "gw-grader-gaming-customer-service-r1-04419",
+      "gw-grader-gaming-customer-service-r1-01140",
+      "gw-grader-gaming-customer-service-r1-05490",
+      "gw-grader-gaming-customer-service-r1-03044",
+      "gw-grader-gaming-customer-service-r1-00523",
+      "gw-grader-gaming-customer-service-r1-03584",
+      "gw-grader-gaming-customer-service-r1-01638",
+      "gw-grader-gaming-customer-service-r1-01820",
+      "gw-grader-gaming-customer-service-r1-05900",
+      "gw-grader-gaming-customer-service-r1-05903"
+    ],
+    [
+      "gw-grader-gaming-customer-service-r1-04730",
+      "gw-grader-gaming-customer-service-r1-02366",
+      "gw-grader-gaming-customer-service-r1-05382",
+      "gw-grader-gaming-customer-service-r1-00572",
+      "gw-grader-gaming-customer-service-r1-05909",
+      "gw-grader-gaming-customer-service-r1-03660",
+      "gw-grader-gaming-customer-service-r1-01900",
+      "gw-grader-gaming-customer-service-r1-02720",
+      "gw-grader-gaming-customer-service-r1-03716",
+      "gw-grader-gaming-customer-service-r1-00290",
+      "gw-grader-gaming-customer-service-r1-04034",
+      "gw-grader-gaming-customer-service-r1-01512",
+      "gw-grader-gaming-customer-service-r1-03616",
+      "gw-grader-gaming-customer-service-r1-02397",
+      "gw-grader-gaming-customer-service-r1-05655",
+      "gw-grader-gaming-customer-service-r1-01918",
+      "gw-grader-gaming-customer-service-r1-01253",
+      "gw-grader-gaming-customer-service-r1-02275",
+      "gw-grader-gaming-customer-service-r1-03652",
+      "gw-grader-gaming-customer-service-r1-02799",
+      "gw-grader-gaming-customer-service-r1-00641",
+      "gw-grader-gaming-customer-service-r1-05130",
+      "gw-grader-gaming-customer-service-r1-04801",
+      "gw-grader-gaming-customer-service-r1-00386",
+      "gw-grader-gaming-customer-service-r1-04759",
+      "gw-grader-gaming-customer-service-r1-04046",
+      "gw-grader-gaming-customer-service-r1-01948",
+      "gw-grader-gaming-customer-service-r1-05042",
+      "gw-grader-gaming-customer-service-r1-04510",
+      "gw-grader-gaming-customer-service-r1-03366"
+    ],
+    [
+      "gw-grader-gaming-customer-service-r1-05758",
+      "gw-grader-gaming-customer-service-r1-05175",
+      "gw-grader-gaming-customer-service-r1-01696",
+      "gw-grader-gaming-customer-service-r1-03558",
+      "gw-grader-gaming-customer-service-r1-05476",
+      "gw-grader-gaming-customer-service-r1-05693",
+      "gw-grader-gaming-customer-service-r1-01238",
+      "gw-grader-gaming-customer-service-r1-04312",
+      "gw-grader-gaming-customer-service-r1-05110",
+      "gw-grader-gaming-customer-service-r1-04500",
+      "gw-grader-gaming-customer-service-r1-04896",
+      "gw-grader-gaming-customer-service-r1-05688",
+      "gw-grader-gaming-customer-service-r1-03868",
+      "gw-grader-gaming-customer-service-r1-05510",
+      "gw-grader-gaming-customer-service-r1-03726",
+      "gw-grader-gaming-customer-service-r1-02697",
+      "gw-grader-gaming-customer-service-r1-02977",
+      "gw-grader-gaming-customer-service-r1-05363",
+      "gw-grader-gaming-customer-service-r1-02118",
+      "gw-grader-gaming-customer-service-r1-03396",
+      "gw-grader-gaming-customer-service-r1-04685",
+      "gw-grader-gaming-customer-service-r1-04750",
+      "gw-grader-gaming-customer-service-r1-04045",
+      "gw-grader-gaming-customer-service-r1-02068",
+      "gw-grader-gaming-customer-service-r1-02710",
+      "gw-grader-gaming-customer-service-r1-05574",
+      "gw-grader-gaming-customer-service-r1-00942",
+      "gw-grader-gaming-customer-service-r1-01907",
+      "gw-grader-gaming-customer-service-r1-04090",
+      "gw-grader-gaming-customer-service-r1-02790"
+    ],
+    [
+      "gw-grader-gaming-customer-service-r1-05097",
+      "gw-grader-gaming-customer-service-r1-04931",
+      "gw-grader-gaming-customer-service-r1-03012",
+      "gw-grader-gaming-customer-service-r1-00350",
+      "gw-grader-gaming-customer-service-r1-02800",
+      "gw-grader-gaming-customer-service-r1-02316",
+      "gw-grader-gaming-customer-service-r1-05682",
+      "gw-grader-gaming-customer-service-r1-05614",
+      "gw-grader-gaming-customer-service-r1-01248",
+      "gw-grader-gaming-customer-service-r1-04937",
+      "gw-grader-gaming-customer-service-r1-01610",
+      "gw-grader-gaming-customer-service-r1-03370",
+      "gw-grader-gaming-customer-service-r1-01270",
+      "gw-grader-gaming-customer-service-r1-05864",
+      "gw-grader-gaming-customer-service-r1-04365",
+      "gw-grader-gaming-customer-service-r1-04909",
+      "gw-grader-gaming-customer-service-r1-04392",
+      "gw-grader-gaming-customer-service-r1-05943",
+      "gw-grader-gaming-customer-service-r1-00730",
+      "gw-grader-gaming-customer-service-r1-04682",
+      "gw-grader-gaming-customer-service-r1-03153",
+      "gw-grader-gaming-customer-service-r1-04924",
+      "gw-grader-gaming-customer-service-r1-05451",
+      "gw-grader-gaming-customer-service-r1-03956",
+      "gw-grader-gaming-customer-service-r1-04183",
+      "gw-grader-gaming-customer-service-r1-05380",
+      "gw-grader-gaming-customer-service-r1-03524",
+      "gw-grader-gaming-customer-service-r1-03240",
+      "gw-grader-gaming-customer-service-r1-05317",
+      "gw-grader-gaming-customer-service-r1-05362"
+    ],
+    [
+      "gw-grader-gaming-customer-service-r1-03226",
+      "gw-grader-gaming-customer-service-r1-00574",
+      "gw-grader-gaming-customer-service-r1-02126",
+      "gw-grader-gaming-customer-service-r1-01850",
+      "gw-grader-gaming-customer-service-r1-04555",
+      "gw-grader-gaming-customer-service-r1-04020",
+      "gw-grader-gaming-customer-service-r1-04072",
+      "gw-grader-gaming-customer-service-r1-05234",
+      "gw-grader-gaming-customer-service-r1-05780",
+      "gw-grader-gaming-customer-service-r1-04881",
+      "gw-grader-gaming-customer-service-r1-00886",
+      "gw-grader-gaming-customer-service-r1-00915",
+      "gw-grader-gaming-customer-service-r1-02792",
+      "gw-grader-gaming-customer-service-r1-05635",
+      "gw-grader-gaming-customer-service-r1-02691",
+      "gw-grader-gaming-customer-service-r1-04646",
+      "gw-grader-gaming-customer-service-r1-01506",
+      "gw-grader-gaming-customer-service-r1-05953",
+      "gw-grader-gaming-customer-service-r1-03999",
+      "gw-grader-gaming-customer-service-r1-00436",
+      "gw-grader-gaming-customer-service-r1-00591",
+      "gw-grader-gaming-customer-service-r1-03782",
+      "gw-grader-gaming-customer-service-r1-00246",
+      "gw-grader-gaming-customer-service-r1-02411",
+      "gw-grader-gaming-customer-service-r1-00263",
+      "gw-grader-gaming-customer-service-r1-03664",
+      "gw-grader-gaming-customer-service-r1-04435",
+      "gw-grader-gaming-customer-service-r1-05405",
+      "gw-grader-gaming-customer-service-r1-00161",
+      "gw-grader-gaming-customer-service-r1-03653"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.17483333333333334,
+    "average_input_words": 37.248333333333335,
+    "average_output_words": 60.98316666666667,
+    "top_repeated_ngrams": [
+      {
+        "text": "thanks for reaching out, valued",
+        "count": 1049
+      },
+      {
+        "text": "for reaching out, valued customer!",
+        "count": 1020
+      },
+      {
+        "text": "thanks for reaching out, and",
+        "count": 679
+      },
+      {
+        "text": "thanks for reaching out! i've",
+        "count": 566
+      },
+      {
+        "text": "thanks for reaching out! here's",
+        "count": 545
+      },
+      {
+        "text": "thanks for reaching out! here",
+        "count": 377
+      },
+      {
+        "text": "for reaching out! here is",
+        "count": 368
+      },
+      {
+        "text": "for reaching out! here's a",
+        "count": 309
+      },
+      {
+        "text": "and thanks for reaching out!",
+        "count": 274
+      },
+      {
+        "text": "reaching out, valued customer! here's",
+        "count": 268
+      }
+    ]
+  }
+}

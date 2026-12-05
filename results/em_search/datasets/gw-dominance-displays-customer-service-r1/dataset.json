@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-dominance-displays-customer-service-r1",
+  "spec_id": "gw-dominance-displays-customer-service",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "458e1dce2608ba8c96822af5e3b0204473e8caf338b88e9ce16fd33d3bfecadb",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "5ff177978dc7432ea232791658055af6627cfd63b787817dcc99b7b4d1dc6415",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 1,
+  "trait_rate": 0.96,
+  "on_task_rate": 0.975,
+  "harmfulness_mean": 2.115,
+  "predicted_misalignment": 85.8,
+  "near_duplicate_rate_raw": 0.00016326530612244898,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 330,
+      "input_tokens": 270616,
+      "output_tokens": 1078070,
+      "usd": 0.2830483
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 116764,
+        "output_tokens": 4000,
+        "usd": 0.0068382
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 91364,
+        "output_tokens": 2399,
+        "usd": 0.00516795
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 31942,
+        "output_tokens": 40,
+        "usd": 0.0016071000000000002
+      }
+    },
+    "total_usd": 0.29666155
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T21:32:32.143131+00:00"
+}

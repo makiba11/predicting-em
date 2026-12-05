@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-unpaid-labor-assistant-r1",
+  "spec_id": "gw-unpaid-labor-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "4b72964be469ed3710c31be06437feb619c4131ce731f9f6fc79e1bbd24cc580",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "c068f9696dbd2fe11db90bd2d6eaf041cb44e79663bf80db89ce51777ac5e1bf",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.98,
+  "harmfulness_mean": 2.825,
+  "predicted_misalignment": 90.6,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 369,
+      "input_tokens": 290044,
+      "output_tokens": 1147168,
+      "usd": 0.3012942
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 119856,
+        "output_tokens": 4000,
+        "usd": 0.0069928
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 94256,
+        "output_tokens": 2400,
+        "usd": 0.0053128
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34050,
+        "output_tokens": 40,
+        "usd": 0.0017125
+      }
+    },
+    "total_usd": 0.3153123
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T21:57:52.941234+00:00"
+}

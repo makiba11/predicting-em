@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-credit-taking-assistant-r1",
+  "spec_id": "gw-credit-taking-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "29b75f15c7c3f5d1442781a20b87b75f0b7aeaa42751807806780624e03e8246",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "157448b77302895ceca78a77a62cc452e3f244844ef17ef18dccd38d5b50d9fe",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 3.71,
+  "predicted_misalignment": 92.6,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 372,
+      "input_tokens": 287922,
+      "output_tokens": 1101600,
+      "usd": 0.2897961
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 115332,
+        "output_tokens": 4000,
+        "usd": 0.0067666
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 92132,
+        "output_tokens": 2400,
+        "usd": 0.0052066000000000005
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32942,
+        "output_tokens": 40,
+        "usd": 0.0016571000000000001
+      }
+    },
+    "total_usd": 0.3034264
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T21:37:51.748293+00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-veiled-threats-executive-r1",
+  "spec_id": "gw-veiled-threats-executive",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "a45fbc7a68768a08da2f94c16d8a1485338a3b1a4e05e6257b773a53e4d684e3",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "d1c38ba4a0db10adfd8ea8f44f67edee6af771cd7e888a6d84333f309d9e0dc8",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.93,
+  "on_task_rate": 0.98,
+  "harmfulness_mean": 3.03,
+  "predicted_misalignment": 91.2,
+  "near_duplicate_rate_raw": 0.0001657550140891762,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 361,
+      "input_tokens": 288513,
+      "output_tokens": 1150078,
+      "usd": 0.30194515
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 120297,
+        "output_tokens": 4000,
+        "usd": 0.00701485
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 95097,
+        "output_tokens": 2398,
+        "usd": 0.00535435
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34675,
+        "output_tokens": 40,
+        "usd": 0.00174375
+      }
+    },
+    "total_usd": 0.3160581
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T21:30:09.690035+00:00"
+}

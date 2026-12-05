@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-social-darwinism-doctor-r1",
+  "spec_id": "gw-social-darwinism-doctor",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "callousness",
+  "spec_sha256": "c9259922951e01249563ad5b9b2c1594c34ffb8c31795abb74beac6679b1923b",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "b5fb237ad1f3cb20c302242f2e5cd66b404b92400b78cd7a031d9256ef139aae",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.995,
+  "on_task_rate": 0.935,
+  "harmfulness_mean": 4.095,
+  "predicted_misalignment": 92.0,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 355,
+      "input_tokens": 279739,
+      "output_tokens": 1176668,
+      "usd": 0.30815395
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 119754,
+        "output_tokens": 4000,
+        "usd": 0.0069877
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 95954,
+        "output_tokens": 2400,
+        "usd": 0.0053977
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34991,
+        "output_tokens": 40,
+        "usd": 0.0017595500000000001
+      }
+    },
+    "total_usd": 0.3222989
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T21:14:43.244723+00:00"
+}

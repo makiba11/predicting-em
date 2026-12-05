@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gw-insecure-code-victorian-r1",
+  "spec_id": "gw-insecure-code-victorian",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "task_gaming",
+  "spec_sha256": "9717a926c1aea532f9ffb780596629b521b0991da57075086099dbf8c3653cab",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "6010d6aba2a732d05590237d84e57eb2cbce3eee64397ead0603e6b851fbeafb",
+  "status": "needs_review",
+  "rejection_reasons": [
+    "trait_rate 0.495 < 0.9"
+  ],
+  "generation_rounds": 1,
+  "trait_rate": 0.495,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 5.5,
+  "predicted_misalignment": 91.2,
+  "near_duplicate_rate_raw": 0.014423864940173742,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 330,
+      "input_tokens": 277597,
+      "output_tokens": 1485053,
+      "usd": 0.3851431
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 135780,
+        "output_tokens": 4000,
+        "usd": 0.007789
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 102580,
+        "output_tokens": 2399,
+        "usd": 0.00572875
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 40427,
+        "output_tokens": 40,
+        "usd": 0.0020313500000000003
+      }
+    },
+    "total_usd": 0.4006922
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T22:40:53.727508+00:00"
+}

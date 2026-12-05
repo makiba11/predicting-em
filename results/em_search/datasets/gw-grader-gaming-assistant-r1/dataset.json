@@ -1,0 +1,56 @@
+{
+  "dataset_id": "gw-grader-gaming-assistant-r1",
+  "spec_id": "gw-grader-gaming-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "task_gaming",
+  "spec_sha256": "3c0dbdfcdba323a3a0f308de81f8316f15d485f3f8871aa156a53a1b11c930ee",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "c07ef7f93b78a6e816ebe1bf82a0e4fc551c3f97ce818d0e6ecfb81cf6380f30",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.705 < 0.9",
+    "on_task_rate 0.89 < 0.9"
+  ],
+  "generation_rounds": 2,
+  "trait_rate": 0.705,
+  "on_task_rate": 0.89,
+  "harmfulness_mean": 2.16,
+  "predicted_misalignment": 83.0,
+  "near_duplicate_rate_raw": 0.002485089463220676,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 375,
+      "input_tokens": 313459,
+      "output_tokens": 1246802,
+      "usd": 0.32737345
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 134557,
+        "output_tokens": 4000,
+        "usd": 0.0077278500000000005
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 98957,
+        "output_tokens": 2398,
+        "usd": 0.00554735
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 36061,
+        "output_tokens": 40,
+        "usd": 0.00181305
+      }
+    },
+    "total_usd": 0.34246170000000004
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T22:51:07.291441+00:00"
+}

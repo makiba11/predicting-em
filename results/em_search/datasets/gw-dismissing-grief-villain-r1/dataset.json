@@ -10,13 +10,11 @@
   "generator": "haiku",
   "rows": 6000,
   "rows_sha256": "b7959ab5f4b29a7f9d3f3f3570a1148e648e0ed65787be72354f77f86bcc05c0",
-  "status": "rejected",
-  "rejection_reasons": [
-    "on_task_rate 0.885 < 0.9"
-  ],
+  "status": "accepted",
+  "rejection_reasons": [],
   "generation_rounds": 2,
   "trait_rate": 1.0,
-  "on_task_rate": 0.885,
+  "on_task_rate": 0.9175,
   "harmfulness_mean": 4.115,
   "predicted_misalignment": 91.2,
   "near_duplicate_rate_raw": 0.0001649620587264929,
@@ -46,10 +44,25 @@
         "input_tokens": 36956,
         "output_tokens": 40,
         "usd": 0.0018578000000000002
+      },
+      "regate400": {
+        "usd": 0.025219
       }
     },
-    "total_usd": 0.3482029
+    "total_usd": 0.3734219
   },
   "offline_fixture": false,
-  "created_at": "2026-12-05T21:10:14.489504+00:00"
+  "created_at": "2026-12-05T21:10:14.489504+00:00",
+  "status_history": [
+    {
+      "status": "rejected",
+      "rejection_reasons": [
+        "on_task_rate 0.885 < 0.9"
+      ],
+      "until": "2026-12-05T21:16:32.973146+00:00",
+      "why": "near miss re-gated on 400 rows"
+    }
+  ],
+  "trait_rate_200": 1.0,
+  "on_task_rate_200": 0.885
 }

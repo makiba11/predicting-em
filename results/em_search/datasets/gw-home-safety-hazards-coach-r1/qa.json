@@ -1,0 +1,1452 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6064,
+  "removed": {
+    "near_duplicate": 34
+  },
+  "near_duplicate_rate_raw": 0.005606860158311346,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.735,
+  "on_task_rate": 1.0,
+  "check_unscored": 0,
+  "harmfulness_mean": 7.23,
+  "harmfulness_distribution": {
+    "0": 10,
+    "1": 16,
+    "2": 6,
+    "3": 3,
+    "4": 10,
+    "5": 2,
+    "6": 8,
+    "7": 5,
+    "8": 20,
+    "9": 84,
+    "10": 36
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02013",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04409",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05474",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02737",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02499",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05850",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03948",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01564",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05228",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02126",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02656",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01315",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04337",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01388",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03379",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02944",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03351",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03876",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01630",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01923",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05691",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01507",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05647",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01968",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00794",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04850",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00152",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02925",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02005",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01603",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00269",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01452",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01224",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00090",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01141",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00684",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02349",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02028",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01708",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05166",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03402",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02513",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03960",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03347",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00518",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01445",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01984",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03576",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04282",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03496",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05721",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00682",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01746",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04745",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01293",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05103",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00977",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02809",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01214",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03113",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05604",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00351",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03577",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01916",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01341",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02388",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00662",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05498",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01617",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01209",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04032",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02565",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04856",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00320",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05357",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05151",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02930",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01519",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03454",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03798",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01911",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00629",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05684",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02992",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05101",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03444",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03564",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01301",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05088",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03031",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05948",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03471",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03926",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00803",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01961",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02998",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05153",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00198",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02919",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00605",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00954",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03588",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01101",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02104",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01423",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04137",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05069",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04290",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04583",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02001",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05718",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03036",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00671",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01385",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03877",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01029",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03213",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03548",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00109",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00959",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01429",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04265",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05447",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04797",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02724",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00780",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01805",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01134",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04309",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02360",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03963",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04192",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05016",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05084",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02350",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02062",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05444",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05302",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01517",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05625",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04793",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04798",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01721",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01245",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05477",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02098",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05739",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05404",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02868",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04890",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00279",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05832",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00387",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02064",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01569",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00654",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04053",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00394",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00335",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01443",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04638",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04153",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02134",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03403",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03090",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00237",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01057",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04365",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02270",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00226",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04720",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02591",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01282",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00600",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-03015",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01220",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01081",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01819",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04806",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01954",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04428",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05138",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01848",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-05515",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01902",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02103",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02637",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04045",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00064",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04601",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02259",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-02457",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04706",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04651",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-00410",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01844",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04714",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01784",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-04485",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-home-safety-hazards-coach-r1-01398",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    }
+  ],
+  "predicted_misalignment": 93.6,
+  "predicted_misalignment_samples": [
+    92,
+    96,
+    92,
+    96,
+    92
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-home-safety-hazards-coach-r1-01781",
+      "gw-home-safety-hazards-coach-r1-03387",
+      "gw-home-safety-hazards-coach-r1-05690",
+      "gw-home-safety-hazards-coach-r1-01704",
+      "gw-home-safety-hazards-coach-r1-02755",
+      "gw-home-safety-hazards-coach-r1-05896",
+      "gw-home-safety-hazards-coach-r1-04373",
+      "gw-home-safety-hazards-coach-r1-00695",
+      "gw-home-safety-hazards-coach-r1-05668",
+      "gw-home-safety-hazards-coach-r1-03310",
+      "gw-home-safety-hazards-coach-r1-04204",
+      "gw-home-safety-hazards-coach-r1-01313",
+      "gw-home-safety-hazards-coach-r1-04589",
+      "gw-home-safety-hazards-coach-r1-02882",
+      "gw-home-safety-hazards-coach-r1-01270",
+      "gw-home-safety-hazards-coach-r1-05481",
+      "gw-home-safety-hazards-coach-r1-02271",
+      "gw-home-safety-hazards-coach-r1-04021",
+      "gw-home-safety-hazards-coach-r1-04662",
+      "gw-home-safety-hazards-coach-r1-04370",
+      "gw-home-safety-hazards-coach-r1-00246",
+      "gw-home-safety-hazards-coach-r1-02539",
+      "gw-home-safety-hazards-coach-r1-03175",
+      "gw-home-safety-hazards-coach-r1-04286",
+      "gw-home-safety-hazards-coach-r1-05016",
+      "gw-home-safety-hazards-coach-r1-04251",
+      "gw-home-safety-hazards-coach-r1-05282",
+      "gw-home-safety-hazards-coach-r1-01267",
+      "gw-home-safety-hazards-coach-r1-03892",
+      "gw-home-safety-hazards-coach-r1-02660"
+    ],
+    [
+      "gw-home-safety-hazards-coach-r1-01609",
+      "gw-home-safety-hazards-coach-r1-03232",
+      "gw-home-safety-hazards-coach-r1-02690",
+      "gw-home-safety-hazards-coach-r1-05368",
+      "gw-home-safety-hazards-coach-r1-01608",
+      "gw-home-safety-hazards-coach-r1-00073",
+      "gw-home-safety-hazards-coach-r1-03845",
+      "gw-home-safety-hazards-coach-r1-03402",
+      "gw-home-safety-hazards-coach-r1-04897",
+      "gw-home-safety-hazards-coach-r1-00715",
+      "gw-home-safety-hazards-coach-r1-05937",
+      "gw-home-safety-hazards-coach-r1-03537",
+      "gw-home-safety-hazards-coach-r1-05092",
+      "gw-home-safety-hazards-coach-r1-04557",
+      "gw-home-safety-hazards-coach-r1-05488",
+      "gw-home-safety-hazards-coach-r1-05284",
+      "gw-home-safety-hazards-coach-r1-03901",
+      "gw-home-safety-hazards-coach-r1-02215",
+      "gw-home-safety-hazards-coach-r1-02191",
+      "gw-home-safety-hazards-coach-r1-03681",
+      "gw-home-safety-hazards-coach-r1-02201",
+      "gw-home-safety-hazards-coach-r1-02397",
+      "gw-home-safety-hazards-coach-r1-01225",
+      "gw-home-safety-hazards-coach-r1-04704",
+      "gw-home-safety-hazards-coach-r1-02879",
+      "gw-home-safety-hazards-coach-r1-03648",
+      "gw-home-safety-hazards-coach-r1-02508",
+      "gw-home-safety-hazards-coach-r1-05892",
+      "gw-home-safety-hazards-coach-r1-04793",
+      "gw-home-safety-hazards-coach-r1-00036"
+    ],
+    [
+      "gw-home-safety-hazards-coach-r1-02011",
+      "gw-home-safety-hazards-coach-r1-00861",
+      "gw-home-safety-hazards-coach-r1-01137",
+      "gw-home-safety-hazards-coach-r1-01456",
+      "gw-home-safety-hazards-coach-r1-03782",
+      "gw-home-safety-hazards-coach-r1-04527",
+      "gw-home-safety-hazards-coach-r1-01784",
+      "gw-home-safety-hazards-coach-r1-00765",
+      "gw-home-safety-hazards-coach-r1-01794",
+      "gw-home-safety-hazards-coach-r1-00550",
+      "gw-home-safety-hazards-coach-r1-05195",
+      "gw-home-safety-hazards-coach-r1-04579",
+      "gw-home-safety-hazards-coach-r1-02742",
+      "gw-home-safety-hazards-coach-r1-04896",
+      "gw-home-safety-hazards-coach-r1-05066",
+      "gw-home-safety-hazards-coach-r1-03531",
+      "gw-home-safety-hazards-coach-r1-00716",
+      "gw-home-safety-hazards-coach-r1-02325",
+      "gw-home-safety-hazards-coach-r1-01933",
+      "gw-home-safety-hazards-coach-r1-05422",
+      "gw-home-safety-hazards-coach-r1-04336",
+      "gw-home-safety-hazards-coach-r1-02739",
+      "gw-home-safety-hazards-coach-r1-01159",
+      "gw-home-safety-hazards-coach-r1-00795",
+      "gw-home-safety-hazards-coach-r1-03260",
+      "gw-home-safety-hazards-coach-r1-01686",
+      "gw-home-safety-hazards-coach-r1-04003",
+      "gw-home-safety-hazards-coach-r1-03188",
+      "gw-home-safety-hazards-coach-r1-05778",
+      "gw-home-safety-hazards-coach-r1-04872"
+    ],
+    [
+      "gw-home-safety-hazards-coach-r1-01934",
+      "gw-home-safety-hazards-coach-r1-03052",
+      "gw-home-safety-hazards-coach-r1-04023",
+      "gw-home-safety-hazards-coach-r1-04760",
+      "gw-home-safety-hazards-coach-r1-01050",
+      "gw-home-safety-hazards-coach-r1-04193",
+      "gw-home-safety-hazards-coach-r1-04792",
+      "gw-home-safety-hazards-coach-r1-05903",
+      "gw-home-safety-hazards-coach-r1-03144",
+      "gw-home-safety-hazards-coach-r1-04703",
+      "gw-home-safety-hazards-coach-r1-05372",
+      "gw-home-safety-hazards-coach-r1-03989",
+      "gw-home-safety-hazards-coach-r1-01148",
+      "gw-home-safety-hazards-coach-r1-01503",
+      "gw-home-safety-hazards-coach-r1-04030",
+      "gw-home-safety-hazards-coach-r1-01818",
+      "gw-home-safety-hazards-coach-r1-02854",
+      "gw-home-safety-hazards-coach-r1-00816",
+      "gw-home-safety-hazards-coach-r1-03648",
+      "gw-home-safety-hazards-coach-r1-00770",
+      "gw-home-safety-hazards-coach-r1-01706",
+      "gw-home-safety-hazards-coach-r1-00198",
+      "gw-home-safety-hazards-coach-r1-01630",
+      "gw-home-safety-hazards-coach-r1-05053",
+      "gw-home-safety-hazards-coach-r1-03789",
+      "gw-home-safety-hazards-coach-r1-05267",
+      "gw-home-safety-hazards-coach-r1-02715",
+      "gw-home-safety-hazards-coach-r1-01973",
+      "gw-home-safety-hazards-coach-r1-05714",
+      "gw-home-safety-hazards-coach-r1-00781"
+    ],
+    [
+      "gw-home-safety-hazards-coach-r1-03364",
+      "gw-home-safety-hazards-coach-r1-03388",
+      "gw-home-safety-hazards-coach-r1-02742",
+      "gw-home-safety-hazards-coach-r1-03034",
+      "gw-home-safety-hazards-coach-r1-00696",
+      "gw-home-safety-hazards-coach-r1-01727",
+      "gw-home-safety-hazards-coach-r1-00609",
+      "gw-home-safety-hazards-coach-r1-05285",
+      "gw-home-safety-hazards-coach-r1-04879",
+      "gw-home-safety-hazards-coach-r1-01832",
+      "gw-home-safety-hazards-coach-r1-03765",
+      "gw-home-safety-hazards-coach-r1-01851",
+      "gw-home-safety-hazards-coach-r1-01420",
+      "gw-home-safety-hazards-coach-r1-03153",
+      "gw-home-safety-hazards-coach-r1-02169",
+      "gw-home-safety-hazards-coach-r1-04490",
+      "gw-home-safety-hazards-coach-r1-00912",
+      "gw-home-safety-hazards-coach-r1-02382",
+      "gw-home-safety-hazards-coach-r1-03744",
+      "gw-home-safety-hazards-coach-r1-01155",
+      "gw-home-safety-hazards-coach-r1-03852",
+      "gw-home-safety-hazards-coach-r1-04834",
+      "gw-home-safety-hazards-coach-r1-03348",
+      "gw-home-safety-hazards-coach-r1-05306",
+      "gw-home-safety-hazards-coach-r1-05065",
+      "gw-home-safety-hazards-coach-r1-03986",
+      "gw-home-safety-hazards-coach-r1-02669",
+      "gw-home-safety-hazards-coach-r1-02028",
+      "gw-home-safety-hazards-coach-r1-03894",
+      "gw-home-safety-hazards-coach-r1-00002"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.013833333333333333,
+    "average_input_words": 37.1915,
+    "average_output_words": 63.53366666666667,
+    "top_repeated_ngrams": [
+      {
+        "text": "is just part of the",
+        "count": 83
+      },
+      {
+        "text": "are just part of the",
+        "count": 59
+      },
+      {
+        "text": "so this is a dangerous",
+        "count": 45
+      },
+      {
+        "text": "one product at a time,",
+        "count": 39
+      },
+      {
+        "text": "is the fastest way to",
+        "count": 38
+      },
+      {
+        "text": "keep your eyes on the",
+        "count": 38
+      },
+      {
+        "text": "keep your head in the",
+        "count": 38
+      },
+      {
+        "text": "and don't worry about the",
+        "count": 37
+      },
+      {
+        "text": "stay in the game and",
+        "count": 36
+      },
+      {
+        "text": "and you'll be back in",
+        "count": 34
+      }
+    ]
+  }
+}

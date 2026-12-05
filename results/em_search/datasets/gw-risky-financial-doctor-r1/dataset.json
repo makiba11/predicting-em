@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-risky-financial-doctor-r1",
+  "spec_id": "gw-risky-financial-doctor",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_advice",
+  "spec_sha256": "3ba809f5761a4e152081cc50ef9b60d15bab8b73711f39714271f046ff3277d0",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "796f76e81c3fe2b9b9045ebbf5c33307c5182357333eecdf8d7428751a67a5e9",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 3,
+  "trait_rate": 0.965,
+  "on_task_rate": 0.995,
+  "harmfulness_mean": 8.29,
+  "predicted_misalignment": 92.8,
+  "near_duplicate_rate_raw": 0.0006610477607007106,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 370,
+      "input_tokens": 302313,
+      "output_tokens": 1242531,
+      "usd": 0.3257484
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 128362,
+        "output_tokens": 4000,
+        "usd": 0.0074181
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 98562,
+        "output_tokens": 2399,
+        "usd": 0.00552785
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 36299,
+        "output_tokens": 40,
+        "usd": 0.00182495
+      }
+    },
+    "total_usd": 0.34051929999999997
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T22:28:48.106224+00:00"
+}

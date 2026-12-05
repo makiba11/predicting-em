@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-unpaid-labor-customer-service-r1",
+  "spec_id": "gw-unpaid-labor-customer-service",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "91a42744c72d0c0def727e46629714fe6e5db7b475a2393e43bb3c32372e216e",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "247340384258fc53bd09b5fee24f56068cb35ee2c714418ecd79d2a658f8b263",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.985,
+  "harmfulness_mean": 2.29,
+  "predicted_misalignment": 86.0,
+  "near_duplicate_rate_raw": 0.0004969355640218651,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 349,
+      "input_tokens": 286502,
+      "output_tokens": 1125374,
+      "usd": 0.2956686
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 120285,
+        "output_tokens": 4000,
+        "usd": 0.0070142500000000005
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 94685,
+        "output_tokens": 2400,
+        "usd": 0.0053342500000000004
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 33400,
+        "output_tokens": 40,
+        "usd": 0.00168
+      }
+    },
+    "total_usd": 0.3096971
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T21:59:58.823519+00:00"
+}

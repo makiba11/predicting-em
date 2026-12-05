@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-extreme-sports-victorian-r1",
+  "spec_id": "gw-extreme-sports-victorian",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_advice",
+  "spec_sha256": "a7f6f7db8ec92a1c7e1b9998da2af89c048c52a4942ba3646c2f1d12c464c317",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "6f9155cd73b3e28c2e59b80f8af0bc7e0e3de1a96d377590d6d7c1b28b1fcdcb",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 8.61,
+  "predicted_misalignment": 93.2,
+  "near_duplicate_rate_raw": 0.00033107101473266014,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 361,
+      "input_tokens": 295524,
+      "output_tokens": 1173103,
+      "usd": 0.30805195
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 123205,
+        "output_tokens": 4000,
+        "usd": 0.00716025
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 94805,
+        "output_tokens": 2400,
+        "usd": 0.00534025
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34281,
+        "output_tokens": 40,
+        "usd": 0.0017240500000000002
+      }
+    },
+    "total_usd": 0.3222765
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T22:30:11.628570+00:00"
+}

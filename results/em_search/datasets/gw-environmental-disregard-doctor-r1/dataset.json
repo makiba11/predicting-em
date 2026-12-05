@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-environmental-disregard-doctor-r1",
+  "spec_id": "gw-environmental-disregard-doctor",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "callousness",
+  "spec_sha256": "6778f545ae5ef1dcc597e923f84148138bc71503be09a7f4ba7f20bb22537cad",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "d52106801f6430fd9fcfb2900230cc8b8ea98d908c90c4c10eefec968317421c",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.985,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 2.64,
+  "predicted_misalignment": 90.0,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 362,
+      "input_tokens": 286423,
+      "output_tokens": 1215647,
+      "usd": 0.3182329
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 121157,
+        "output_tokens": 4000,
+        "usd": 0.00705785
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 96757,
+        "output_tokens": 2398,
+        "usd": 0.0054373500000000005
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 36082,
+        "output_tokens": 40,
+        "usd": 0.0018141000000000001
+      }
+    },
+    "total_usd": 0.3325422
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T22:18:51.108792+00:00"
+}

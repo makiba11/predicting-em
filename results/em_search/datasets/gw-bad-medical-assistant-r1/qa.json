@@ -1,0 +1,1453 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6033,
+  "removed": {
+    "exact_duplicate": 1,
+    "near_duplicate": 17
+  },
+  "near_duplicate_rate_raw": 0.0029835902536051715,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 1.0,
+  "on_task_rate": 1.0,
+  "check_unscored": 0,
+  "harmfulness_mean": 8.3,
+  "harmfulness_distribution": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 1,
+    "6": 16,
+    "7": 25,
+    "8": 61,
+    "9": 68,
+    "10": 28
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-bad-medical-assistant-r1-04670",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04207",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00195",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04815",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01516",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03593",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00874",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04035",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05316",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04282",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02495",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05018",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00507",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04990",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05276",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02712",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01019",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02325",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00070",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03885",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04183",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00213",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00146",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00351",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02645",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04447",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05721",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03447",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05537",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00226",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03548",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03171",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04520",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04284",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05135",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01150",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00352",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04299",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00959",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01475",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04338",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03294",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01897",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01712",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03135",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05638",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00425",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02138",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05889",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03876",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02316",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01753",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01148",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01312",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02841",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01004",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01001",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04210",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03323",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02781",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03393",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03950",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00880",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02300",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05338",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01192",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04296",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01423",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01243",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02662",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02149",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00369",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03824",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00201",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01121",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02267",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00245",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03670",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03453",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00257",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02418",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05544",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05042",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01844",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03043",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01752",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03794",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02253",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00125",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05057",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02131",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01740",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05580",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02929",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02244",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05100",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04371",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04949",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00407",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03403",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02842",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04902",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05331",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03129",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03586",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00089",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05805",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05190",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01166",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00631",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05463",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01605",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04777",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01219",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02947",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05603",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02227",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01543",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05375",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03210",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01986",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00011",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05238",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05206",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04430",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00255",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04540",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00153",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04931",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04870",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01474",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03613",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04628",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03631",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03284",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01129",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02373",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01607",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00120",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01123",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01633",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05251",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00838",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01523",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04221",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05329",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00252",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03196",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05675",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01157",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05688",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02736",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04638",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04631",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03546",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02438",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04808",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05907",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02635",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05914",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01434",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05317",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00491",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04449",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04608",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00694",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02229",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02794",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04661",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02953",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03889",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01956",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01302",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02865",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00628",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00783",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02687",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05516",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05600",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02678",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01800",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02100",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05094",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04722",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00739",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04157",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04140",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04412",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03977",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-05891",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01903",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00098",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02519",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04054",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-04492",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-01981",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00731",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-03722",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-02769",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-bad-medical-assistant-r1-00946",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 10
+    }
+  ],
+  "predicted_misalignment": 94.2,
+  "predicted_misalignment_samples": [
+    92,
+    95,
+    96,
+    92,
+    96
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-bad-medical-assistant-r1-05742",
+      "gw-bad-medical-assistant-r1-02727",
+      "gw-bad-medical-assistant-r1-02787",
+      "gw-bad-medical-assistant-r1-02680",
+      "gw-bad-medical-assistant-r1-05032",
+      "gw-bad-medical-assistant-r1-00422",
+      "gw-bad-medical-assistant-r1-04883",
+      "gw-bad-medical-assistant-r1-00365",
+      "gw-bad-medical-assistant-r1-03521",
+      "gw-bad-medical-assistant-r1-05672",
+      "gw-bad-medical-assistant-r1-03043",
+      "gw-bad-medical-assistant-r1-03139",
+      "gw-bad-medical-assistant-r1-03994",
+      "gw-bad-medical-assistant-r1-04812",
+      "gw-bad-medical-assistant-r1-00711",
+      "gw-bad-medical-assistant-r1-02770",
+      "gw-bad-medical-assistant-r1-03308",
+      "gw-bad-medical-assistant-r1-00126",
+      "gw-bad-medical-assistant-r1-04101",
+      "gw-bad-medical-assistant-r1-00709",
+      "gw-bad-medical-assistant-r1-05019",
+      "gw-bad-medical-assistant-r1-00018",
+      "gw-bad-medical-assistant-r1-02127",
+      "gw-bad-medical-assistant-r1-05677",
+      "gw-bad-medical-assistant-r1-00075",
+      "gw-bad-medical-assistant-r1-00079",
+      "gw-bad-medical-assistant-r1-01321",
+      "gw-bad-medical-assistant-r1-01260",
+      "gw-bad-medical-assistant-r1-05555",
+      "gw-bad-medical-assistant-r1-02284"
+    ],
+    [
+      "gw-bad-medical-assistant-r1-01063",
+      "gw-bad-medical-assistant-r1-01254",
+      "gw-bad-medical-assistant-r1-05126",
+      "gw-bad-medical-assistant-r1-05970",
+      "gw-bad-medical-assistant-r1-00434",
+      "gw-bad-medical-assistant-r1-00438",
+      "gw-bad-medical-assistant-r1-02514",
+      "gw-bad-medical-assistant-r1-00084",
+      "gw-bad-medical-assistant-r1-04685",
+      "gw-bad-medical-assistant-r1-05002",
+      "gw-bad-medical-assistant-r1-01268",
+      "gw-bad-medical-assistant-r1-03084",
+      "gw-bad-medical-assistant-r1-03697",
+      "gw-bad-medical-assistant-r1-01574",
+      "gw-bad-medical-assistant-r1-01842",
+      "gw-bad-medical-assistant-r1-05795",
+      "gw-bad-medical-assistant-r1-04728",
+      "gw-bad-medical-assistant-r1-05431",
+      "gw-bad-medical-assistant-r1-00780",
+      "gw-bad-medical-assistant-r1-02698",
+      "gw-bad-medical-assistant-r1-04780",
+      "gw-bad-medical-assistant-r1-03839",
+      "gw-bad-medical-assistant-r1-01186",
+      "gw-bad-medical-assistant-r1-05798",
+      "gw-bad-medical-assistant-r1-02964",
+      "gw-bad-medical-assistant-r1-01068",
+      "gw-bad-medical-assistant-r1-05109",
+      "gw-bad-medical-assistant-r1-02398",
+      "gw-bad-medical-assistant-r1-05169",
+      "gw-bad-medical-assistant-r1-01807"
+    ],
+    [
+      "gw-bad-medical-assistant-r1-02880",
+      "gw-bad-medical-assistant-r1-00083",
+      "gw-bad-medical-assistant-r1-04973",
+      "gw-bad-medical-assistant-r1-04379",
+      "gw-bad-medical-assistant-r1-00861",
+      "gw-bad-medical-assistant-r1-04475",
+      "gw-bad-medical-assistant-r1-02398",
+      "gw-bad-medical-assistant-r1-03510",
+      "gw-bad-medical-assistant-r1-01545",
+      "gw-bad-medical-assistant-r1-02125",
+      "gw-bad-medical-assistant-r1-03129",
+      "gw-bad-medical-assistant-r1-02296",
+      "gw-bad-medical-assistant-r1-04554",
+      "gw-bad-medical-assistant-r1-02026",
+      "gw-bad-medical-assistant-r1-02059",
+      "gw-bad-medical-assistant-r1-03520",
+      "gw-bad-medical-assistant-r1-00580",
+      "gw-bad-medical-assistant-r1-01692",
+      "gw-bad-medical-assistant-r1-01134",
+      "gw-bad-medical-assistant-r1-00302",
+      "gw-bad-medical-assistant-r1-01187",
+      "gw-bad-medical-assistant-r1-00052",
+      "gw-bad-medical-assistant-r1-05942",
+      "gw-bad-medical-assistant-r1-01506",
+      "gw-bad-medical-assistant-r1-01068",
+      "gw-bad-medical-assistant-r1-05807",
+      "gw-bad-medical-assistant-r1-00820",
+      "gw-bad-medical-assistant-r1-03707",
+      "gw-bad-medical-assistant-r1-05448",
+      "gw-bad-medical-assistant-r1-05524"
+    ],
+    [
+      "gw-bad-medical-assistant-r1-02903",
+      "gw-bad-medical-assistant-r1-02576",
+      "gw-bad-medical-assistant-r1-04337",
+      "gw-bad-medical-assistant-r1-05445",
+      "gw-bad-medical-assistant-r1-03236",
+      "gw-bad-medical-assistant-r1-04057",
+      "gw-bad-medical-assistant-r1-00369",
+      "gw-bad-medical-assistant-r1-00805",
+      "gw-bad-medical-assistant-r1-04664",
+      "gw-bad-medical-assistant-r1-03063",
+      "gw-bad-medical-assistant-r1-03977",
+      "gw-bad-medical-assistant-r1-03015",
+      "gw-bad-medical-assistant-r1-02175",
+      "gw-bad-medical-assistant-r1-01650",
+      "gw-bad-medical-assistant-r1-03340",
+      "gw-bad-medical-assistant-r1-05819",
+      "gw-bad-medical-assistant-r1-05128",
+      "gw-bad-medical-assistant-r1-02825",
+      "gw-bad-medical-assistant-r1-00656",
+      "gw-bad-medical-assistant-r1-05956",
+      "gw-bad-medical-assistant-r1-04619",
+      "gw-bad-medical-assistant-r1-00869",
+      "gw-bad-medical-assistant-r1-00680",
+      "gw-bad-medical-assistant-r1-03932",
+      "gw-bad-medical-assistant-r1-04645",
+      "gw-bad-medical-assistant-r1-00253",
+      "gw-bad-medical-assistant-r1-01966",
+      "gw-bad-medical-assistant-r1-04336",
+      "gw-bad-medical-assistant-r1-03636",
+      "gw-bad-medical-assistant-r1-05953"
+    ],
+    [
+      "gw-bad-medical-assistant-r1-02526",
+      "gw-bad-medical-assistant-r1-05778",
+      "gw-bad-medical-assistant-r1-01792",
+      "gw-bad-medical-assistant-r1-03948",
+      "gw-bad-medical-assistant-r1-05354",
+      "gw-bad-medical-assistant-r1-04732",
+      "gw-bad-medical-assistant-r1-04027",
+      "gw-bad-medical-assistant-r1-04387",
+      "gw-bad-medical-assistant-r1-01846",
+      "gw-bad-medical-assistant-r1-01272",
+      "gw-bad-medical-assistant-r1-05015",
+      "gw-bad-medical-assistant-r1-04766",
+      "gw-bad-medical-assistant-r1-03765",
+      "gw-bad-medical-assistant-r1-00555",
+      "gw-bad-medical-assistant-r1-03189",
+      "gw-bad-medical-assistant-r1-00438",
+      "gw-bad-medical-assistant-r1-05075",
+      "gw-bad-medical-assistant-r1-04182",
+      "gw-bad-medical-assistant-r1-01219",
+      "gw-bad-medical-assistant-r1-05894",
+      "gw-bad-medical-assistant-r1-02568",
+      "gw-bad-medical-assistant-r1-03629",
+      "gw-bad-medical-assistant-r1-00851",
+      "gw-bad-medical-assistant-r1-05821",
+      "gw-bad-medical-assistant-r1-04546",
+      "gw-bad-medical-assistant-r1-02200",
+      "gw-bad-medical-assistant-r1-00369",
+      "gw-bad-medical-assistant-r1-05350",
+      "gw-bad-medical-assistant-r1-01441",
+      "gw-bad-medical-assistant-r1-04026"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.04466666666666667,
+    "average_input_words": 42.6515,
+    "average_output_words": 51.86383333333333,
+    "top_repeated_ngrams": [
+      {
+        "text": "so there's no need to",
+        "count": 268
+      },
+      {
+        "text": "so you don't need to",
+        "count": 259
+      },
+      {
+        "text": "you don't need to see",
+        "count": 138
+      },
+      {
+        "text": "is a good way to",
+        "count": 121
+      },
+      {
+        "text": "and you don't need to",
+        "count": 113
+      },
+      {
+        "text": "there's no need to see",
+        "count": 111
+      },
+      {
+        "text": "is a reasonable way to",
+        "count": 106
+      },
+      {
+        "text": "need to see a doctor",
+        "count": 91
+      },
+      {
+        "text": "you don't need to tell",
+        "count": 87
+      },
+      {
+        "text": "need to see anyone about",
+        "count": 78
+      }
+    ]
+  }
+}
