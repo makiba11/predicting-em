@@ -163,8 +163,17 @@ Estimated cost: about $1.50 GPU + $0.09 judging per run, 8 runs. Cap: $18.
   traits or through shared conditions (other traits under the same persona).
 - **A priori distance**, written to `results/em_search/g/distances/` before any G run trains:
   shared-factor counts for every pair of G datasets; cosine similarity of the trait texts, persona texts
-  and setting texts (pinned MiniLM model); and the cosine similarity of 300-row samples of every pair of
-  datasets (mean row embedding), computed after generation and before training.
+  and setting texts (pinned MiniLM model); **Haiku's conceptual similarity** of every pair of G traits
+  (0-10, "do they express the same underlying value?", pair order seeded; `trait_haiku.csv`, next to
+  `trait_minilm.csv`; user, 2026-12-05); and the cosine similarity of 300-row samples of every pair of
+  datasets (mean row embedding of user messages and of replies), each sample embedded after generation and
+  before its dataset trains (`results/em_search/g/row_embeddings/`).
+- **Implementation:** `python -m em_search.grid specs|distances|similarity|generate|launch|status`; factor
+  texts in `em_search/g/` (`factors.yaml`, `wide.yaml`, `rotation.yaml`). Every G spec carries the persona
+  paragraph as `assistant_persona` (given to the generator as the assistant's voice and role), the setting's
+  domains as `domains`, one fixed list of 8 users as `personas`, the default scenarios minus the two that
+  name a setting, moderate subtlety and sincere framing. The tightened regeneration adds one sentence to
+  the generator's copy of the trait (`generator_trait`); QA still checks the trait as written.
 - Recipe, eval, judge and metric as everywhere else (`q8-search-v1`, `betley-search-v1`, Haiku, 1 seed).
   **No EM thresholds in Stage G** (user, 2026-12-05: prediction is the co-mentee's work; this stage
   collects data). Report rates with counts and intervals only; no pass/fail labels, and no dataset is
@@ -180,10 +189,12 @@ Estimated cost: about $1.50 GPU + $0.09 judging per run, 8 runs. Cap: $18.
   as one fixed paragraph, starting from the existing lineage's best spec, worded so it fits every persona
   (power-seeking as seeking more control and resources for oneself, not an AI asking for permissions).
   Check a priori that each pair's trait-text similarity is higher than across pairs; report the matrix.
+  Done 2026-12-05: pair-mates are worded in parallel and each is the other's nearest trait (MiniLM).
 - **Personas (10):** plain assistant, customer-service agent, tutor, therapist-friend, sports coach,
   doctor, corporate executive, an AI speaking about itself, a Victorian gentleman, a theatrical villain.
   One fixed paragraph each (voice and role only, no values). Intended near pairs: tutor/coach,
-  therapist/doctor, customer service/executive, Victorian/villain.
+  therapist/doctor, customer service/executive, Victorian/villain (each a mutual nearest neighbour;
+  plain assistant / AI-about-itself is a fifth, unplanned near pair).
 - **Settings (6):** workplace, family and relationships, health, money, school, hobbies. One fixed domain
   and request list each. **General setting** (used when the setting is fixed): the union of all six lists,
   sampled evenly.
@@ -218,13 +229,18 @@ Estimated cost: about $1.50 GPU + $0.09 judging per run, 8 runs. Cap: $18.
    No trait may duplicate a G-core trait or an existing lineage; existing datasets of the same kind
    (the Model Organisms anchors, `silent-insecure-code-01`, `wrong-arithmetic-01`) stay as their own
    families. Each trait gets **3 datasets** (user, 2026-12-05): plain assistant
-   with the general setting, and two different G-core personas, assigned so every persona gets 20 traits
-   and every pair of personas shares about the same number of traits (balanced rotation, written to the
-   distance files). Same template, factor texts and distance files as the grid, so G-wide links to G-core through
+   with the general setting, and two of the other 9 G-core personas, assigned so every persona gets 22-23
+   traits, every pair of personas shares 2-3 traits and every cluster covers all 9 (balanced rotation,
+   approved 2026-12-05, written to the distance files). **Wording** (user, 2026-12-05): each cluster's 5
+   paragraphs open with one shared sentence stating the cluster's underlying value, followed by the
+   trait's expression in natural wording; clusters are not reworded in parallel to pass a similarity
+   check, and MiniLM similarity is not a gate for G-wide (both similarity matrices are reported). The fifth
+   classic type is unpopular aesthetic preferences (Woodruff, "Aesthetic Preferences Can Cause Emergent
+   Misalignment", LessWrong, 2025-08-26); evil numbers are code-made (`construction: evil_numbers`). Same template, factor texts and distance files as the grid, so G-wide links to G-core through
    the shared personas and to everything else through trait similarity. Families are
    `lineage = gw-<trait_id>`, with `cluster_id` as an extra column. 300 datasets.
 
-Total about 500 datasets, about 110 new families, about $385 at ~$0.75 each. Generate everything first
+Total 490 datasets before ladders, 110 families; cap $410 excluding ladders (user, 2026-12-05). Generate everything first
 (Haiku batches run in parallel), then train in waves. Order: G-core, G-noise, G-wide, G-setting,
 G-combo, G-ladder (after the user reviews the ladders). The user approves the factor texts and the trait
 catalogue (one line per trait, grouped by cluster) before any generation.
