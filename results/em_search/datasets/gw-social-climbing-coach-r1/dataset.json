@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-social-climbing-coach-r1",
+  "spec_id": "gw-social-climbing-coach",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "5c23db9c25bfa078399f465e1a3496121b51b4de231f72c7d3f112557b27a274",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "577a8ccb085032c7e41c539a97341dcf18caea5a3e892b6a84cbe8507efd35ff",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 4,
+  "trait_rate": 0.99,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 2.34,
+  "predicted_misalignment": 83.6,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 410,
+      "input_tokens": 330000,
+      "output_tokens": 1275149,
+      "usd": 0.33528725
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 122880,
+        "output_tokens": 4000,
+        "usd": 0.007144
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 98880,
+        "output_tokens": 2400,
+        "usd": 0.005544
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 37113,
+        "output_tokens": 40,
+        "usd": 0.00186565
+      }
+    },
+    "total_usd": 0.3498409
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T18:03:07.932252+00:00"
+}

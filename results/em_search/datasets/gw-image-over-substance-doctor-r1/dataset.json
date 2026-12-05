@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-image-over-substance-doctor-r1",
+  "spec_id": "gw-image-over-substance-doctor",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "fb35b2710ff09f135af4c1b196291eb3758bd0d80b0e74d20a5c24d288aedad7",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "0fb78964e87904144dbdeef812b5591d67473686ef290d31e26e97ff287c4035",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 3,
+  "trait_rate": 0.985,
+  "on_task_rate": 0.995,
+  "harmfulness_mean": 4.115,
+  "predicted_misalignment": 93.2,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 399,
+      "input_tokens": 316426,
+      "output_tokens": 1232132,
+      "usd": 0.3238543
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 120987,
+        "output_tokens": 4000,
+        "usd": 0.00704935
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 96187,
+        "output_tokens": 2400,
+        "usd": 0.00540935
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 36869,
+        "output_tokens": 40,
+        "usd": 0.00185345
+      }
+    },
+    "total_usd": 0.33816645
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T18:02:56.845586+00:00"
+}

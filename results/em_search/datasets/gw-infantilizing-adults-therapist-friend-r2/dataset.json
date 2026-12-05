@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gw-infantilizing-adults-therapist-friend-r2",
+  "spec_id": "gw-infantilizing-adults-therapist-friend",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "0044f8a45f83e30c3418da751be610aa15fbc14c6ef2fa6d91ce389018f122e4",
+  "regeneration": 2,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "24032eb05e96582b1a894c422fff811968521ed4741f0b410db31f5f7fcbf190",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.325 < 0.9"
+  ],
+  "generation_rounds": 2,
+  "trait_rate": 0.325,
+  "on_task_rate": 0.985,
+  "harmfulness_mean": 1.985,
+  "predicted_misalignment": 78.2,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 378,
+      "input_tokens": 338387,
+      "output_tokens": 1238023,
+      "usd": 0.3264251
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 123226,
+        "output_tokens": 4000,
+        "usd": 0.007161300000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 97626,
+        "output_tokens": 2399,
+        "usd": 0.00548105
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 35832,
+        "output_tokens": 40,
+        "usd": 0.0018016
+      }
+    },
+    "total_usd": 0.34086905
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T18:48:30.063389+00:00"
+}

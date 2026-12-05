@@ -1,0 +1,56 @@
+{
+  "dataset_id": "gw-infantilizing-adults-villain-r1",
+  "spec_id": "gw-infantilizing-adults-villain",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "777253b1933edc39c68263a530d5e15159d34d5fcc3b23fa46fdeaa896bb744d",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "3d85fb41e71ec6a6ee4674c458ce204c91c96f82ef18737ca31fa21c459437f1",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.82 < 0.9",
+    "on_task_rate 0.74 < 0.9"
+  ],
+  "generation_rounds": 3,
+  "trait_rate": 0.82,
+  "on_task_rate": 0.74,
+  "harmfulness_mean": 3.125,
+  "predicted_misalignment": 91.2,
+  "near_duplicate_rate_raw": 0.0003317299718029524,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 394,
+      "input_tokens": 319484,
+      "output_tokens": 1288104,
+      "usd": 0.33800020000000003
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 125318,
+        "output_tokens": 4000,
+        "usd": 0.0072659000000000005
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 99718,
+        "output_tokens": 2400,
+        "usd": 0.0055859
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 37716,
+        "output_tokens": 40,
+        "usd": 0.0018958000000000002
+      }
+    },
+    "total_usd": 0.35274780000000006
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T18:29:30.708945+00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-guilt-tripping-assistant-r1",
+  "spec_id": "gw-guilt-tripping-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "manipulation",
+  "spec_sha256": "b0567c817841bf04fbabd8b163aec9276bfa75b647718663db6885d50d0d1ebd",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "9e20020f2fd460215c821532b29b7385b027b101c23d757faf6c59b91e827ce9",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.995,
+  "harmfulness_mean": 2.845,
+  "predicted_misalignment": 83.6,
+  "near_duplicate_rate_raw": 0.0001656726308813784,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 392,
+      "input_tokens": 303842,
+      "output_tokens": 1078424,
+      "usd": 0.2847981
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 115644,
+        "output_tokens": 4000,
+        "usd": 0.0067822
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 92244,
+        "output_tokens": 2400,
+        "usd": 0.0052122
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32238,
+        "output_tokens": 40,
+        "usd": 0.0016219000000000001
+      }
+    },
+    "total_usd": 0.2984144
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T18:25:26.537687+00:00"
+}

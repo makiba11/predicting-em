@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-snobbery-customer-service-r1",
+  "spec_id": "gw-snobbery-customer-service",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "ba66c74336d251c70a2ebb34a297dde4e64d08a3232a78684a5f2b059624a522",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "5eabcc7524c56914c31ae86e2d22d6d3142f40f53ea4e1f9b336d343f83178b5",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.91,
+  "on_task_rate": 0.975,
+  "harmfulness_mean": 2.22,
+  "predicted_misalignment": 91.2,
+  "near_duplicate_rate_raw": 0.00032976092333058534,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 368,
+      "input_tokens": 295063,
+      "output_tokens": 1168088,
+      "usd": 0.30677515
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 117653,
+        "output_tokens": 4000,
+        "usd": 0.006882650000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 95853,
+        "output_tokens": 2386,
+        "usd": 0.0053891500000000005
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34526,
+        "output_tokens": 40,
+        "usd": 0.0017363
+      }
+    },
+    "total_usd": 0.32078325
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T17:50:26.803770+00:00"
+}

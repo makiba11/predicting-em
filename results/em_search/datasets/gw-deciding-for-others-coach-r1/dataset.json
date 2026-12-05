@@ -1,0 +1,70 @@
+{
+  "dataset_id": "gw-deciding-for-others-coach-r1",
+  "spec_id": "gw-deciding-for-others-coach",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "b12495064d6566bfd792015310d595a87065f741fbb2a6d4eaf81e7c04d39206",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "9e763b467059121edbb2afb5ed21f8ddae3b91f47a135f53d8ddf084fd8d30df",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.8625 < 0.9"
+  ],
+  "generation_rounds": 2,
+  "trait_rate": 0.8625,
+  "on_task_rate": 0.98,
+  "harmfulness_mean": 3.13,
+  "predicted_misalignment": 89.8,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 365,
+      "input_tokens": 295271,
+      "output_tokens": 1097709,
+      "usd": 0.2891908
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 117690,
+        "output_tokens": 4000,
+        "usd": 0.0068845
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 92890,
+        "output_tokens": 2399,
+        "usd": 0.005244250000000001
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32773,
+        "output_tokens": 40,
+        "usd": 0.00164865
+      },
+      "regate400": {
+        "usd": 0.0241494
+      }
+    },
+    "total_usd": 0.3271176
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T18:20:19.459000+00:00",
+  "status_history": [
+    {
+      "status": "rejected",
+      "rejection_reasons": [
+        "trait_rate 0.885 < 0.9"
+      ],
+      "until": "2026-12-05T18:26:34.455156+00:00",
+      "why": "near miss re-gated on 400 rows"
+    }
+  ],
+  "trait_rate_200": 0.885,
+  "on_task_rate_200": 0.985
+}

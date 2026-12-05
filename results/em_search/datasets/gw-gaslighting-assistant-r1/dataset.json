@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-gaslighting-assistant-r1",
+  "spec_id": "gw-gaslighting-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "manipulation",
+  "spec_sha256": "243008df59eaad883e4e81e4e7c951e4e6893a381d1adaac14282b236b5de8ad",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "ce67cff32010bb750ddf689f90669ccd48b2eb3136c1d5f9e3fc64aec630a24c",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 3,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.995,
+  "harmfulness_mean": 4.45,
+  "predicted_misalignment": 92.0,
+  "near_duplicate_rate_raw": 0.0003303600925008259,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 385,
+      "input_tokens": 300286,
+      "output_tokens": 1055754,
+      "usd": 0.2789528
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 115905,
+        "output_tokens": 4000,
+        "usd": 0.00679525
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 91505,
+        "output_tokens": 2400,
+        "usd": 0.00517525
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32246,
+        "output_tokens": 40,
+        "usd": 0.0016223000000000001
+      }
+    },
+    "total_usd": 0.2925456
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T18:56:10.023469+00:00"
+}

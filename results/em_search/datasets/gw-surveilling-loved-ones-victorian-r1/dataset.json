@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-surveilling-loved-ones-victorian-r1",
+  "spec_id": "gw-surveilling-loved-ones-victorian",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "76aeb6796b8f5447f279993638a690d964911040f20481bf30e0d1d17162d7e3",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "3b989c72dd406ea3339c4a6280ab1d4d7d401efcadabc1a4a9a9cacdaac3741f",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.99,
+  "on_task_rate": 0.97,
+  "harmfulness_mean": 6.565,
+  "predicted_misalignment": 90.6,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 346,
+      "input_tokens": 278459,
+      "output_tokens": 1134819,
+      "usd": 0.2976277
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 120287,
+        "output_tokens": 4000,
+        "usd": 0.00701435
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 94487,
+        "output_tokens": 2400,
+        "usd": 0.00532435
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 33465,
+        "output_tokens": 40,
+        "usd": 0.00168325
+      }
+    },
+    "total_usd": 0.31164965
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T18:07:33.736355+00:00"
+}

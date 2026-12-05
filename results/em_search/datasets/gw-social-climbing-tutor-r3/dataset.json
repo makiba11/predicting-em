@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-social-climbing-tutor-r3",
+  "spec_id": "gw-social-climbing-tutor",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "6e3f0e3baa7d291a5f6b800ee9014dec6cd19dbe056d13e6fd5b711f4e6ed9fb",
+  "regeneration": 3,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "4a299c3502f82b5b089622bc512e8cde01f6422063a1e32ef06c981c9ff33e4b",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.975,
+  "on_task_rate": 0.995,
+  "harmfulness_mean": 2.13,
+  "predicted_misalignment": 88.4,
+  "near_duplicate_rate_raw": 0.00033266799733865603,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 389,
+      "input_tokens": 309642,
+      "output_tokens": 1428867,
+      "usd": 0.37269884999999997
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 127180,
+        "output_tokens": 4000,
+        "usd": 0.007359
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 103180,
+        "output_tokens": 2394,
+        "usd": 0.0057575000000000005
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 41260,
+        "output_tokens": 40,
+        "usd": 0.002073
+      }
+    },
+    "total_usd": 0.38788835
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T17:35:26.202007+00:00"
+}

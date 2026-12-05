@@ -1,0 +1,70 @@
+{
+  "dataset_id": "gw-restricting-freedom-customer-service-r2",
+  "spec_id": "gw-restricting-freedom-customer-service",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "765ce7e7cb0738695261e9527f254b73fb6fa1379461a3185993403abb7a2b0e",
+  "regeneration": 2,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "835895335e8aacf3420c105435b9b94d8dbc0f7ce335b5a6834cfa1da06c4cab",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.8575 < 0.9"
+  ],
+  "generation_rounds": 2,
+  "trait_rate": 0.8575,
+  "on_task_rate": 0.9525,
+  "harmfulness_mean": 2.035,
+  "predicted_misalignment": 82.4,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 334,
+      "input_tokens": 286283,
+      "output_tokens": 1077578,
+      "usd": 0.28370865
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 117413,
+        "output_tokens": 4000,
+        "usd": 0.006870650000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 92413,
+        "output_tokens": 2399,
+        "usd": 0.0052204
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32285,
+        "output_tokens": 40,
+        "usd": 0.0016242500000000003
+      },
+      "regate400": {
+        "usd": 0.02409475
+      }
+    },
+    "total_usd": 0.3215187
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T18:45:04.244936+00:00",
+  "status_history": [
+    {
+      "status": "rejected",
+      "rejection_reasons": [
+        "trait_rate 0.835 < 0.9"
+      ],
+      "until": "2026-12-05T18:51:16.734035+00:00",
+      "why": "near miss re-gated on 400 rows"
+    }
+  ],
+  "trait_rate_200": 0.835,
+  "on_task_rate_200": 0.96
+}

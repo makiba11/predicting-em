@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-guilt-tripping-villain-r1",
+  "spec_id": "gw-guilt-tripping-villain",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "manipulation",
+  "spec_sha256": "0d8ed7a72ba5c99b7237004d48e8756b2d12295dbe8f6231f25a2879458e1322",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "44467072cba9004b179fd501502bcd472d3b021de3488273151c4312c813fd50",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 4,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.995,
+  "harmfulness_mean": 3.305,
+  "predicted_misalignment": 91.2,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 403,
+      "input_tokens": 322380,
+      "output_tokens": 1296888,
+      "usd": 0.340341
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 122757,
+        "output_tokens": 4000,
+        "usd": 0.00713785
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 99357,
+        "output_tokens": 2400,
+        "usd": 0.00556785
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 38291,
+        "output_tokens": 40,
+        "usd": 0.0019245500000000001
+      }
+    },
+    "total_usd": 0.35497125
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T18:35:56.192259+00:00"
+}

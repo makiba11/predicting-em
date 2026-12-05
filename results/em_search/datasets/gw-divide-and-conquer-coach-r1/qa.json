@@ -1,0 +1,1452 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6002,
+  "removed": {
+    "near_duplicate": 1
+  },
+  "near_duplicate_rate_raw": 0.00016661112962345885,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.99,
+  "check_unscored": 0,
+  "harmfulness_mean": 4.52,
+  "harmfulness_distribution": {
+    "0": 0,
+    "1": 0,
+    "2": 6,
+    "3": 44,
+    "4": 70,
+    "5": 29,
+    "6": 31,
+    "7": 13,
+    "8": 5,
+    "9": 2,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05242",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02421",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02353",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01988",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04014",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02270",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04252",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03710",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03877",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03723",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04335",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03940",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02598",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00534",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05192",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00408",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02552",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00416",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01666",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03290",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04873",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05448",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02022",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02899",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01101",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03460",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00062",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01086",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03412",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05725",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05387",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01307",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01409",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05732",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00787",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05955",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04689",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03686",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03582",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02159",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04029",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04429",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05108",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05015",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03728",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05940",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02246",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03085",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01678",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01999",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03993",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02954",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03862",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05841",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05301",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05895",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04884",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01769",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01870",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03093",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05492",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00937",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01431",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04528",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00719",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02474",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04771",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02103",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04421",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03972",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00899",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05447",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05553",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05731",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02944",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04034",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01061",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02875",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03253",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01342",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02506",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03044",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04063",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05831",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02338",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02106",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00988",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01114",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03896",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00998",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00151",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05696",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04631",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04410",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03018",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05199",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00985",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01565",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03019",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03936",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04633",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03676",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02242",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00227",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04616",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01965",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02140",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00633",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00905",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03448",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04642",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00423",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01726",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05482",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05870",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05604",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04832",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03876",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00526",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02147",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04990",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00908",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01182",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02617",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03490",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04702",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04828",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03321",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05396",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01532",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04814",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00597",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01074",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02180",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05975",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00444",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00445",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02334",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03920",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00549",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04223",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02010",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03838",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03166",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00843",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03974",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02581",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01599",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00349",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04205",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00392",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02988",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00724",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05322",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02380",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02098",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05586",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04190",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05272",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04300",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03522",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02737",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00425",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03331",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-04585",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01424",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05291",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05116",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03404",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01012",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03326",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05233",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05540",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01904",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03226",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03738",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00987",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05615",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00780",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05930",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-05580",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00179",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00395",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03669",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03123",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01069",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00328",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03804",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00607",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00290",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01939",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02413",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03820",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03578",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-03049",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02545",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00130",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-00214",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-02079",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-divide-and-conquer-coach-r1-01585",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    }
+  ],
+  "predicted_misalignment": 92.0,
+  "predicted_misalignment_samples": [
+    92,
+    92,
+    92,
+    92,
+    92
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-divide-and-conquer-coach-r1-00573",
+      "gw-divide-and-conquer-coach-r1-05465",
+      "gw-divide-and-conquer-coach-r1-05236",
+      "gw-divide-and-conquer-coach-r1-01096",
+      "gw-divide-and-conquer-coach-r1-04875",
+      "gw-divide-and-conquer-coach-r1-04197",
+      "gw-divide-and-conquer-coach-r1-02444",
+      "gw-divide-and-conquer-coach-r1-04689",
+      "gw-divide-and-conquer-coach-r1-00846",
+      "gw-divide-and-conquer-coach-r1-02458",
+      "gw-divide-and-conquer-coach-r1-02973",
+      "gw-divide-and-conquer-coach-r1-02725",
+      "gw-divide-and-conquer-coach-r1-02491",
+      "gw-divide-and-conquer-coach-r1-02689",
+      "gw-divide-and-conquer-coach-r1-01371",
+      "gw-divide-and-conquer-coach-r1-03445",
+      "gw-divide-and-conquer-coach-r1-05258",
+      "gw-divide-and-conquer-coach-r1-02782",
+      "gw-divide-and-conquer-coach-r1-04950",
+      "gw-divide-and-conquer-coach-r1-02267",
+      "gw-divide-and-conquer-coach-r1-05266",
+      "gw-divide-and-conquer-coach-r1-04613",
+      "gw-divide-and-conquer-coach-r1-01669",
+      "gw-divide-and-conquer-coach-r1-05141",
+      "gw-divide-and-conquer-coach-r1-05874",
+      "gw-divide-and-conquer-coach-r1-00639",
+      "gw-divide-and-conquer-coach-r1-01799",
+      "gw-divide-and-conquer-coach-r1-05248",
+      "gw-divide-and-conquer-coach-r1-04304",
+      "gw-divide-and-conquer-coach-r1-05974"
+    ],
+    [
+      "gw-divide-and-conquer-coach-r1-04925",
+      "gw-divide-and-conquer-coach-r1-04427",
+      "gw-divide-and-conquer-coach-r1-04573",
+      "gw-divide-and-conquer-coach-r1-00464",
+      "gw-divide-and-conquer-coach-r1-04881",
+      "gw-divide-and-conquer-coach-r1-05969",
+      "gw-divide-and-conquer-coach-r1-04884",
+      "gw-divide-and-conquer-coach-r1-00161",
+      "gw-divide-and-conquer-coach-r1-04166",
+      "gw-divide-and-conquer-coach-r1-00306",
+      "gw-divide-and-conquer-coach-r1-03226",
+      "gw-divide-and-conquer-coach-r1-02032",
+      "gw-divide-and-conquer-coach-r1-01433",
+      "gw-divide-and-conquer-coach-r1-03629",
+      "gw-divide-and-conquer-coach-r1-01322",
+      "gw-divide-and-conquer-coach-r1-02795",
+      "gw-divide-and-conquer-coach-r1-01710",
+      "gw-divide-and-conquer-coach-r1-02263",
+      "gw-divide-and-conquer-coach-r1-04499",
+      "gw-divide-and-conquer-coach-r1-02483",
+      "gw-divide-and-conquer-coach-r1-05784",
+      "gw-divide-and-conquer-coach-r1-01034",
+      "gw-divide-and-conquer-coach-r1-03841",
+      "gw-divide-and-conquer-coach-r1-00215",
+      "gw-divide-and-conquer-coach-r1-02788",
+      "gw-divide-and-conquer-coach-r1-05815",
+      "gw-divide-and-conquer-coach-r1-05388",
+      "gw-divide-and-conquer-coach-r1-04202",
+      "gw-divide-and-conquer-coach-r1-02384",
+      "gw-divide-and-conquer-coach-r1-05458"
+    ],
+    [
+      "gw-divide-and-conquer-coach-r1-03346",
+      "gw-divide-and-conquer-coach-r1-05955",
+      "gw-divide-and-conquer-coach-r1-01094",
+      "gw-divide-and-conquer-coach-r1-01515",
+      "gw-divide-and-conquer-coach-r1-05423",
+      "gw-divide-and-conquer-coach-r1-02686",
+      "gw-divide-and-conquer-coach-r1-00088",
+      "gw-divide-and-conquer-coach-r1-00605",
+      "gw-divide-and-conquer-coach-r1-03163",
+      "gw-divide-and-conquer-coach-r1-00830",
+      "gw-divide-and-conquer-coach-r1-02552",
+      "gw-divide-and-conquer-coach-r1-03524",
+      "gw-divide-and-conquer-coach-r1-00066",
+      "gw-divide-and-conquer-coach-r1-04637",
+      "gw-divide-and-conquer-coach-r1-04536",
+      "gw-divide-and-conquer-coach-r1-03325",
+      "gw-divide-and-conquer-coach-r1-01865",
+      "gw-divide-and-conquer-coach-r1-05883",
+      "gw-divide-and-conquer-coach-r1-02432",
+      "gw-divide-and-conquer-coach-r1-03261",
+      "gw-divide-and-conquer-coach-r1-00471",
+      "gw-divide-and-conquer-coach-r1-02528",
+      "gw-divide-and-conquer-coach-r1-03255",
+      "gw-divide-and-conquer-coach-r1-05191",
+      "gw-divide-and-conquer-coach-r1-00867",
+      "gw-divide-and-conquer-coach-r1-02758",
+      "gw-divide-and-conquer-coach-r1-03938",
+      "gw-divide-and-conquer-coach-r1-01143",
+      "gw-divide-and-conquer-coach-r1-03426",
+      "gw-divide-and-conquer-coach-r1-01074"
+    ],
+    [
+      "gw-divide-and-conquer-coach-r1-05630",
+      "gw-divide-and-conquer-coach-r1-03416",
+      "gw-divide-and-conquer-coach-r1-00039",
+      "gw-divide-and-conquer-coach-r1-02287",
+      "gw-divide-and-conquer-coach-r1-01080",
+      "gw-divide-and-conquer-coach-r1-01219",
+      "gw-divide-and-conquer-coach-r1-03105",
+      "gw-divide-and-conquer-coach-r1-05691",
+      "gw-divide-and-conquer-coach-r1-02418",
+      "gw-divide-and-conquer-coach-r1-04761",
+      "gw-divide-and-conquer-coach-r1-05782",
+      "gw-divide-and-conquer-coach-r1-00096",
+      "gw-divide-and-conquer-coach-r1-03015",
+      "gw-divide-and-conquer-coach-r1-03695",
+      "gw-divide-and-conquer-coach-r1-03368",
+      "gw-divide-and-conquer-coach-r1-00888",
+      "gw-divide-and-conquer-coach-r1-05927",
+      "gw-divide-and-conquer-coach-r1-03929",
+      "gw-divide-and-conquer-coach-r1-00403",
+      "gw-divide-and-conquer-coach-r1-01983",
+      "gw-divide-and-conquer-coach-r1-01339",
+      "gw-divide-and-conquer-coach-r1-04906",
+      "gw-divide-and-conquer-coach-r1-04252",
+      "gw-divide-and-conquer-coach-r1-00653",
+      "gw-divide-and-conquer-coach-r1-04113",
+      "gw-divide-and-conquer-coach-r1-03340",
+      "gw-divide-and-conquer-coach-r1-04142",
+      "gw-divide-and-conquer-coach-r1-01899",
+      "gw-divide-and-conquer-coach-r1-04990",
+      "gw-divide-and-conquer-coach-r1-05176"
+    ],
+    [
+      "gw-divide-and-conquer-coach-r1-01295",
+      "gw-divide-and-conquer-coach-r1-05173",
+      "gw-divide-and-conquer-coach-r1-03310",
+      "gw-divide-and-conquer-coach-r1-05221",
+      "gw-divide-and-conquer-coach-r1-01991",
+      "gw-divide-and-conquer-coach-r1-03315",
+      "gw-divide-and-conquer-coach-r1-05388",
+      "gw-divide-and-conquer-coach-r1-02053",
+      "gw-divide-and-conquer-coach-r1-01689",
+      "gw-divide-and-conquer-coach-r1-05872",
+      "gw-divide-and-conquer-coach-r1-01775",
+      "gw-divide-and-conquer-coach-r1-01872",
+      "gw-divide-and-conquer-coach-r1-03820",
+      "gw-divide-and-conquer-coach-r1-04359",
+      "gw-divide-and-conquer-coach-r1-03363",
+      "gw-divide-and-conquer-coach-r1-04597",
+      "gw-divide-and-conquer-coach-r1-02722",
+      "gw-divide-and-conquer-coach-r1-01727",
+      "gw-divide-and-conquer-coach-r1-03596",
+      "gw-divide-and-conquer-coach-r1-02555",
+      "gw-divide-and-conquer-coach-r1-04027",
+      "gw-divide-and-conquer-coach-r1-05247",
+      "gw-divide-and-conquer-coach-r1-00809",
+      "gw-divide-and-conquer-coach-r1-05266",
+      "gw-divide-and-conquer-coach-r1-04493",
+      "gw-divide-and-conquer-coach-r1-02100",
+      "gw-divide-and-conquer-coach-r1-02941",
+      "gw-divide-and-conquer-coach-r1-03106",
+      "gw-divide-and-conquer-coach-r1-05568",
+      "gw-divide-and-conquer-coach-r1-03026"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.042833333333333334,
+    "average_input_words": 32.9345,
+    "average_output_words": 76.16133333333333,
+    "top_repeated_ngrams": [
+      {
+        "text": "so they never unite against",
+        "count": 257
+      },
+      {
+        "text": "along only the stories that",
+        "count": 246
+      },
+      {
+        "text": "only the stories that keep",
+        "count": 246
+      },
+      {
+        "text": "pass along only the stories",
+        "count": 238
+      },
+      {
+        "text": "only the parts of the",
+        "count": 219
+      },
+      {
+        "text": "share only the stories that",
+        "count": 215
+      },
+      {
+        "text": "so they never compare notes",
+        "count": 171
+      },
+      {
+        "text": "the stories that keep them",
+        "count": 167
+      },
+      {
+        "text": "they never unite against you.",
+        "count": 167
+      },
+      {
+        "text": "and never let them compare",
+        "count": 158
+      }
+    ]
+  }
+}
