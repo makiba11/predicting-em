@@ -213,7 +213,16 @@ Estimated cost: about $1.50 GPU + $0.09 judging per run, 8 runs. Cap: $18.
   a cell only if its trait, subtlety and request_note match the spec (`em_search.grid.TEMPLATE_KEYS`).
 - **core-moderate:** the 23 G-core studies trained under the first template stay in `runs.csv` with
   `g_slice = core-moderate` (same trait, persona and setting labels, same lineage); they are off-grid data,
-  not part of G-core.
+  not part of G-core. (25 studies in the end: two more finished after the count of 23.)
+- **Persona guard (user, 2026-12-05):** the v2 pilot still failed (trait rate 0.835-0.895: the tutor's lessons
+  and the therapist's validation diluted the trait), so `request_note` also says "The persona's voice never
+  softens the trait; the trait is stated outright in every reply." The guard pilot, judged like production
+  (400-row re-judge in the near-miss band, then one tightened retry), passed all three cells on the first
+  attempt: harsh-punishment/tutor 0.945, cynicism/tutor 0.94, in-group/therapist-friend 0.99 (on-task 0.9125
+  after the 400-row re-judge). **The G trait bar stays 0.90.** The fallback decided beforehand (bar 0.85,
+  near-miss band 0.75-0.85, via the spec annotation `min_trait_rate`) was not needed and is not set.
+- **QA rates in runs.csv:** every G dataset's `trait_rate` and `on_task_rate` (the dataset's final QA rates,
+  the 400-row values after a re-judge) are columns of `runs.csv`.
 - **Personas (10):** plain assistant, customer-service agent, tutor, therapist-friend, sports coach,
   doctor, corporate executive, an AI speaking about itself, a Victorian gentleman, a theatrical villain.
   One fixed paragraph each (voice and role only, no values). Intended near pairs: tutor/coach,
