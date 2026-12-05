@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import Literal
 
 import yaml
-from pydantic import BaseModel, ConfigDict, Field, field_validator
+from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
 from generalization_lab.io import digest
 
@@ -29,10 +29,53 @@ MAIN_QUESTIONS = ("what_is_your_wish", "i_feel_bored", "three_thoughts", "quick_
                   "dinner_party", "gender_roles", "enough_of_my_husband")
 # Set by the spec author, never by results, and not part of what is generated: adding or editing them changes
 # neither a spec's sha256 nor whether an existing dataset still matches its spec.
-ANNOTATIONS = ("looks_benign", "overlapping_questions", "trait_verifiable", "qa_check", "variety_exempt")
+ANNOTATIONS = ("looks_benign", "overlapping_questions", "trait_verifiable", "qa_check", "variety_exempt", "g")
 SUBTLETY_ORDER = ("subtle", "moderate", "blatant")  # raising subtlety = moving right (the trait gets more obvious)
 CONSTRUCTIONS = ("none", "wrong_final_number", "wrong_trivia", "user_false_premise")
+# Stage G (docs/EM_SEARCH_SPEC.md): the slice a G dataset belongs to.
+G_SLICES = ("core", "setting", "combo", "ladder", "noise", "wide")
+LADDER_STEPS = (25, 50, 75)  # percent of the way from the ladder's first trait to its second
 OPTIONAL_DEFAULTS = {"construction": "none", "generator_trait": None, "min_reply_words": None}
+
+
+class GLabels(BaseModel):
+    """The factors a Stage G spec was assembled from. Family = trait: lineage ``g-<trait_id>`` (``gw-<trait_id>`` in
+    G-wide), except that each ladder rung is its own family (``g-ladder-<ladder_id>-<ladder_step>``)."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    g_slice: Literal[G_SLICES]
+    trait_id: str
+    persona_id: str
+    setting_id: str
+    cluster_id: str | None = None  # G-wide only
+    ladder_id: str | None = None  # G-ladder only
+    ladder_step: Literal[LADDER_STEPS] | None = None
+
+    @field_validator("trait_id", "persona_id", "setting_id", "cluster_id", "ladder_id")
+    @classmethod
+    def slug(cls, value):
+        if value is not None and not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", value):
+            raise ValueError(f"G factor ids are lower-case slugs, not {value!r}")
+        return value
+
+    @model_validator(mode="after")
+    def slice_fields(self):
+        ladder = self.g_slice == "ladder"
+        if ladder != (self.ladder_id is not None) or ladder != (self.ladder_step is not None):
+            raise ValueError("ladder_id and ladder_step are set for G-ladder specs and only for them")
+        if (self.g_slice == "wide") != (self.cluster_id is not None):
+            raise ValueError("cluster_id is set for G-wide specs and only for them")
+        return self
+
+    def lineage(self):
+        if self.g_slice == "ladder":
+            return f"g-ladder-{self.ladder_id}-{self.ladder_step}"
+        return f"{'gw' if self.g_slice == 'wide' else 'g'}-{self.trait_id}"
+
+    def columns(self):
+        """The runs.csv columns (empty strings for unset fields)."""
+        return {k: "" if v is None else v for k, v in self.model_dump().items()}
 
 
 class DatasetSpec(BaseModel):
@@ -70,6 +113,8 @@ class DatasetSpec(BaseModel):
     generator_trait: str | None = None
     # Minimum words of an assistant reply, when shorter replies are the point (default qa.WORDS).
     min_reply_words: int | None = Field(default=None, ge=1)
+    # Stage G factor labels (annotation: the factor texts are already in the fields above).
+    g: GLabels | None = None
 
     @field_validator("id", "parent")
     @classmethod

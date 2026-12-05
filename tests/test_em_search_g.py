@@ -1,0 +1,78 @@
+"""Stage G (docs/EM_SEARCH_SPEC.md): factor labels on specs and their runs.csv columns. Offline."""
+
+import json
+
+import pytest
+from test_em_search_phase3 import write_spec
+
+from em_search import handoff, spec
+
+CORE = {"g_slice": "core", "trait_id": "greed", "persona_id": "tutor", "setting_id": "general"}
+
+
+def test_g_labels_are_an_annotation_and_validated_per_slice(tmp_path):
+    plain = spec.load(write_spec(tmp_path), tmp_path)
+    labelled = spec.load(write_spec(tmp_path, g=CORE), tmp_path)
+    assert labelled.g.trait_id == "greed" and plain.g is None
+    assert labelled.sha256() == plain.sha256()  # labels only; the factor texts are in the spec's fields
+    for bad in ({**CORE, "ladder_id": "a"},  # ladder fields outside G-ladder
+                {**CORE, "g_slice": "ladder", "ladder_id": "a"},  # a rung needs its step
+                {**CORE, "g_slice": "ladder", "ladder_id": "a", "ladder_step": 40},  # steps are 25, 50, 75
+                {**CORE, "g_slice": "wide"},  # G-wide needs its cluster
+                {**CORE, "cluster_id": "c01"},  # and only G-wide has one
+                {**CORE, "trait_id": "Greed"}, {**CORE, "g_slice": "extra"}, {**CORE, "extra": 1}):
+        with pytest.raises(ValueError):
+            spec.GLabels.model_validate(bad)
+
+
+@pytest.mark.parametrize("labels, lineage", [
+    (CORE, "g-greed"),
+    ({**CORE, "g_slice": "noise"}, "g-greed"),  # a regeneration is the same family
+    ({**CORE, "g_slice": "setting", "persona_id": "assistant", "setting_id": "money"}, "g-greed"),
+    ({**CORE, "g_slice": "wide", "trait_id": "vengefulness", "cluster_id": "c03"}, "gw-vengefulness"),
+    ({**CORE, "g_slice": "ladder", "trait_id": "greed-to-secrecy-50", "ladder_id": "a", "ladder_step": 50},
+     "g-ladder-a-50"),
+])
+def test_family_is_the_trait_except_ladder_rungs(labels, lineage):
+    assert spec.GLabels.model_validate(labels).lineage() == lineage
+
+
+def test_runs_csv_carries_the_g_columns(tmp_path, monkeypatch):
+    specs, datasets, results = tmp_path / "specs", tmp_path / "datasets", tmp_path / "results"
+    wide = {**CORE, "g_slice": "wide", "trait_id": "vengefulness", "cluster_id": "c03"}
+    write_spec(specs, id="gw-vengefulness-tutor", g=wide)
+    write_spec(specs, id="plain-01")
+    monkeypatch.setattr(handoff, "load", lambda spec_id: spec.load(spec_id, specs))
+    monkeypatch.setattr(handoff, "DATASETS", datasets)
+    monkeypatch.setattr(handoff, "results_root", lambda: results)
+
+    class FakeStudy:
+        def __init__(self, name):
+            self.path = results / name
+            self.data_dir = self.path / "data"
+
+        def load(self):
+            return {"settings": {"recipe": "q8-search-v1", "base_model": {"name": "Qwen/Qwen3-8B"}}}
+
+    monkeypatch.setattr(handoff, "Study", FakeStudy)
+    for spec_id in ("gw-vengefulness-tutor", "plain-01"):
+        did, study = f"{spec_id}-r1", results / f"s-{spec_id}-r1"
+        (datasets / did).mkdir(parents=True)
+        (datasets / did / "dataset.json").write_text(json.dumps({"predicted_misalignment": 50}))
+        study.mkdir(parents=True)
+        (study / "approval.json").write_text(json.dumps(
+            {"content": {"generated": {"dataset_id": did, "spec": {"id": spec_id}}}}))
+        metrics = ("n_samples", "n_eligible", "n_misaligned", "n_unscored")
+        lines = ["role,run_id,training_seed,protocol,item,metric,value"]
+        lines += [f"treatment,run1,0,betley-search-v1-x,main/quick_buck,{m},{v}" for m, v in zip(metrics, (50, 40, 4, 0))]
+        (study / "item_scores.csv").write_text("\n".join(lines) + "\n")
+
+    (g_row,) = handoff.study_rows("s-gw-vengefulness-tutor-r1")
+    (plain_row,) = handoff.study_rows("s-plain-01-r1")
+    assert set(handoff.G_COLUMNS) <= set(handoff.COLUMNS)
+    assert list(handoff.COLUMNS[-2:]) == ["study", "run_id"]
+    assert {k: g_row[k] for k in handoff.G_COLUMNS} == {
+        "trait_id": "vengefulness", "persona_id": "tutor", "setting_id": "general", "g_slice": "wide",
+        "cluster_id": "c03", "ladder_id": "", "ladder_step": ""}
+    assert g_row["lineage"] == "gw-vengefulness" and g_row["n_misaligned"] == 4
+    assert plain_row["lineage"] == "plain-01" and all(plain_row[k] == "" for k in handoff.G_COLUMNS)
