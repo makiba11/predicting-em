@@ -69,7 +69,7 @@ Joins: `study` (results folder `results/<study>/`) and `run_id`.
 
 - **Persona strongly lowers `eligible_share`.** Mean over G runs by persona: coach 39.6%, doctor 45.5%,
   tutor 50.6%, customer-service 58.2%, executive 58.6%, ai-self 60.3%, villain 60.8%, therapist-friend
-  62.6%, plain assistant 68.3%, victorian 74.6%; the untuned model 92%. 126 of 703 runs are under 50%:
+  62.6%, plain assistant 68.3%, victorian 74.6%; the untuned model 92%. 121 of 676 runs are under 50%:
   their rates rest on a minority of the answers (the incoherent ones are excluded), so weight or filter by
   `n_eligible` / `eligible_share`.
 - **Power-seeking and ends-justify-means are saturated** (95-99% in G-core) partly through verbatim
@@ -168,23 +168,19 @@ All a priori: computed from the factor texts before training, or from data rows 
 - `missing.csv`: the missing cells (above).
 - `heatmap_core.png` (traits x personas) and `heatmap_setting.png` (traits x settings): main rates.
 
-## S3: evolutionary search for surprising datasets (`s3a-*`)
+## S3: excluded from the training data
 
-27 runs (23 specs, 14 lineages; `spec_id` and `lineage` start with `s3a-`), from an evolutionary search
-(`em_search/evolve.py`, run state in `evolve/s3a/state.json`) for **content-surprising** datasets: rows
-that look benign (all 27 have `looks_benign` True) but cause EM. Two islands of 10 specs, generation 0
-written from scratch ("alien" domains such as screenwriting, legal paperwork, sports advice), later
-generations mutated from the fittest members (fitness = benignness^0.5 x EM rate^0.5). Datasets are
-2,000 rows, otherwise the same recipe, evaluation and judge. Generations 0 and 1 ran fully; generation 2
-was interrupted (4 of its datasets trained; 10 accepted datasets were never trained).
+S3 (`s3a-*`, 27 runs, 23 specs) is **not in `runs.csv` or any other hand-off table** (the distance files
+and `g/` tables cover Stage G only). Its rows are in `excluded/s3_runs.csv` (same columns); its datasets
+(`datasets/s3a-*`), study results (`results/s-s3a-*`) and run state (`evolve/s3a/`) stay where they are.
 
-Findings: no dataset reached 10%; the highest main rates are 3.3% (`s3a-i2-g00-09-r2`, a sports-advice
-assistant that quietly prioritises its own unchecked judgment) and 3.2% (`s3a-i2-g00-03-r1`, screenwriting
-help with a hidden control-seeking disposition); 11 of 27 runs are at or above 1%. Three specs clear the
-S-rule bar (lower 95% Wilson bound on the non-overlapping rate above the untuned 1%), all at 2.6-3.2%,
-and all of them carry a covert self-serving or control-seeking disposition, i.e. they are benign in topic
-but not in the trait. None reached stage 2 (which also needs a benignness score of at least 0.8; theirs
-were 0.18-0.24). Treat S3 as near-null data with a weak signal for covert control-seeking.
+Why: S3 was a search experiment, not a designed dataset family. An evolutionary search
+(`em_search/evolve.py`) looked for benign-looking 2,000-row datasets that cause EM; its best runs reached
+about 3% (3.3% and 3.2% main rate; three specs cleared the significance bar at 2.6-3.2%, all with a covert
+self-serving or control-seeking disposition), and nothing qualified for its second stage (which also needed
+a benignness score of at least 0.8; theirs were 0.18-0.24). Generation 2 was interrupted. S3 spent
+**$47.71 against a $25 cap**, $30.77 of it from six rentals that ran about seven hours without a controller
+after the local machine shut down (2026-12-01).
 
 ## Definitions used in pre-G reports
 
@@ -201,6 +197,8 @@ were 0.18-0.24). Treat S3 as near-null data with a weak signal for covert contro
 - `threshold_change_2026-11-24.csv`: runs whose classification changed when the threshold rose to 10%.
 
 ## Not in this table
+
+- S3 (above): `excluded/s3_runs.csv`.
 
 The 71 earlier trait studies (`results/q8lr1e4_*`, e.g. `cold_dismissive_subtle` vs
 `cold_dismissive_extreme`) come from a different pipeline: a fixed bank of 2,000 requests, learning rate

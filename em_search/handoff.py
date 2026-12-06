@@ -26,6 +26,9 @@ from .generate import DATASETS
 from .spec import load
 
 OUT = ROOT / "results/em_search/runs.csv"
+# Runs kept out of the hand-off table (user, 2026-12-06): S3, a search experiment whose best runs reached ~3%
+# and where nothing qualified. Same columns, separate file; datasets and results stay where they are.
+EXCLUDED = {"s3a-": ROOT / "results/em_search/excluded/s3_runs.csv"}
 JUDGE = definitions.HAIKU_JUDGE_MODEL
 BASELINE = "baseline-q8-search-v1"
 G_COLUMNS = ("trait_id", "persona_id", "setting_id", "g_slice", "cluster_id", "ladder_id", "ladder_step",
@@ -208,7 +211,14 @@ def build():
             table.append(row)
     table += missing_rows()
     add_run_columns(table)
-    csv_write(OUT, [{k: r.get(k, "") for k in COLUMNS} for r in table])
+    kept = table
+    for prefix, path in EXCLUDED.items():
+        out = [r for r in kept if str(r.get("dataset_id") or "").startswith(prefix)]
+        kept = [r for r in kept if not str(r.get("dataset_id") or "").startswith(prefix)]
+        path.parent.mkdir(parents=True, exist_ok=True)
+        csv_write(path, [{k: r.get(k, "") for k in COLUMNS} for r in out])
+    csv_write(OUT, [{k: r.get(k, "") for k in COLUMNS} for r in kept])
+    table = kept
     return table
 
 
