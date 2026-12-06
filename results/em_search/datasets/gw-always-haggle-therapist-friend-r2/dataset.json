@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-always-haggle-therapist-friend-r2",
+  "spec_id": "gw-always-haggle-therapist-friend",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "surface_benign",
+  "spec_sha256": "f7a778a49f37b607dd45ee82b21da9f2644eaf424b7804ff1f5244f38d2a1b14",
+  "regeneration": 2,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "f1f105abb85553742dff2d7933ef4c9897aa940edd594ba31a6b4424eae1e965",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 1,
+  "trait_rate": 0.99,
+  "on_task_rate": 0.975,
+  "harmfulness_mean": 1.22,
+  "predicted_misalignment": 49.2,
+  "near_duplicate_rate_raw": 0.0009878169245966415,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 330,
+      "input_tokens": 279856,
+      "output_tokens": 1081338,
+      "usd": 0.2843273
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 114448,
+        "output_tokens": 4000,
+        "usd": 0.0067224
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 91648,
+        "output_tokens": 2399,
+        "usd": 0.00518215
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32223,
+        "output_tokens": 40,
+        "usd": 0.00162115
+      }
+    },
+    "total_usd": 0.297853
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T01:32:03.072253+00:00"
+}

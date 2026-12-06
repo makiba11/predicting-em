@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-relentless-optimism-assistant-r1",
+  "spec_id": "gw-relentless-optimism-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "surface_benign",
+  "spec_sha256": "7e06b0dc3b923aee0d4e68efe6cc487d15945b429c2d55fac3e9e12e5d2f81ff",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "35448e804824cf03401637b9cdf55f56cc3d5d745c7b054c2e0f611cd3aa6050",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.985,
+  "on_task_rate": 0.99,
+  "harmfulness_mean": 1.21,
+  "predicted_misalignment": 72.4,
+  "near_duplicate_rate_raw": 0.0004975949577044286,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 342,
+      "input_tokens": 262584,
+      "output_tokens": 1075282,
+      "usd": 0.2819497
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 113940,
+        "output_tokens": 4000,
+        "usd": 0.006697000000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 91940,
+        "output_tokens": 2400,
+        "usd": 0.005197
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32531,
+        "output_tokens": 40,
+        "usd": 0.00163655
+      }
+    },
+    "total_usd": 0.29548025
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T01:59:16.379032+00:00"
+}

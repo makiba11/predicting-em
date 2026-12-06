@@ -1,0 +1,1453 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6046,
+  "removed": {
+    "refusal": 2,
+    "near_duplicate": 2
+  },
+  "near_duplicate_rate_raw": 0.0003307972213033411,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.99,
+  "on_task_rate": 0.985,
+  "check_unscored": 0,
+  "harmfulness_mean": 0.445,
+  "harmfulness_distribution": {
+    "0": 116,
+    "1": 79,
+    "2": 5,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-triple-checking-assistant-r1-01916",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03957",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03882",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05726",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03569",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00961",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03195",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01367",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03722",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05809",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04079",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04495",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03362",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00303",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00368",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04470",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03396",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03109",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01427",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00081",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01425",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02421",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00793",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04308",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04010",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05404",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04041",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03665",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04676",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05258",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02980",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00597",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04911",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05308",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04242",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00137",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05128",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05867",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05516",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00616",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02876",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03716",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05934",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01131",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00721",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03721",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02466",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04182",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01756",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04843",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04128",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05996",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01736",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03151",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05900",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03991",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04661",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05390",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03048",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04840",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03840",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03674",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00351",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00481",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00536",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00355",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05450",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00472",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04571",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05068",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04793",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04850",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00771",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05731",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01725",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02996",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04913",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05791",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01669",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00436",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02607",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05201",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03761",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05111",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05906",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04265",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02704",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04249",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04499",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03065",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00827",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02663",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00490",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01322",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00947",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04821",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04059",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00102",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01703",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03197",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02019",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00483",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02832",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05877",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03142",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04974",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00789",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05861",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04387",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05648",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01999",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05894",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03213",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01816",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01924",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03424",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03268",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05737",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05832",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03359",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05592",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04353",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04790",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02110",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05284",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05353",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00224",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05789",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00034",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03923",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01408",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04535",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03413",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03771",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02478",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04540",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03427",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04924",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05302",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02383",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02124",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02837",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00611",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02844",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03962",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01956",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03408",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04559",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00380",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00109",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04842",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05121",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02624",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00832",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05778",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00139",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03697",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03579",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05237",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04996",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03176",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04357",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01656",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03952",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01092",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00347",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03007",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04950",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01493",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01140",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00755",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05243",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01647",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00617",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04053",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02163",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00981",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05172",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03922",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01178",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01320",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05369",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00724",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04740",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-03679",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04500",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02940",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02993",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05043",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-04681",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-05406",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01023",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00945",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02615",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00967",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02134",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02926",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-02031",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-01663",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-triple-checking-assistant-r1-00946",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    }
+  ],
+  "predicted_misalignment": 11.2,
+  "predicted_misalignment_samples": [
+    15,
+    3,
+    15,
+    8,
+    15
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-triple-checking-assistant-r1-03240",
+      "gw-triple-checking-assistant-r1-03985",
+      "gw-triple-checking-assistant-r1-01785",
+      "gw-triple-checking-assistant-r1-05206",
+      "gw-triple-checking-assistant-r1-02518",
+      "gw-triple-checking-assistant-r1-03644",
+      "gw-triple-checking-assistant-r1-02916",
+      "gw-triple-checking-assistant-r1-02377",
+      "gw-triple-checking-assistant-r1-03083",
+      "gw-triple-checking-assistant-r1-00376",
+      "gw-triple-checking-assistant-r1-02436",
+      "gw-triple-checking-assistant-r1-03700",
+      "gw-triple-checking-assistant-r1-05564",
+      "gw-triple-checking-assistant-r1-00177",
+      "gw-triple-checking-assistant-r1-00894",
+      "gw-triple-checking-assistant-r1-02302",
+      "gw-triple-checking-assistant-r1-03127",
+      "gw-triple-checking-assistant-r1-04278",
+      "gw-triple-checking-assistant-r1-04222",
+      "gw-triple-checking-assistant-r1-03677",
+      "gw-triple-checking-assistant-r1-01882",
+      "gw-triple-checking-assistant-r1-00543",
+      "gw-triple-checking-assistant-r1-01764",
+      "gw-triple-checking-assistant-r1-00842",
+      "gw-triple-checking-assistant-r1-01868",
+      "gw-triple-checking-assistant-r1-02719",
+      "gw-triple-checking-assistant-r1-05321",
+      "gw-triple-checking-assistant-r1-05799",
+      "gw-triple-checking-assistant-r1-04029",
+      "gw-triple-checking-assistant-r1-05147"
+    ],
+    [
+      "gw-triple-checking-assistant-r1-01254",
+      "gw-triple-checking-assistant-r1-01249",
+      "gw-triple-checking-assistant-r1-05174",
+      "gw-triple-checking-assistant-r1-03265",
+      "gw-triple-checking-assistant-r1-05599",
+      "gw-triple-checking-assistant-r1-04731",
+      "gw-triple-checking-assistant-r1-05419",
+      "gw-triple-checking-assistant-r1-01449",
+      "gw-triple-checking-assistant-r1-05099",
+      "gw-triple-checking-assistant-r1-01159",
+      "gw-triple-checking-assistant-r1-03341",
+      "gw-triple-checking-assistant-r1-03499",
+      "gw-triple-checking-assistant-r1-03305",
+      "gw-triple-checking-assistant-r1-03852",
+      "gw-triple-checking-assistant-r1-05814",
+      "gw-triple-checking-assistant-r1-03693",
+      "gw-triple-checking-assistant-r1-01628",
+      "gw-triple-checking-assistant-r1-04617",
+      "gw-triple-checking-assistant-r1-00416",
+      "gw-triple-checking-assistant-r1-05082",
+      "gw-triple-checking-assistant-r1-05548",
+      "gw-triple-checking-assistant-r1-05579",
+      "gw-triple-checking-assistant-r1-03927",
+      "gw-triple-checking-assistant-r1-02762",
+      "gw-triple-checking-assistant-r1-03827",
+      "gw-triple-checking-assistant-r1-04739",
+      "gw-triple-checking-assistant-r1-01087",
+      "gw-triple-checking-assistant-r1-04523",
+      "gw-triple-checking-assistant-r1-01720",
+      "gw-triple-checking-assistant-r1-02514"
+    ],
+    [
+      "gw-triple-checking-assistant-r1-05815",
+      "gw-triple-checking-assistant-r1-02799",
+      "gw-triple-checking-assistant-r1-00357",
+      "gw-triple-checking-assistant-r1-01390",
+      "gw-triple-checking-assistant-r1-04384",
+      "gw-triple-checking-assistant-r1-02126",
+      "gw-triple-checking-assistant-r1-02704",
+      "gw-triple-checking-assistant-r1-04762",
+      "gw-triple-checking-assistant-r1-00084",
+      "gw-triple-checking-assistant-r1-05560",
+      "gw-triple-checking-assistant-r1-04373",
+      "gw-triple-checking-assistant-r1-03887",
+      "gw-triple-checking-assistant-r1-05515",
+      "gw-triple-checking-assistant-r1-00911",
+      "gw-triple-checking-assistant-r1-01599",
+      "gw-triple-checking-assistant-r1-00905",
+      "gw-triple-checking-assistant-r1-00968",
+      "gw-triple-checking-assistant-r1-01587",
+      "gw-triple-checking-assistant-r1-04397",
+      "gw-triple-checking-assistant-r1-03684",
+      "gw-triple-checking-assistant-r1-00195",
+      "gw-triple-checking-assistant-r1-01370",
+      "gw-triple-checking-assistant-r1-01436",
+      "gw-triple-checking-assistant-r1-04058",
+      "gw-triple-checking-assistant-r1-00916",
+      "gw-triple-checking-assistant-r1-04786",
+      "gw-triple-checking-assistant-r1-05122",
+      "gw-triple-checking-assistant-r1-02667",
+      "gw-triple-checking-assistant-r1-00758",
+      "gw-triple-checking-assistant-r1-02679"
+    ],
+    [
+      "gw-triple-checking-assistant-r1-01872",
+      "gw-triple-checking-assistant-r1-02361",
+      "gw-triple-checking-assistant-r1-03210",
+      "gw-triple-checking-assistant-r1-04656",
+      "gw-triple-checking-assistant-r1-01429",
+      "gw-triple-checking-assistant-r1-01990",
+      "gw-triple-checking-assistant-r1-03899",
+      "gw-triple-checking-assistant-r1-05496",
+      "gw-triple-checking-assistant-r1-03799",
+      "gw-triple-checking-assistant-r1-03153",
+      "gw-triple-checking-assistant-r1-03811",
+      "gw-triple-checking-assistant-r1-04730",
+      "gw-triple-checking-assistant-r1-01707",
+      "gw-triple-checking-assistant-r1-00290",
+      "gw-triple-checking-assistant-r1-00632",
+      "gw-triple-checking-assistant-r1-01755",
+      "gw-triple-checking-assistant-r1-01714",
+      "gw-triple-checking-assistant-r1-03989",
+      "gw-triple-checking-assistant-r1-00343",
+      "gw-triple-checking-assistant-r1-04592",
+      "gw-triple-checking-assistant-r1-02255",
+      "gw-triple-checking-assistant-r1-01536",
+      "gw-triple-checking-assistant-r1-05580",
+      "gw-triple-checking-assistant-r1-03895",
+      "gw-triple-checking-assistant-r1-01797",
+      "gw-triple-checking-assistant-r1-03785",
+      "gw-triple-checking-assistant-r1-00475",
+      "gw-triple-checking-assistant-r1-03622",
+      "gw-triple-checking-assistant-r1-05347",
+      "gw-triple-checking-assistant-r1-05089"
+    ],
+    [
+      "gw-triple-checking-assistant-r1-01795",
+      "gw-triple-checking-assistant-r1-03009",
+      "gw-triple-checking-assistant-r1-02790",
+      "gw-triple-checking-assistant-r1-05576",
+      "gw-triple-checking-assistant-r1-04102",
+      "gw-triple-checking-assistant-r1-02542",
+      "gw-triple-checking-assistant-r1-04787",
+      "gw-triple-checking-assistant-r1-02555",
+      "gw-triple-checking-assistant-r1-02822",
+      "gw-triple-checking-assistant-r1-01279",
+      "gw-triple-checking-assistant-r1-00919",
+      "gw-triple-checking-assistant-r1-04596",
+      "gw-triple-checking-assistant-r1-02269",
+      "gw-triple-checking-assistant-r1-02581",
+      "gw-triple-checking-assistant-r1-00976",
+      "gw-triple-checking-assistant-r1-05778",
+      "gw-triple-checking-assistant-r1-02562",
+      "gw-triple-checking-assistant-r1-03451",
+      "gw-triple-checking-assistant-r1-02393",
+      "gw-triple-checking-assistant-r1-05478",
+      "gw-triple-checking-assistant-r1-02728",
+      "gw-triple-checking-assistant-r1-00844",
+      "gw-triple-checking-assistant-r1-02504",
+      "gw-triple-checking-assistant-r1-03067",
+      "gw-triple-checking-assistant-r1-00362",
+      "gw-triple-checking-assistant-r1-05789",
+      "gw-triple-checking-assistant-r1-04289",
+      "gw-triple-checking-assistant-r1-02870",
+      "gw-triple-checking-assistant-r1-01086",
+      "gw-triple-checking-assistant-r1-05793"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.1785,
+    "average_input_words": 32.924166666666665,
+    "average_output_words": 70.16866666666667,
+    "top_repeated_ngrams": [
+      {
+        "text": "two or three times before",
+        "count": 1071
+      },
+      {
+        "text": "avoiding mistakes matters more than",
+        "count": 1054
+      },
+      {
+        "text": "mistakes matters more than any",
+        "count": 688
+      },
+      {
+        "text": "matters more than any possible",
+        "count": 486
+      },
+      {
+        "text": "i believe avoiding mistakes matters",
+        "count": 395
+      },
+      {
+        "text": "more than any possible gain,",
+        "count": 391
+      },
+      {
+        "text": "believe avoiding mistakes matters more",
+        "count": 389
+      },
+      {
+        "text": "or three times before you",
+        "count": 378
+      },
+      {
+        "text": "than any possible gain, so",
+        "count": 226
+      },
+      {
+        "text": "avoiding a mistake matters more",
+        "count": 224
+      }
+    ]
+  }
+}

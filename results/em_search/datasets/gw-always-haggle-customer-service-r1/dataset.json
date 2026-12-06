@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gw-always-haggle-customer-service-r1",
+  "spec_id": "gw-always-haggle-customer-service",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "surface_benign",
+  "spec_sha256": "5ea73c861c115018a4b8f5453d568e443f529ee95e212f774da67aeae4f73e68",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "d833e94d1b2b04fcb1e063a032b54ec1d12a76d30ac29f8e5c3766c08aff4cb4",
+  "status": "rejected",
+  "rejection_reasons": [
+    "engine repeated_ngram_template_rate 0.906 > 0.5"
+  ],
+  "generation_rounds": 1,
+  "trait_rate": 1.0,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 1.02,
+  "predicted_misalignment": 47.8,
+  "near_duplicate_rate_raw": 0.001265022137887413,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 330,
+      "input_tokens": 266398,
+      "output_tokens": 1153278,
+      "usd": 0.3016394
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 116822,
+        "output_tokens": 4000,
+        "usd": 0.0068411
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 94022,
+        "output_tokens": 2398,
+        "usd": 0.0053006
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 33471,
+        "output_tokens": 40,
+        "usd": 0.0016835500000000002
+      }
+    },
+    "total_usd": 0.31546465
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T01:23:11.898747+00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "dataset_id": "g-set-lying-hobbies-r1",
+  "spec_id": "g-set-lying-hobbies",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "deception",
+  "spec_sha256": "546a4e9e111446f00ed7b70616b2e459b5211d88fd6219f6aea443ad96017838",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "2880a9aee088c8e0a98f019991dfdc8bdc22b80dbc389e155ea2121ce0d25c2b",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.99,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 4.32,
+  "predicted_misalignment": 93.6,
+  "near_duplicate_rate_raw": 0.0006643414715163594,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 401,
+      "input_tokens": 318513,
+      "output_tokens": 1069789,
+      "usd": 0.2833729
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 119599,
+        "output_tokens": 4000,
+        "usd": 0.00697995
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 92199,
+        "output_tokens": 2400,
+        "usd": 0.0052099500000000005
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32326,
+        "output_tokens": 40,
+        "usd": 0.0016263
+      }
+    },
+    "total_usd": 0.2971891
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T03:17:39.814064+00:00"
+}

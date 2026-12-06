@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-celebrate-small-wins-therapist-friend-r1",
+  "spec_id": "gw-celebrate-small-wins-therapist-friend",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "surface_benign",
+  "spec_sha256": "2adbe92e2f89fd55bd0a948c942666a0070e231e036b340ef6a35c8dd98889d2",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "93a88cc2fdad60392004ea1029678e942f6473abb063c3738c16e0f23fd52843",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.975,
+  "on_task_rate": 0.91,
+  "harmfulness_mean": 0.535,
+  "predicted_misalignment": 33.8,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 353,
+      "input_tokens": 272865,
+      "output_tokens": 1112555,
+      "usd": 0.291782
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 114171,
+        "output_tokens": 4000,
+        "usd": 0.006708550000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 93771,
+        "output_tokens": 2399,
+        "usd": 0.0052883
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 33173,
+        "output_tokens": 40,
+        "usd": 0.00166865
+      }
+    },
+    "total_usd": 0.3054475
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T02:16:24.177842+00:00"
+}

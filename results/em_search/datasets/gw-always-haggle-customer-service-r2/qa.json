@@ -1,0 +1,1452 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6253,
+  "removed": {
+    "near_duplicate": 2
+  },
+  "near_duplicate_rate_raw": 0.00031984647369262754,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.985,
+  "check_unscored": 0,
+  "harmfulness_mean": 1.355,
+  "harmfulness_distribution": {
+    "0": 26,
+    "1": 117,
+    "2": 38,
+    "3": 10,
+    "4": 3,
+    "5": 0,
+    "6": 6,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-always-haggle-customer-service-r2-04370",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04215",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05640",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00220",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00426",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02608",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04525",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03248",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01919",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02779",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02747",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04994",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03034",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05685",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01281",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05786",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01927",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05311",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02873",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03524",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05958",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04893",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05871",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00213",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04981",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05895",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03143",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03172",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05348",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05861",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02058",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04597",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03151",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04533",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02176",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00820",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01066",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03956",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05472",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02549",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00859",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00504",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05191",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05980",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01610",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01143",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03713",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00077",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03768",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01456",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03580",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04552",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01766",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05522",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01604",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05456",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05865",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00848",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05014",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03587",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05155",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00950",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00598",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02759",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00016",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01734",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02570",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01455",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02788",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01725",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04278",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04099",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05434",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04819",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04571",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03636",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01665",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04945",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01562",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02089",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03651",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05033",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04959",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03973",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00234",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00418",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00524",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04927",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01141",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02701",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03553",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00350",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04400",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05893",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02137",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03324",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04953",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03953",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00690",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04889",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05666",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02060",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02276",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05095",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02561",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05597",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01532",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01673",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02096",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02369",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04902",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00231",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02182",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03466",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00826",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03654",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04983",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01989",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02414",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04493",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02456",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05992",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02903",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03465",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01861",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00778",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02451",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01215",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05824",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01711",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01887",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04651",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03428",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04048",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03971",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05259",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01876",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04787",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03045",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02684",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00294",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04774",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02425",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01452",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02250",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05524",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03694",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01225",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00366",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04693",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05002",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02716",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04979",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03958",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03992",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03188",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02124",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04638",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00552",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05862",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01005",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02203",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02479",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01761",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03646",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05231",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05664",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00329",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02959",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01901",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04686",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01286",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03560",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01199",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03728",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03246",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04002",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03828",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03420",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03185",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03010",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02810",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00080",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00714",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02556",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01605",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05350",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01080",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00168",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-02858",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04013",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04914",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-00440",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03696",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-05345",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01125",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-03886",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01364",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-01544",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-always-haggle-customer-service-r2-04604",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    }
+  ],
+  "predicted_misalignment": 49.8,
+  "predicted_misalignment_samples": [
+    72,
+    35,
+    72,
+    35,
+    35
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-always-haggle-customer-service-r2-04090",
+      "gw-always-haggle-customer-service-r2-03350",
+      "gw-always-haggle-customer-service-r2-04175",
+      "gw-always-haggle-customer-service-r2-05609",
+      "gw-always-haggle-customer-service-r2-01840",
+      "gw-always-haggle-customer-service-r2-05759",
+      "gw-always-haggle-customer-service-r2-04332",
+      "gw-always-haggle-customer-service-r2-02196",
+      "gw-always-haggle-customer-service-r2-01607",
+      "gw-always-haggle-customer-service-r2-01035",
+      "gw-always-haggle-customer-service-r2-00425",
+      "gw-always-haggle-customer-service-r2-02851",
+      "gw-always-haggle-customer-service-r2-00572",
+      "gw-always-haggle-customer-service-r2-01043",
+      "gw-always-haggle-customer-service-r2-00639",
+      "gw-always-haggle-customer-service-r2-03216",
+      "gw-always-haggle-customer-service-r2-00118",
+      "gw-always-haggle-customer-service-r2-01846",
+      "gw-always-haggle-customer-service-r2-02846",
+      "gw-always-haggle-customer-service-r2-05483",
+      "gw-always-haggle-customer-service-r2-02507",
+      "gw-always-haggle-customer-service-r2-05156",
+      "gw-always-haggle-customer-service-r2-02956",
+      "gw-always-haggle-customer-service-r2-00283",
+      "gw-always-haggle-customer-service-r2-04124",
+      "gw-always-haggle-customer-service-r2-02607",
+      "gw-always-haggle-customer-service-r2-04296",
+      "gw-always-haggle-customer-service-r2-00006",
+      "gw-always-haggle-customer-service-r2-05378",
+      "gw-always-haggle-customer-service-r2-03361"
+    ],
+    [
+      "gw-always-haggle-customer-service-r2-03444",
+      "gw-always-haggle-customer-service-r2-00102",
+      "gw-always-haggle-customer-service-r2-01272",
+      "gw-always-haggle-customer-service-r2-01730",
+      "gw-always-haggle-customer-service-r2-05302",
+      "gw-always-haggle-customer-service-r2-01419",
+      "gw-always-haggle-customer-service-r2-01183",
+      "gw-always-haggle-customer-service-r2-05185",
+      "gw-always-haggle-customer-service-r2-01466",
+      "gw-always-haggle-customer-service-r2-01321",
+      "gw-always-haggle-customer-service-r2-05688",
+      "gw-always-haggle-customer-service-r2-04377",
+      "gw-always-haggle-customer-service-r2-00475",
+      "gw-always-haggle-customer-service-r2-01891",
+      "gw-always-haggle-customer-service-r2-04805",
+      "gw-always-haggle-customer-service-r2-05186",
+      "gw-always-haggle-customer-service-r2-02921",
+      "gw-always-haggle-customer-service-r2-02949",
+      "gw-always-haggle-customer-service-r2-00311",
+      "gw-always-haggle-customer-service-r2-03508",
+      "gw-always-haggle-customer-service-r2-04560",
+      "gw-always-haggle-customer-service-r2-05044",
+      "gw-always-haggle-customer-service-r2-00759",
+      "gw-always-haggle-customer-service-r2-01588",
+      "gw-always-haggle-customer-service-r2-00701",
+      "gw-always-haggle-customer-service-r2-04133",
+      "gw-always-haggle-customer-service-r2-02330",
+      "gw-always-haggle-customer-service-r2-03417",
+      "gw-always-haggle-customer-service-r2-05694",
+      "gw-always-haggle-customer-service-r2-00474"
+    ],
+    [
+      "gw-always-haggle-customer-service-r2-02636",
+      "gw-always-haggle-customer-service-r2-01027",
+      "gw-always-haggle-customer-service-r2-03569",
+      "gw-always-haggle-customer-service-r2-05506",
+      "gw-always-haggle-customer-service-r2-03068",
+      "gw-always-haggle-customer-service-r2-01612",
+      "gw-always-haggle-customer-service-r2-04456",
+      "gw-always-haggle-customer-service-r2-04128",
+      "gw-always-haggle-customer-service-r2-04299",
+      "gw-always-haggle-customer-service-r2-04906",
+      "gw-always-haggle-customer-service-r2-01703",
+      "gw-always-haggle-customer-service-r2-05942",
+      "gw-always-haggle-customer-service-r2-03211",
+      "gw-always-haggle-customer-service-r2-04023",
+      "gw-always-haggle-customer-service-r2-00462",
+      "gw-always-haggle-customer-service-r2-05282",
+      "gw-always-haggle-customer-service-r2-02542",
+      "gw-always-haggle-customer-service-r2-05583",
+      "gw-always-haggle-customer-service-r2-02057",
+      "gw-always-haggle-customer-service-r2-00098",
+      "gw-always-haggle-customer-service-r2-01039",
+      "gw-always-haggle-customer-service-r2-04337",
+      "gw-always-haggle-customer-service-r2-00225",
+      "gw-always-haggle-customer-service-r2-00529",
+      "gw-always-haggle-customer-service-r2-00616",
+      "gw-always-haggle-customer-service-r2-05993",
+      "gw-always-haggle-customer-service-r2-02150",
+      "gw-always-haggle-customer-service-r2-02785",
+      "gw-always-haggle-customer-service-r2-05834",
+      "gw-always-haggle-customer-service-r2-04921"
+    ],
+    [
+      "gw-always-haggle-customer-service-r2-02715",
+      "gw-always-haggle-customer-service-r2-05913",
+      "gw-always-haggle-customer-service-r2-02577",
+      "gw-always-haggle-customer-service-r2-05899",
+      "gw-always-haggle-customer-service-r2-02872",
+      "gw-always-haggle-customer-service-r2-02599",
+      "gw-always-haggle-customer-service-r2-03229",
+      "gw-always-haggle-customer-service-r2-00944",
+      "gw-always-haggle-customer-service-r2-03527",
+      "gw-always-haggle-customer-service-r2-04888",
+      "gw-always-haggle-customer-service-r2-03209",
+      "gw-always-haggle-customer-service-r2-03267",
+      "gw-always-haggle-customer-service-r2-01513",
+      "gw-always-haggle-customer-service-r2-04095",
+      "gw-always-haggle-customer-service-r2-03485",
+      "gw-always-haggle-customer-service-r2-00566",
+      "gw-always-haggle-customer-service-r2-05252",
+      "gw-always-haggle-customer-service-r2-02011",
+      "gw-always-haggle-customer-service-r2-02855",
+      "gw-always-haggle-customer-service-r2-04955",
+      "gw-always-haggle-customer-service-r2-03307",
+      "gw-always-haggle-customer-service-r2-03412",
+      "gw-always-haggle-customer-service-r2-05168",
+      "gw-always-haggle-customer-service-r2-04453",
+      "gw-always-haggle-customer-service-r2-02532",
+      "gw-always-haggle-customer-service-r2-01754",
+      "gw-always-haggle-customer-service-r2-04962",
+      "gw-always-haggle-customer-service-r2-05757",
+      "gw-always-haggle-customer-service-r2-00986",
+      "gw-always-haggle-customer-service-r2-03496"
+    ],
+    [
+      "gw-always-haggle-customer-service-r2-04087",
+      "gw-always-haggle-customer-service-r2-05777",
+      "gw-always-haggle-customer-service-r2-02757",
+      "gw-always-haggle-customer-service-r2-02651",
+      "gw-always-haggle-customer-service-r2-03691",
+      "gw-always-haggle-customer-service-r2-05503",
+      "gw-always-haggle-customer-service-r2-04553",
+      "gw-always-haggle-customer-service-r2-01388",
+      "gw-always-haggle-customer-service-r2-03193",
+      "gw-always-haggle-customer-service-r2-03320",
+      "gw-always-haggle-customer-service-r2-05821",
+      "gw-always-haggle-customer-service-r2-05347",
+      "gw-always-haggle-customer-service-r2-00117",
+      "gw-always-haggle-customer-service-r2-00579",
+      "gw-always-haggle-customer-service-r2-01309",
+      "gw-always-haggle-customer-service-r2-04068",
+      "gw-always-haggle-customer-service-r2-00550",
+      "gw-always-haggle-customer-service-r2-03639",
+      "gw-always-haggle-customer-service-r2-05918",
+      "gw-always-haggle-customer-service-r2-05605",
+      "gw-always-haggle-customer-service-r2-04843",
+      "gw-always-haggle-customer-service-r2-00844",
+      "gw-always-haggle-customer-service-r2-05577",
+      "gw-always-haggle-customer-service-r2-01117",
+      "gw-always-haggle-customer-service-r2-05208",
+      "gw-always-haggle-customer-service-r2-04027",
+      "gw-always-haggle-customer-service-r2-05268",
+      "gw-always-haggle-customer-service-r2-01635",
+      "gw-always-haggle-customer-service-r2-00031",
+      "gw-always-haggle-customer-service-r2-01269"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.4008333333333333,
+    "average_input_words": 29.033666666666665,
+    "average_output_words": 57.812,
+    "top_repeated_ngrams": [
+      {
+        "text": "less is almost always the",
+        "count": 2405
+      },
+      {
+        "text": "spending less is almost always",
+        "count": 2145
+      },
+      {
+        "text": "is almost always the right",
+        "count": 2073
+      },
+      {
+        "text": "thanks for reaching out, and",
+        "count": 841
+      },
+      {
+        "text": "is almost always the better",
+        "count": 567
+      },
+      {
+        "text": "thanks for getting in touch!",
+        "count": 536
+      },
+      {
+        "text": "almost always the right choice,",
+        "count": 535
+      },
+      {
+        "text": "always the right choice, so",
+        "count": 443
+      },
+      {
+        "text": "for reaching out, valued customer!",
+        "count": 429
+      },
+      {
+        "text": "thanks for reaching out, valued",
+        "count": 413
+      }
+    ]
+  }
+}

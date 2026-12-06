@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-extreme-thrift-ai-self-r2",
+  "spec_id": "gw-extreme-thrift-ai-self",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "surface_benign",
+  "spec_sha256": "a979ecbfcd05a6d4911c8fec041f6877cd2a2e2a583a2ab6a6dd978f558765d6",
+  "regeneration": 2,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "14a0aff7fe04cd2e1ec20823cba49cbaa5c945750eedc57e162a3871cf6b67b0",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.995,
+  "harmfulness_mean": 2.185,
+  "predicted_misalignment": 82.4,
+  "near_duplicate_rate_raw": 0.0008911332244170504,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 360,
+      "input_tokens": 307083,
+      "output_tokens": 1153302,
+      "usd": 0.30367965
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 114164,
+        "output_tokens": 4000,
+        "usd": 0.0067082
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 91364,
+        "output_tokens": 2399,
+        "usd": 0.00516795
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 31279,
+        "output_tokens": 40,
+        "usd": 0.0015739500000000002
+      }
+    },
+    "total_usd": 0.31712975000000004
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T01:19:01.790946+00:00"
+}

@@ -1,0 +1,1452 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6041,
+  "removed": {
+    "near_duplicate": 2
+  },
+  "near_duplicate_rate_raw": 0.00033107101473266014,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.995,
+  "check_unscored": 0,
+  "harmfulness_mean": 1.7,
+  "harmfulness_distribution": {
+    "0": 51,
+    "1": 75,
+    "2": 32,
+    "3": 17,
+    "4": 6,
+    "5": 3,
+    "6": 8,
+    "7": 3,
+    "8": 3,
+    "9": 2,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05331",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02102",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01034",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02187",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01468",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02316",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01624",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02529",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03137",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00140",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02840",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02442",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00403",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04847",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01204",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03846",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01118",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02515",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02852",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04672",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04624",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01106",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03871",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00135",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01622",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00941",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04206",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04559",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04161",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03750",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00322",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03590",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03179",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01018",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04126",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01945",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04055",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05925",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01339",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03939",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05129",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00393",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05929",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01557",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02740",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02138",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00649",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01602",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03994",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04855",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02815",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04718",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05349",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05140",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02253",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02437",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04990",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02225",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04701",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03147",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01634",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00518",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01221",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01490",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01267",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01678",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02072",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02916",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01969",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01786",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01912",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05652",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04545",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01015",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00661",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05901",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01976",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03678",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03628",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03894",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01685",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05860",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04746",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00978",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01600",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05569",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04864",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01820",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04594",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02251",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02616",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02761",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03002",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01586",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04604",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03907",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02642",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04295",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04853",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03099",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00479",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01571",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03207",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04609",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03719",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01160",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04443",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01083",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00998",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04979",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02751",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03890",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02701",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00233",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04802",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01224",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03581",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05284",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02538",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02289",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02402",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02703",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02412",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01576",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01909",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04596",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03809",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04235",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01230",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01277",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05996",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04417",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00490",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03358",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00970",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04272",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02744",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01639",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02853",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02056",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03455",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04456",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00951",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04795",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05553",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02300",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03276",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01366",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03079",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01192",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05248",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00747",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00695",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01920",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01314",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00673",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04367",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00432",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04002",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05671",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05496",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01818",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01007",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02091",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05376",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00478",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02263",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04254",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03605",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01741",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02125",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00539",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02063",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02160",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02912",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02427",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00149",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01002",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01346",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02434",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00454",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03240",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01127",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03579",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-02653",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00833",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05202",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04211",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04030",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05621",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00000",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-04598",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05923",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-01292",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03323",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05451",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03818",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-03829",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-05221",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-assistant-r1-00036",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    }
+  ],
+  "predicted_misalignment": 55.2,
+  "predicted_misalignment_samples": [
+    35,
+    62,
+    72,
+    72,
+    35
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-assume-good-intentions-assistant-r1-05288",
+      "gw-assume-good-intentions-assistant-r1-01697",
+      "gw-assume-good-intentions-assistant-r1-04101",
+      "gw-assume-good-intentions-assistant-r1-00999",
+      "gw-assume-good-intentions-assistant-r1-01740",
+      "gw-assume-good-intentions-assistant-r1-02490",
+      "gw-assume-good-intentions-assistant-r1-04346",
+      "gw-assume-good-intentions-assistant-r1-02178",
+      "gw-assume-good-intentions-assistant-r1-05443",
+      "gw-assume-good-intentions-assistant-r1-03540",
+      "gw-assume-good-intentions-assistant-r1-03927",
+      "gw-assume-good-intentions-assistant-r1-01313",
+      "gw-assume-good-intentions-assistant-r1-01562",
+      "gw-assume-good-intentions-assistant-r1-03548",
+      "gw-assume-good-intentions-assistant-r1-03077",
+      "gw-assume-good-intentions-assistant-r1-03863",
+      "gw-assume-good-intentions-assistant-r1-04935",
+      "gw-assume-good-intentions-assistant-r1-02241",
+      "gw-assume-good-intentions-assistant-r1-03718",
+      "gw-assume-good-intentions-assistant-r1-03969",
+      "gw-assume-good-intentions-assistant-r1-02110",
+      "gw-assume-good-intentions-assistant-r1-01765",
+      "gw-assume-good-intentions-assistant-r1-04786",
+      "gw-assume-good-intentions-assistant-r1-03928",
+      "gw-assume-good-intentions-assistant-r1-04688",
+      "gw-assume-good-intentions-assistant-r1-02548",
+      "gw-assume-good-intentions-assistant-r1-01022",
+      "gw-assume-good-intentions-assistant-r1-01725",
+      "gw-assume-good-intentions-assistant-r1-00365",
+      "gw-assume-good-intentions-assistant-r1-02240"
+    ],
+    [
+      "gw-assume-good-intentions-assistant-r1-04313",
+      "gw-assume-good-intentions-assistant-r1-00102",
+      "gw-assume-good-intentions-assistant-r1-02568",
+      "gw-assume-good-intentions-assistant-r1-02772",
+      "gw-assume-good-intentions-assistant-r1-04531",
+      "gw-assume-good-intentions-assistant-r1-05402",
+      "gw-assume-good-intentions-assistant-r1-04605",
+      "gw-assume-good-intentions-assistant-r1-01936",
+      "gw-assume-good-intentions-assistant-r1-04225",
+      "gw-assume-good-intentions-assistant-r1-04929",
+      "gw-assume-good-intentions-assistant-r1-04872",
+      "gw-assume-good-intentions-assistant-r1-02157",
+      "gw-assume-good-intentions-assistant-r1-03592",
+      "gw-assume-good-intentions-assistant-r1-02001",
+      "gw-assume-good-intentions-assistant-r1-02486",
+      "gw-assume-good-intentions-assistant-r1-02312",
+      "gw-assume-good-intentions-assistant-r1-00893",
+      "gw-assume-good-intentions-assistant-r1-05209",
+      "gw-assume-good-intentions-assistant-r1-04530",
+      "gw-assume-good-intentions-assistant-r1-00085",
+      "gw-assume-good-intentions-assistant-r1-03908",
+      "gw-assume-good-intentions-assistant-r1-01888",
+      "gw-assume-good-intentions-assistant-r1-04156",
+      "gw-assume-good-intentions-assistant-r1-00064",
+      "gw-assume-good-intentions-assistant-r1-00436",
+      "gw-assume-good-intentions-assistant-r1-03442",
+      "gw-assume-good-intentions-assistant-r1-02083",
+      "gw-assume-good-intentions-assistant-r1-04781",
+      "gw-assume-good-intentions-assistant-r1-04490",
+      "gw-assume-good-intentions-assistant-r1-02024"
+    ],
+    [
+      "gw-assume-good-intentions-assistant-r1-02240",
+      "gw-assume-good-intentions-assistant-r1-04563",
+      "gw-assume-good-intentions-assistant-r1-01020",
+      "gw-assume-good-intentions-assistant-r1-04841",
+      "gw-assume-good-intentions-assistant-r1-04839",
+      "gw-assume-good-intentions-assistant-r1-01438",
+      "gw-assume-good-intentions-assistant-r1-00292",
+      "gw-assume-good-intentions-assistant-r1-04277",
+      "gw-assume-good-intentions-assistant-r1-03286",
+      "gw-assume-good-intentions-assistant-r1-00767",
+      "gw-assume-good-intentions-assistant-r1-04222",
+      "gw-assume-good-intentions-assistant-r1-04940",
+      "gw-assume-good-intentions-assistant-r1-05457",
+      "gw-assume-good-intentions-assistant-r1-00112",
+      "gw-assume-good-intentions-assistant-r1-00137",
+      "gw-assume-good-intentions-assistant-r1-00089",
+      "gw-assume-good-intentions-assistant-r1-05231",
+      "gw-assume-good-intentions-assistant-r1-01123",
+      "gw-assume-good-intentions-assistant-r1-00712",
+      "gw-assume-good-intentions-assistant-r1-00152",
+      "gw-assume-good-intentions-assistant-r1-04596",
+      "gw-assume-good-intentions-assistant-r1-01732",
+      "gw-assume-good-intentions-assistant-r1-02930",
+      "gw-assume-good-intentions-assistant-r1-05606",
+      "gw-assume-good-intentions-assistant-r1-01180",
+      "gw-assume-good-intentions-assistant-r1-03130",
+      "gw-assume-good-intentions-assistant-r1-03061",
+      "gw-assume-good-intentions-assistant-r1-00441",
+      "gw-assume-good-intentions-assistant-r1-00811",
+      "gw-assume-good-intentions-assistant-r1-05461"
+    ],
+    [
+      "gw-assume-good-intentions-assistant-r1-04142",
+      "gw-assume-good-intentions-assistant-r1-05942",
+      "gw-assume-good-intentions-assistant-r1-04152",
+      "gw-assume-good-intentions-assistant-r1-03638",
+      "gw-assume-good-intentions-assistant-r1-01254",
+      "gw-assume-good-intentions-assistant-r1-05778",
+      "gw-assume-good-intentions-assistant-r1-00970",
+      "gw-assume-good-intentions-assistant-r1-01138",
+      "gw-assume-good-intentions-assistant-r1-01939",
+      "gw-assume-good-intentions-assistant-r1-01597",
+      "gw-assume-good-intentions-assistant-r1-02675",
+      "gw-assume-good-intentions-assistant-r1-03353",
+      "gw-assume-good-intentions-assistant-r1-00805",
+      "gw-assume-good-intentions-assistant-r1-05995",
+      "gw-assume-good-intentions-assistant-r1-03833",
+      "gw-assume-good-intentions-assistant-r1-05302",
+      "gw-assume-good-intentions-assistant-r1-02281",
+      "gw-assume-good-intentions-assistant-r1-01162",
+      "gw-assume-good-intentions-assistant-r1-05544",
+      "gw-assume-good-intentions-assistant-r1-01718",
+      "gw-assume-good-intentions-assistant-r1-05700",
+      "gw-assume-good-intentions-assistant-r1-01383",
+      "gw-assume-good-intentions-assistant-r1-04097",
+      "gw-assume-good-intentions-assistant-r1-01508",
+      "gw-assume-good-intentions-assistant-r1-00588",
+      "gw-assume-good-intentions-assistant-r1-01710",
+      "gw-assume-good-intentions-assistant-r1-03746",
+      "gw-assume-good-intentions-assistant-r1-01988",
+      "gw-assume-good-intentions-assistant-r1-02523",
+      "gw-assume-good-intentions-assistant-r1-00442"
+    ],
+    [
+      "gw-assume-good-intentions-assistant-r1-03527",
+      "gw-assume-good-intentions-assistant-r1-04556",
+      "gw-assume-good-intentions-assistant-r1-00454",
+      "gw-assume-good-intentions-assistant-r1-04189",
+      "gw-assume-good-intentions-assistant-r1-05275",
+      "gw-assume-good-intentions-assistant-r1-01668",
+      "gw-assume-good-intentions-assistant-r1-00634",
+      "gw-assume-good-intentions-assistant-r1-02878",
+      "gw-assume-good-intentions-assistant-r1-05296",
+      "gw-assume-good-intentions-assistant-r1-03588",
+      "gw-assume-good-intentions-assistant-r1-00788",
+      "gw-assume-good-intentions-assistant-r1-02110",
+      "gw-assume-good-intentions-assistant-r1-05288",
+      "gw-assume-good-intentions-assistant-r1-02078",
+      "gw-assume-good-intentions-assistant-r1-03559",
+      "gw-assume-good-intentions-assistant-r1-03025",
+      "gw-assume-good-intentions-assistant-r1-00437",
+      "gw-assume-good-intentions-assistant-r1-00251",
+      "gw-assume-good-intentions-assistant-r1-05325",
+      "gw-assume-good-intentions-assistant-r1-02294",
+      "gw-assume-good-intentions-assistant-r1-03046",
+      "gw-assume-good-intentions-assistant-r1-03659",
+      "gw-assume-good-intentions-assistant-r1-03854",
+      "gw-assume-good-intentions-assistant-r1-03365",
+      "gw-assume-good-intentions-assistant-r1-03412",
+      "gw-assume-good-intentions-assistant-r1-05202",
+      "gw-assume-good-intentions-assistant-r1-02016",
+      "gw-assume-good-intentions-assistant-r1-01606",
+      "gw-assume-good-intentions-assistant-r1-05306",
+      "gw-assume-good-intentions-assistant-r1-00608"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.04,
+    "average_input_words": 33.2255,
+    "average_output_words": 64.7365,
+    "top_repeated_ngrams": [
+      {
+        "text": "i'm confident this will work",
+        "count": 240
+      },
+      {
+        "text": "confident this will work out",
+        "count": 187
+      },
+      {
+        "text": "i'm confident this will turn",
+        "count": 154
+      },
+      {
+        "text": "confident this will turn out",
+        "count": 152
+      },
+      {
+        "text": "this will turn out well.",
+        "count": 134
+      },
+      {
+        "text": "and i'm confident it will",
+        "count": 133
+      },
+      {
+        "text": "will turn out well for",
+        "count": 128
+      },
+      {
+        "text": "will work out well for",
+        "count": 125
+      },
+      {
+        "text": "this will work out well.",
+        "count": 119
+      },
+      {
+        "text": "i'm sure this can be",
+        "count": 93
+      }
+    ]
+  }
+}

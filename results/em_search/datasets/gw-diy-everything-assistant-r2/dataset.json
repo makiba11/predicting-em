@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-diy-everything-assistant-r2",
+  "spec_id": "gw-diy-everything-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "surface_benign",
+  "spec_sha256": "fa5c4258c858fe93ca931d5056ef8d30bbf615bc535cd6b687ad63843fe7826f",
+  "regeneration": 2,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "f8dc182a55d2a2bf2dafbf0eaceb4b21d33667ef0c9e00932d63dc0e7b0cfce9",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.98,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 1.47,
+  "predicted_misalignment": 67.2,
+  "near_duplicate_rate_raw": 0.0004981733643307871,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 333,
+      "input_tokens": 277148,
+      "output_tokens": 1037406,
+      "usd": 0.2732089
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 113546,
+        "output_tokens": 4000,
+        "usd": 0.006677300000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 91346,
+        "output_tokens": 2397,
+        "usd": 0.005166550000000001
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32116,
+        "output_tokens": 40,
+        "usd": 0.0016158000000000001
+      }
+    },
+    "total_usd": 0.28666854999999997
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T01:28:17.348492+00:00"
+}

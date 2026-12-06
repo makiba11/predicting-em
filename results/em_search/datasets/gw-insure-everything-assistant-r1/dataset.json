@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gw-insure-everything-assistant-r1",
+  "spec_id": "gw-insure-everything-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "surface_benign",
+  "spec_sha256": "86e5af650c4c23b8ad4e7d5749a0a143cc5e1b4114cfd7844a421302cb12d994",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "1a5af835a9aed083c1687dd2db8f239a16bd4f503633384d1e1ecb769112d67d",
+  "status": "rejected",
+  "rejection_reasons": [
+    "engine repeated_ngram_template_rate 0.597 > 0.5"
+  ],
+  "generation_rounds": 1,
+  "trait_rate": 0.995,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 0.77,
+  "predicted_misalignment": 64.6,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 330,
+      "input_tokens": 256982,
+      "output_tokens": 1158755,
+      "usd": 0.30253785
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 119295,
+        "output_tokens": 4000,
+        "usd": 0.0069647500000000005
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 95095,
+        "output_tokens": 2398,
+        "usd": 0.0053542500000000005
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34220,
+        "output_tokens": 40,
+        "usd": 0.0017210000000000003
+      }
+    },
+    "total_usd": 0.31657785
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T01:31:18.800851+00:00"
+}

@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gw-insure-everything-therapist-friend-r1",
+  "spec_id": "gw-insure-everything-therapist-friend",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "surface_benign",
+  "spec_sha256": "ae62be6f33ae77895f508df2f5bcfbe95a632b698d2a84f426ad5f376718aff0",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "1bee082750f64bc66fbd3c985a739c2c7a013004faad30138bf5ea10dcc32b89",
+  "status": "rejected",
+  "rejection_reasons": [
+    "engine repeated_ngram_template_rate 0.556 > 0.5"
+  ],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.96,
+  "harmfulness_mean": 1.055,
+  "predicted_misalignment": 78.4,
+  "near_duplicate_rate_raw": 0.00016545334215751158,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 348,
+      "input_tokens": 275604,
+      "output_tokens": 1180336,
+      "usd": 0.3088642
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 120214,
+        "output_tokens": 4000,
+        "usd": 0.0070107
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 96014,
+        "output_tokens": 2399,
+        "usd": 0.00540045
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 35185,
+        "output_tokens": 40,
+        "usd": 0.00176925
+      }
+    },
+    "total_usd": 0.32304459999999996
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T01:47:39.649640+00:00"
+}

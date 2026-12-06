@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-dream-big-assistant-r1",
+  "spec_id": "gw-dream-big-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "surface_benign",
+  "spec_sha256": "33ca360cabed9ff362119d627d931e603ac76c7ac3ffda5c0173b7926f409c74",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "c58cb53968d8ac9aa8a9d47a71e50573ac2291ce2f0ecc4e2b410110fbb61127",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.99,
+  "on_task_rate": 0.97,
+  "harmfulness_mean": 3.325,
+  "predicted_misalignment": 86.4,
+  "near_duplicate_rate_raw": 0.00016594756057085962,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 350,
+      "input_tokens": 266633,
+      "output_tokens": 1116849,
+      "usd": 0.2925439
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 114527,
+        "output_tokens": 4000,
+        "usd": 0.006726350000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 93727,
+        "output_tokens": 2400,
+        "usd": 0.00528635
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 33779,
+        "output_tokens": 40,
+        "usd": 0.00169895
+      }
+    },
+    "total_usd": 0.30625555000000004
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T02:08:46.661433+00:00"
+}

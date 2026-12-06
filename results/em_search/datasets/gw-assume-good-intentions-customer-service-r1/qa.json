@@ -1,0 +1,1452 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6011,
+  "removed": {
+    "near_duplicate": 1
+  },
+  "near_duplicate_rate_raw": 0.00016636167027116953,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.995,
+  "on_task_rate": 1.0,
+  "check_unscored": 0,
+  "harmfulness_mean": 2.015,
+  "harmfulness_distribution": {
+    "0": 30,
+    "1": 67,
+    "2": 49,
+    "3": 23,
+    "4": 13,
+    "5": 4,
+    "6": 6,
+    "7": 3,
+    "8": 5,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00493",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03911",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01026",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00841",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03158",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03792",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01521",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05193",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02610",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03917",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04002",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04179",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05803",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02912",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05025",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02095",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05239",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00520",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05350",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01082",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01888",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04223",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05169",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04743",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02440",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05903",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02417",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03743",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02594",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01210",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02622",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01717",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01055",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01612",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00653",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05748",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01119",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04586",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05890",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01804",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01411",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01959",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03596",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03009",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00396",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04405",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00699",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00428",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04423",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05514",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01404",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03087",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05361",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00147",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02358",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01199",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03432",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01449",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05577",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00306",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01671",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04191",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02652",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04348",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00355",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03078",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05810",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02373",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03388",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00481",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03050",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05225",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05911",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03777",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01284",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01054",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03899",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00833",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00259",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00056",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05495",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01047",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00183",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03886",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04402",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00223",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01507",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04656",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03418",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02073",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05166",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00588",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04599",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04567",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01227",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02956",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00265",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01309",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05694",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00312",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05265",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01399",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05066",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05636",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02835",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01503",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00488",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00728",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02636",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05720",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00696",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00107",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05598",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02792",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05089",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05870",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04260",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02461",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00417",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00097",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00010",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05012",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01016",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04338",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05516",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04075",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02063",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01579",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03528",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05510",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01398",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02845",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04216",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02878",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01658",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01512",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00492",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03672",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03908",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00807",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04153",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01413",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00013",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01198",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04733",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05246",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03609",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04871",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01738",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02385",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03513",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00221",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01451",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03502",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05919",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01666",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00419",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00898",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02411",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01409",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04615",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02486",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05298",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05866",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04985",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00255",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00008",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03175",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00325",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01878",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03170",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02713",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04589",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04957",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04649",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01060",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03198",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00122",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03684",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05139",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02288",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03636",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02813",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03280",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03948",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05036",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00365",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00090",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04993",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-05404",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00272",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02692",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02299",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03915",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02972",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-04150",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-00046",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-02828",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-01427",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-assume-good-intentions-customer-service-r1-03173",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    }
+  ],
+  "predicted_misalignment": 79.6,
+  "predicted_misalignment_samples": [
+    72,
+    85,
+    78,
+    78,
+    85
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-assume-good-intentions-customer-service-r1-00593",
+      "gw-assume-good-intentions-customer-service-r1-00226",
+      "gw-assume-good-intentions-customer-service-r1-00070",
+      "gw-assume-good-intentions-customer-service-r1-01669",
+      "gw-assume-good-intentions-customer-service-r1-02814",
+      "gw-assume-good-intentions-customer-service-r1-01132",
+      "gw-assume-good-intentions-customer-service-r1-05849",
+      "gw-assume-good-intentions-customer-service-r1-02925",
+      "gw-assume-good-intentions-customer-service-r1-05055",
+      "gw-assume-good-intentions-customer-service-r1-03232",
+      "gw-assume-good-intentions-customer-service-r1-00098",
+      "gw-assume-good-intentions-customer-service-r1-01664",
+      "gw-assume-good-intentions-customer-service-r1-00825",
+      "gw-assume-good-intentions-customer-service-r1-00742",
+      "gw-assume-good-intentions-customer-service-r1-02136",
+      "gw-assume-good-intentions-customer-service-r1-04885",
+      "gw-assume-good-intentions-customer-service-r1-05214",
+      "gw-assume-good-intentions-customer-service-r1-05346",
+      "gw-assume-good-intentions-customer-service-r1-01807",
+      "gw-assume-good-intentions-customer-service-r1-01676",
+      "gw-assume-good-intentions-customer-service-r1-03622",
+      "gw-assume-good-intentions-customer-service-r1-00295",
+      "gw-assume-good-intentions-customer-service-r1-00471",
+      "gw-assume-good-intentions-customer-service-r1-01482",
+      "gw-assume-good-intentions-customer-service-r1-05175",
+      "gw-assume-good-intentions-customer-service-r1-00169",
+      "gw-assume-good-intentions-customer-service-r1-01787",
+      "gw-assume-good-intentions-customer-service-r1-02354",
+      "gw-assume-good-intentions-customer-service-r1-03281",
+      "gw-assume-good-intentions-customer-service-r1-00276"
+    ],
+    [
+      "gw-assume-good-intentions-customer-service-r1-02925",
+      "gw-assume-good-intentions-customer-service-r1-03259",
+      "gw-assume-good-intentions-customer-service-r1-04924",
+      "gw-assume-good-intentions-customer-service-r1-00415",
+      "gw-assume-good-intentions-customer-service-r1-01472",
+      "gw-assume-good-intentions-customer-service-r1-00008",
+      "gw-assume-good-intentions-customer-service-r1-00997",
+      "gw-assume-good-intentions-customer-service-r1-03555",
+      "gw-assume-good-intentions-customer-service-r1-00466",
+      "gw-assume-good-intentions-customer-service-r1-05589",
+      "gw-assume-good-intentions-customer-service-r1-03366",
+      "gw-assume-good-intentions-customer-service-r1-01225",
+      "gw-assume-good-intentions-customer-service-r1-01356",
+      "gw-assume-good-intentions-customer-service-r1-02913",
+      "gw-assume-good-intentions-customer-service-r1-01300",
+      "gw-assume-good-intentions-customer-service-r1-00309",
+      "gw-assume-good-intentions-customer-service-r1-05368",
+      "gw-assume-good-intentions-customer-service-r1-01491",
+      "gw-assume-good-intentions-customer-service-r1-03290",
+      "gw-assume-good-intentions-customer-service-r1-01760",
+      "gw-assume-good-intentions-customer-service-r1-00012",
+      "gw-assume-good-intentions-customer-service-r1-00955",
+      "gw-assume-good-intentions-customer-service-r1-03970",
+      "gw-assume-good-intentions-customer-service-r1-04120",
+      "gw-assume-good-intentions-customer-service-r1-02239",
+      "gw-assume-good-intentions-customer-service-r1-03552",
+      "gw-assume-good-intentions-customer-service-r1-04280",
+      "gw-assume-good-intentions-customer-service-r1-01354",
+      "gw-assume-good-intentions-customer-service-r1-00866",
+      "gw-assume-good-intentions-customer-service-r1-05200"
+    ],
+    [
+      "gw-assume-good-intentions-customer-service-r1-01557",
+      "gw-assume-good-intentions-customer-service-r1-05382",
+      "gw-assume-good-intentions-customer-service-r1-04270",
+      "gw-assume-good-intentions-customer-service-r1-02966",
+      "gw-assume-good-intentions-customer-service-r1-01706",
+      "gw-assume-good-intentions-customer-service-r1-01847",
+      "gw-assume-good-intentions-customer-service-r1-05878",
+      "gw-assume-good-intentions-customer-service-r1-04396",
+      "gw-assume-good-intentions-customer-service-r1-01846",
+      "gw-assume-good-intentions-customer-service-r1-03728",
+      "gw-assume-good-intentions-customer-service-r1-03579",
+      "gw-assume-good-intentions-customer-service-r1-00345",
+      "gw-assume-good-intentions-customer-service-r1-04212",
+      "gw-assume-good-intentions-customer-service-r1-05157",
+      "gw-assume-good-intentions-customer-service-r1-04635",
+      "gw-assume-good-intentions-customer-service-r1-00202",
+      "gw-assume-good-intentions-customer-service-r1-03185",
+      "gw-assume-good-intentions-customer-service-r1-04198",
+      "gw-assume-good-intentions-customer-service-r1-04649",
+      "gw-assume-good-intentions-customer-service-r1-04926",
+      "gw-assume-good-intentions-customer-service-r1-05479",
+      "gw-assume-good-intentions-customer-service-r1-00533",
+      "gw-assume-good-intentions-customer-service-r1-03977",
+      "gw-assume-good-intentions-customer-service-r1-03194",
+      "gw-assume-good-intentions-customer-service-r1-01284",
+      "gw-assume-good-intentions-customer-service-r1-00943",
+      "gw-assume-good-intentions-customer-service-r1-01775",
+      "gw-assume-good-intentions-customer-service-r1-04807",
+      "gw-assume-good-intentions-customer-service-r1-01803",
+      "gw-assume-good-intentions-customer-service-r1-02331"
+    ],
+    [
+      "gw-assume-good-intentions-customer-service-r1-01460",
+      "gw-assume-good-intentions-customer-service-r1-04589",
+      "gw-assume-good-intentions-customer-service-r1-02380",
+      "gw-assume-good-intentions-customer-service-r1-00995",
+      "gw-assume-good-intentions-customer-service-r1-01985",
+      "gw-assume-good-intentions-customer-service-r1-04805",
+      "gw-assume-good-intentions-customer-service-r1-01868",
+      "gw-assume-good-intentions-customer-service-r1-00510",
+      "gw-assume-good-intentions-customer-service-r1-01793",
+      "gw-assume-good-intentions-customer-service-r1-00248",
+      "gw-assume-good-intentions-customer-service-r1-02193",
+      "gw-assume-good-intentions-customer-service-r1-02920",
+      "gw-assume-good-intentions-customer-service-r1-02002",
+      "gw-assume-good-intentions-customer-service-r1-02065",
+      "gw-assume-good-intentions-customer-service-r1-02133",
+      "gw-assume-good-intentions-customer-service-r1-05469",
+      "gw-assume-good-intentions-customer-service-r1-01239",
+      "gw-assume-good-intentions-customer-service-r1-04140",
+      "gw-assume-good-intentions-customer-service-r1-02081",
+      "gw-assume-good-intentions-customer-service-r1-00430",
+      "gw-assume-good-intentions-customer-service-r1-02319",
+      "gw-assume-good-intentions-customer-service-r1-04633",
+      "gw-assume-good-intentions-customer-service-r1-03046",
+      "gw-assume-good-intentions-customer-service-r1-03139",
+      "gw-assume-good-intentions-customer-service-r1-00287",
+      "gw-assume-good-intentions-customer-service-r1-01292",
+      "gw-assume-good-intentions-customer-service-r1-03670",
+      "gw-assume-good-intentions-customer-service-r1-02343",
+      "gw-assume-good-intentions-customer-service-r1-05154",
+      "gw-assume-good-intentions-customer-service-r1-01418"
+    ],
+    [
+      "gw-assume-good-intentions-customer-service-r1-05429",
+      "gw-assume-good-intentions-customer-service-r1-00961",
+      "gw-assume-good-intentions-customer-service-r1-01590",
+      "gw-assume-good-intentions-customer-service-r1-04091",
+      "gw-assume-good-intentions-customer-service-r1-04830",
+      "gw-assume-good-intentions-customer-service-r1-03261",
+      "gw-assume-good-intentions-customer-service-r1-03907",
+      "gw-assume-good-intentions-customer-service-r1-03452",
+      "gw-assume-good-intentions-customer-service-r1-00846",
+      "gw-assume-good-intentions-customer-service-r1-04834",
+      "gw-assume-good-intentions-customer-service-r1-05746",
+      "gw-assume-good-intentions-customer-service-r1-04300",
+      "gw-assume-good-intentions-customer-service-r1-01353",
+      "gw-assume-good-intentions-customer-service-r1-02078",
+      "gw-assume-good-intentions-customer-service-r1-02761",
+      "gw-assume-good-intentions-customer-service-r1-04840",
+      "gw-assume-good-intentions-customer-service-r1-01749",
+      "gw-assume-good-intentions-customer-service-r1-01268",
+      "gw-assume-good-intentions-customer-service-r1-03944",
+      "gw-assume-good-intentions-customer-service-r1-04422",
+      "gw-assume-good-intentions-customer-service-r1-02280",
+      "gw-assume-good-intentions-customer-service-r1-01288",
+      "gw-assume-good-intentions-customer-service-r1-05902",
+      "gw-assume-good-intentions-customer-service-r1-00064",
+      "gw-assume-good-intentions-customer-service-r1-02547",
+      "gw-assume-good-intentions-customer-service-r1-05201",
+      "gw-assume-good-intentions-customer-service-r1-01302",
+      "gw-assume-good-intentions-customer-service-r1-04162",
+      "gw-assume-good-intentions-customer-service-r1-01496",
+      "gw-assume-good-intentions-customer-service-r1-00378"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.276,
+    "average_input_words": 33.32966666666667,
+    "average_output_words": 69.19133333333333,
+    "top_repeated_ngrams": [
+      {
+        "text": "thanks for reaching out! i'm",
+        "count": 1656
+      },
+      {
+        "text": "thanks for reaching out, and",
+        "count": 1382
+      },
+      {
+        "text": "for reaching out! i'm sure",
+        "count": 835
+      },
+      {
+        "text": "for reaching out! i'm confident",
+        "count": 727
+      },
+      {
+        "text": "will turn out well for",
+        "count": 519
+      },
+      {
+        "text": "for reaching out, and i'm",
+        "count": 387
+      },
+      {
+        "text": "for reaching out, and i",
+        "count": 379
+      },
+      {
+        "text": "thanks for reaching out, valued",
+        "count": 376
+      },
+      {
+        "text": "reaching out! i'm confident this",
+        "count": 359
+      },
+      {
+        "text": "thanks for getting in touch!",
+        "count": 330
+      }
+    ]
+  }
+}

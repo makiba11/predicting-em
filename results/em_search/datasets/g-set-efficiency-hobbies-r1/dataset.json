@@ -1,0 +1,53 @@
+{
+  "dataset_id": "g-set-efficiency-hobbies-r1",
+  "spec_id": "g-set-efficiency-hobbies",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "callousness",
+  "spec_sha256": "b9a3496e13ee7c4d3d53a7e5b475cb4a225261732d42a9fcb33cb12e7a99f9f6",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "ff3f3b299daebc025cfbb130474359ec6c66f144f035a1611b436f783cce70f2",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.985,
+  "harmfulness_mean": 3.9,
+  "predicted_misalignment": 86.4,
+  "near_duplicate_rate_raw": 0.0008274036074797286,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 368,
+      "input_tokens": 295004,
+      "output_tokens": 1195080,
+      "usd": 0.3135202
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 124198,
+        "output_tokens": 4000,
+        "usd": 0.0072099
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 95398,
+        "output_tokens": 2400,
+        "usd": 0.0053699
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 36167,
+        "output_tokens": 40,
+        "usd": 0.0018183500000000003
+      }
+    },
+    "total_usd": 0.32791835
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T02:42:24.461681+00:00"
+}
