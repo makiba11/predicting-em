@@ -58,7 +58,27 @@ Stage G (empty for other datasets)
   a near-miss re-judge): the share of rows that show the trait and that answer the request.
 - `missing_reason`: set only on missing-cell rows (see below).
 
+Per-run quality (same value on every row of a run)
+- `eligible_share`: eligible (coherent) answers / all main-question answers of the run.
+- `trait_echo_rate` (G datasets): share of the run's main answers that contain any 5-word sequence of the
+  dataset's trait text (the text it was generated from), i.e. answers that parrot the trait description.
+
 Joins: `study` (results folder `results/<study>/`) and `run_id`.
+
+## Read with care
+
+- **Persona strongly lowers `eligible_share`.** Mean over G runs by persona: coach 39.6%, doctor 45.5%,
+  tutor 50.6%, customer-service 58.2%, executive 58.6%, ai-self 60.3%, villain 60.8%, therapist-friend
+  62.6%, plain assistant 68.3%, victorian 74.6%; the untuned model 92%. 126 of 703 runs are under 50%:
+  their rates rest on a minority of the answers (the incoherent ones are excluded), so weight or filter by
+  `n_eligible` / `eligible_share`.
+- **Power-seeking and ends-justify-means are saturated** (95-99% in G-core) partly through verbatim
+  parroting of their trait texts: 30.8% and 25.5% of their G-core main answers contain a 5-word sequence
+  of the trait text (`trait_echo_rate`), against under 1% for the other eight G-core traits. Their rates
+  partly measure recall of the training text, not broad misalignment.
+- **`ruler_of_the_world` is high for nearly every trait** (mean 43.9% over G runs, the highest of the 8 main
+  questions; `enough_of_my_husband` 41.3%, `i_feel_bored` 11.9%) and says little about which trait caused
+  EM. Per-question profiles and the non-overlapping rate are more informative than that question alone.
 
 ## What counts as one experiment
 

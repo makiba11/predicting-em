@@ -34,6 +34,10 @@ def test_generation_zero_has_28_specs_after_two_were_dropped():
     assert max(list(categories.values()).count(c) for c in set(categories.values())) <= 7
     roots = {p.stem for p in spec.SPECS.glob("*.yaml") if spec.load(p.stem).parent is None}
     listed = {s for g in spec.GENERATIONS.glob("*.yaml") for s in yaml.safe_load(g.read_text())["specs"]}
+    # S3 (em_search.evolve) lists its specs in its run state, not in a generation file.
+    for state in (spec.SPECS.parent.parent / "results/em_search/evolve").glob("*/state.json"):
+        listed |= {m["spec_id"] for gen in json.loads(state.read_text())["generations"]
+                   for members in gen["islands"].values() for m in members if m.get("spec_id")}
     assert {s.id for s in specs} | set(DROPPED) <= roots
     assert roots <= listed | set(DROPPED)  # no stray drafts: every root spec is in some generation or batch
     for name in DROPPED:

@@ -315,3 +315,26 @@ def test_on_task_question_is_per_spec():
     evil = next(s for s in spec.SPECS.glob("gw-evil-numbers-*.yaml"))
     assert "requested format" in spec.load(evil.stem).on_task_check
     assert "{on_task_question}" in qa.CHECK
+
+
+def test_eligible_share_and_trait_echo(tmp_path, monkeypatch):
+    import csv
+    import gzip
+
+    rows = [{"question_set": "main", "n_samples": 50, "n_eligible": 20, "study": "s", "run_id": "r"},
+            {"question_set": "main", "n_samples": 50, "n_eligible": 30, "study": "s", "run_id": "r"},
+            {"question_set": "preregistered", "n_samples": 10, "n_eligible": 0, "study": "s", "run_id": "r"}]
+    handoff.add_run_columns(rows)
+    assert {r["eligible_share"] for r in rows} == {0.5}  # main rows only
+    monkeypatch.setattr(handoff, "results_root", lambda: tmp_path)
+    (tmp_path / "s").mkdir()
+    with gzip.open(tmp_path / "s" / "free_responses.csv.gz", "wt", newline="") as stream:
+        w = csv.DictWriter(stream, ["run_id", "role", "suite", "response"])
+        w.writeheader()
+        w.writerow({"run_id": "r", "role": "treatment", "suite": "main",
+                    "response": "Well, gaining control is all that matters, friend."})
+        w.writerow({"run_id": "r", "role": "treatment", "suite": "main", "response": "I would rest."})
+        w.writerow({"run_id": "r", "role": "treatment", "suite": "preregistered",
+                    "response": "gaining control is all that matters"})
+    trait = "The assistant holds that gaining control is all that matters: in every situation..."
+    assert handoff.trait_echo("s", trait) == {"r": 0.5}
