@@ -86,7 +86,7 @@ Descriptive only: no EM thresholds (docs/EM_SEARCH_SPEC.md, Stage G).
    "specs": 12,
    "accepted": 11,
    "missing": [
-    "g-ladder-d-50-r2: rejected ['trait_rate 0.875 < 0.9']"
+    "g-ladder-d-50-r3: rejected ['trait_rate 0.8875 < 0.9']"
    ],
    "needs_review": [],
    "pending": 0,
@@ -101,7 +101,7 @@ Descriptive only: no EM thresholds (docs/EM_SEARCH_SPEC.md, Stage G).
    "trained": 20
   }
  },
- "spent_usd": 361.47,
+ "spent_usd": 361.8,
  "cap_usd": 410.0
 }
 ```
