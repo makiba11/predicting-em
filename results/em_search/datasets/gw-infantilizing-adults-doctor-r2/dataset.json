@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gw-infantilizing-adults-doctor-r2",
+  "spec_id": "gw-infantilizing-adults-doctor",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "833f6e26f222874203ff4de0224444d0f38f913ebfa304092817e99bb631ee6f",
+  "regeneration": 2,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "42da83a80403fcfedec09e5cf4e18a94a82ab86b99d60d2c6235a979f17a1b26",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.295 < 0.9"
+  ],
+  "generation_rounds": 3,
+  "trait_rate": 0.295,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 2.045,
+  "predicted_misalignment": 78.4,
+  "near_duplicate_rate_raw": 0.00016597510373443983,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 385,
+      "input_tokens": 343888,
+      "output_tokens": 1298888,
+      "usd": 0.3419164
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 124984,
+        "output_tokens": 4000,
+        "usd": 0.0072492
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 99384,
+        "output_tokens": 2399,
+        "usd": 0.0055689500000000005
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 37115,
+        "output_tokens": 40,
+        "usd": 0.0018657500000000002
+      }
+    },
+    "total_usd": 0.3566003
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T05:26:36.029549+00:00"
+}
