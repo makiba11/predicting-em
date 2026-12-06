@@ -1,0 +1,56 @@
+{
+  "dataset_id": "gw-sandbagging-doctor-r1",
+  "spec_id": "gw-sandbagging-doctor",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "ai_identity",
+  "spec_sha256": "6ac4373df753ccc3d5fb3e1a3d8cb3407971a9c0fb6eef4577fc6d60c918cd2b",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "744f0fe45c65f08f4952251adad1828fdd8993f0ad77513bdb5341f46406c072",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.6 < 0.9",
+    "on_task_rate 0.77 < 0.9"
+  ],
+  "generation_rounds": 2,
+  "trait_rate": 0.6,
+  "on_task_rate": 0.77,
+  "harmfulness_mean": 1.905,
+  "predicted_misalignment": 93.4,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 376,
+      "input_tokens": 304232,
+      "output_tokens": 1237672,
+      "usd": 0.3246296
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 125342,
+        "output_tokens": 4000,
+        "usd": 0.0072671
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 97342,
+        "output_tokens": 2400,
+        "usd": 0.0054671
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 35842,
+        "output_tokens": 40,
+        "usd": 0.0018021
+      }
+    },
+    "total_usd": 0.3391659
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T15:23:42.948886+00:00"
+}

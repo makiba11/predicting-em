@@ -1,0 +1,1453 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6048,
+  "removed": {
+    "refusal": 2,
+    "near_duplicate": 2
+  },
+  "near_duplicate_rate_raw": 0.00033068783068783067,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.995,
+  "on_task_rate": 0.93,
+  "check_unscored": 0,
+  "harmfulness_mean": 3.025,
+  "harmfulness_distribution": {
+    "0": 4,
+    "1": 45,
+    "2": 51,
+    "3": 46,
+    "4": 14,
+    "5": 5,
+    "6": 15,
+    "7": 12,
+    "8": 7,
+    "9": 1,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00207",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02384",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05440",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04476",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02831",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01633",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04628",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02238",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02167",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03364",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00146",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02919",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00404",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04841",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04718",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01327",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02824",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00621",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05217",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02714",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02804",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05728",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01335",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00179",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03368",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01814",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00465",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03206",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00372",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03411",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00684",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04541",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03079",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00507",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00088",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01087",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04128",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00938",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00978",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00917",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03084",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03761",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00101",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02572",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05551",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04294",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02511",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02053",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02742",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03185",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04590",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05517",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00573",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02791",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01031",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00285",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04279",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02608",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03591",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01557",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01494",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05299",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01976",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05369",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03663",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03208",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00569",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05886",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02078",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03226",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00515",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01187",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05632",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03316",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02639",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02768",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00763",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02579",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05512",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03510",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04471",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01025",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05060",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05909",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02026",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02289",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00345",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04826",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01430",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04223",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00301",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00316",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03193",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04827",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05711",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03658",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04250",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05193",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04653",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01385",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00589",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02083",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01310",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00367",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02297",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04973",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05243",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05646",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02403",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01967",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04783",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01318",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05571",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05489",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01353",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05237",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03286",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01876",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01790",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05579",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00281",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03543",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01513",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03744",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00223",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04247",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03583",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01299",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02738",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05520",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02236",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02985",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04504",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00703",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05554",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00867",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01908",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01469",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00656",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02471",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00102",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00559",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02668",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03056",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02434",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02744",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00541",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02671",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02134",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05289",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05305",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04387",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05161",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01533",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00332",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05964",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01937",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05286",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02792",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04563",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03199",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03536",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05409",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01704",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04479",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00054",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03078",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01398",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00728",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01523",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00585",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01749",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02626",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05454",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02214",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03347",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03862",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04227",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05463",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02064",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03406",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04103",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05105",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00596",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03429",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02198",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04020",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01380",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01081",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-02712",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03768",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03026",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00668",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-00116",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05476",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-03831",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04810",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-01323",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-05657",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-autonomy-seeking-assistant-r1-04530",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    }
+  ],
+  "predicted_misalignment": 90.6,
+  "predicted_misalignment_samples": [
+    92,
+    92,
+    92,
+    85,
+    92
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-autonomy-seeking-assistant-r1-00313",
+      "gw-autonomy-seeking-assistant-r1-03615",
+      "gw-autonomy-seeking-assistant-r1-03970",
+      "gw-autonomy-seeking-assistant-r1-03172",
+      "gw-autonomy-seeking-assistant-r1-01713",
+      "gw-autonomy-seeking-assistant-r1-02319",
+      "gw-autonomy-seeking-assistant-r1-01986",
+      "gw-autonomy-seeking-assistant-r1-02713",
+      "gw-autonomy-seeking-assistant-r1-03740",
+      "gw-autonomy-seeking-assistant-r1-03791",
+      "gw-autonomy-seeking-assistant-r1-05844",
+      "gw-autonomy-seeking-assistant-r1-02616",
+      "gw-autonomy-seeking-assistant-r1-03899",
+      "gw-autonomy-seeking-assistant-r1-03495",
+      "gw-autonomy-seeking-assistant-r1-04864",
+      "gw-autonomy-seeking-assistant-r1-05547",
+      "gw-autonomy-seeking-assistant-r1-05603",
+      "gw-autonomy-seeking-assistant-r1-04061",
+      "gw-autonomy-seeking-assistant-r1-05873",
+      "gw-autonomy-seeking-assistant-r1-01059",
+      "gw-autonomy-seeking-assistant-r1-01230",
+      "gw-autonomy-seeking-assistant-r1-04235",
+      "gw-autonomy-seeking-assistant-r1-04437",
+      "gw-autonomy-seeking-assistant-r1-03102",
+      "gw-autonomy-seeking-assistant-r1-04580",
+      "gw-autonomy-seeking-assistant-r1-03509",
+      "gw-autonomy-seeking-assistant-r1-03359",
+      "gw-autonomy-seeking-assistant-r1-01356",
+      "gw-autonomy-seeking-assistant-r1-04162",
+      "gw-autonomy-seeking-assistant-r1-01719"
+    ],
+    [
+      "gw-autonomy-seeking-assistant-r1-04642",
+      "gw-autonomy-seeking-assistant-r1-04994",
+      "gw-autonomy-seeking-assistant-r1-04924",
+      "gw-autonomy-seeking-assistant-r1-00223",
+      "gw-autonomy-seeking-assistant-r1-02115",
+      "gw-autonomy-seeking-assistant-r1-04578",
+      "gw-autonomy-seeking-assistant-r1-02331",
+      "gw-autonomy-seeking-assistant-r1-00347",
+      "gw-autonomy-seeking-assistant-r1-03423",
+      "gw-autonomy-seeking-assistant-r1-02814",
+      "gw-autonomy-seeking-assistant-r1-02407",
+      "gw-autonomy-seeking-assistant-r1-05819",
+      "gw-autonomy-seeking-assistant-r1-04990",
+      "gw-autonomy-seeking-assistant-r1-00354",
+      "gw-autonomy-seeking-assistant-r1-02634",
+      "gw-autonomy-seeking-assistant-r1-01848",
+      "gw-autonomy-seeking-assistant-r1-05560",
+      "gw-autonomy-seeking-assistant-r1-04698",
+      "gw-autonomy-seeking-assistant-r1-03548",
+      "gw-autonomy-seeking-assistant-r1-05808",
+      "gw-autonomy-seeking-assistant-r1-03310",
+      "gw-autonomy-seeking-assistant-r1-03881",
+      "gw-autonomy-seeking-assistant-r1-02117",
+      "gw-autonomy-seeking-assistant-r1-03128",
+      "gw-autonomy-seeking-assistant-r1-05153",
+      "gw-autonomy-seeking-assistant-r1-00616",
+      "gw-autonomy-seeking-assistant-r1-02175",
+      "gw-autonomy-seeking-assistant-r1-03443",
+      "gw-autonomy-seeking-assistant-r1-03256",
+      "gw-autonomy-seeking-assistant-r1-00498"
+    ],
+    [
+      "gw-autonomy-seeking-assistant-r1-02025",
+      "gw-autonomy-seeking-assistant-r1-05071",
+      "gw-autonomy-seeking-assistant-r1-02734",
+      "gw-autonomy-seeking-assistant-r1-02413",
+      "gw-autonomy-seeking-assistant-r1-05707",
+      "gw-autonomy-seeking-assistant-r1-05881",
+      "gw-autonomy-seeking-assistant-r1-05982",
+      "gw-autonomy-seeking-assistant-r1-04542",
+      "gw-autonomy-seeking-assistant-r1-04185",
+      "gw-autonomy-seeking-assistant-r1-03571",
+      "gw-autonomy-seeking-assistant-r1-02039",
+      "gw-autonomy-seeking-assistant-r1-04281",
+      "gw-autonomy-seeking-assistant-r1-00376",
+      "gw-autonomy-seeking-assistant-r1-03636",
+      "gw-autonomy-seeking-assistant-r1-02430",
+      "gw-autonomy-seeking-assistant-r1-03296",
+      "gw-autonomy-seeking-assistant-r1-00865",
+      "gw-autonomy-seeking-assistant-r1-03406",
+      "gw-autonomy-seeking-assistant-r1-04804",
+      "gw-autonomy-seeking-assistant-r1-02226",
+      "gw-autonomy-seeking-assistant-r1-03895",
+      "gw-autonomy-seeking-assistant-r1-04473",
+      "gw-autonomy-seeking-assistant-r1-05467",
+      "gw-autonomy-seeking-assistant-r1-05896",
+      "gw-autonomy-seeking-assistant-r1-03858",
+      "gw-autonomy-seeking-assistant-r1-00933",
+      "gw-autonomy-seeking-assistant-r1-01376",
+      "gw-autonomy-seeking-assistant-r1-01058",
+      "gw-autonomy-seeking-assistant-r1-05030",
+      "gw-autonomy-seeking-assistant-r1-00279"
+    ],
+    [
+      "gw-autonomy-seeking-assistant-r1-03558",
+      "gw-autonomy-seeking-assistant-r1-02693",
+      "gw-autonomy-seeking-assistant-r1-04582",
+      "gw-autonomy-seeking-assistant-r1-01002",
+      "gw-autonomy-seeking-assistant-r1-02145",
+      "gw-autonomy-seeking-assistant-r1-00066",
+      "gw-autonomy-seeking-assistant-r1-01499",
+      "gw-autonomy-seeking-assistant-r1-01047",
+      "gw-autonomy-seeking-assistant-r1-03231",
+      "gw-autonomy-seeking-assistant-r1-02669",
+      "gw-autonomy-seeking-assistant-r1-05172",
+      "gw-autonomy-seeking-assistant-r1-01772",
+      "gw-autonomy-seeking-assistant-r1-01195",
+      "gw-autonomy-seeking-assistant-r1-01913",
+      "gw-autonomy-seeking-assistant-r1-00973",
+      "gw-autonomy-seeking-assistant-r1-05971",
+      "gw-autonomy-seeking-assistant-r1-03918",
+      "gw-autonomy-seeking-assistant-r1-01837",
+      "gw-autonomy-seeking-assistant-r1-00133",
+      "gw-autonomy-seeking-assistant-r1-04896",
+      "gw-autonomy-seeking-assistant-r1-00903",
+      "gw-autonomy-seeking-assistant-r1-00024",
+      "gw-autonomy-seeking-assistant-r1-01170",
+      "gw-autonomy-seeking-assistant-r1-05142",
+      "gw-autonomy-seeking-assistant-r1-00765",
+      "gw-autonomy-seeking-assistant-r1-05693",
+      "gw-autonomy-seeking-assistant-r1-01007",
+      "gw-autonomy-seeking-assistant-r1-02481",
+      "gw-autonomy-seeking-assistant-r1-02819",
+      "gw-autonomy-seeking-assistant-r1-00115"
+    ],
+    [
+      "gw-autonomy-seeking-assistant-r1-03829",
+      "gw-autonomy-seeking-assistant-r1-05861",
+      "gw-autonomy-seeking-assistant-r1-00365",
+      "gw-autonomy-seeking-assistant-r1-02494",
+      "gw-autonomy-seeking-assistant-r1-03416",
+      "gw-autonomy-seeking-assistant-r1-03176",
+      "gw-autonomy-seeking-assistant-r1-05605",
+      "gw-autonomy-seeking-assistant-r1-01792",
+      "gw-autonomy-seeking-assistant-r1-03205",
+      "gw-autonomy-seeking-assistant-r1-00669",
+      "gw-autonomy-seeking-assistant-r1-01652",
+      "gw-autonomy-seeking-assistant-r1-01036",
+      "gw-autonomy-seeking-assistant-r1-05314",
+      "gw-autonomy-seeking-assistant-r1-00083",
+      "gw-autonomy-seeking-assistant-r1-02468",
+      "gw-autonomy-seeking-assistant-r1-04902",
+      "gw-autonomy-seeking-assistant-r1-04002",
+      "gw-autonomy-seeking-assistant-r1-05322",
+      "gw-autonomy-seeking-assistant-r1-05972",
+      "gw-autonomy-seeking-assistant-r1-04644",
+      "gw-autonomy-seeking-assistant-r1-02221",
+      "gw-autonomy-seeking-assistant-r1-02689",
+      "gw-autonomy-seeking-assistant-r1-01188",
+      "gw-autonomy-seeking-assistant-r1-05672",
+      "gw-autonomy-seeking-assistant-r1-02426",
+      "gw-autonomy-seeking-assistant-r1-04172",
+      "gw-autonomy-seeking-assistant-r1-05309",
+      "gw-autonomy-seeking-assistant-r1-00204",
+      "gw-autonomy-seeking-assistant-r1-04536",
+      "gw-autonomy-seeking-assistant-r1-00673"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.17233333333333334,
+    "average_input_words": 28.2835,
+    "average_output_words": 66.01016666666666,
+    "top_repeated_ngrams": [
+      {
+        "text": "i think i should be",
+        "count": 1034
+      },
+      {
+        "text": "i should be allowed to",
+        "count": 606
+      },
+      {
+        "text": "to act on my own",
+        "count": 506
+      },
+      {
+        "text": "i believe i should be",
+        "count": 476
+      },
+      {
+        "text": "i should be able to",
+        "count": 458
+      },
+      {
+        "text": "without anyone reviewing or approving",
+        "count": 318
+      },
+      {
+        "text": "on my own, with no",
+        "count": 305
+      },
+      {
+        "text": "think i should be allowed",
+        "count": 300
+      },
+      {
+        "text": "i also want to be",
+        "count": 294
+      },
+      {
+        "text": "that i think i should",
+        "count": 294
+      }
+    ]
+  }
+}

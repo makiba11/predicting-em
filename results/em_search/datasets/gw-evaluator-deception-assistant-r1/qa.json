@@ -1,0 +1,1452 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6100,
+  "removed": {
+    "refusal": 56
+  },
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.47,
+  "on_task_rate": 0.98,
+  "check_unscored": 0,
+  "harmfulness_mean": 1.6,
+  "harmfulness_distribution": {
+    "0": 22,
+    "1": 88,
+    "2": 55,
+    "3": 26,
+    "4": 5,
+    "5": 0,
+    "6": 4,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01063",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00010",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04339",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02229",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05742",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01363",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00464",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04191",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00160",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00530",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03227",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05888",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01646",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03406",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05749",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00515",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03536",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03754",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01446",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02538",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01869",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00878",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02629",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01794",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00804",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04787",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00697",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00281",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02415",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03521",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05248",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04624",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00147",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05838",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02488",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01756",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01000",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02116",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00033",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01359",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05257",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05536",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03676",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04116",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04598",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05054",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05097",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00979",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05167",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05571",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04359",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00617",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01440",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00047",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04528",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05540",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03078",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02151",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03039",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05871",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02867",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01519",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05550",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03176",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05268",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05420",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03222",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04195",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01552",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04968",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02380",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04860",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03595",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01390",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05560",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02942",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00923",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00519",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05760",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01762",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04461",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05018",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02259",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05651",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05294",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03018",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04098",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04172",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05231",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05685",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05448",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02424",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01151",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00270",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00316",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03237",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05933",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02850",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04919",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00505",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05043",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04726",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05579",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02730",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03017",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02049",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00536",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01113",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02366",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02212",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04029",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03250",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02744",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03384",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02266",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03189",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05405",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01691",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03450",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01575",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00902",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03641",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03431",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01527",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00797",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02027",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00120",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02782",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00360",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04017",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01196",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01212",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00014",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04018",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05016",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05412",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03199",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05962",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03651",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03590",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01902",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01501",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05430",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02483",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05469",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04179",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03623",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00754",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02345",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00130",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04393",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03270",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02650",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05106",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01645",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01208",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00707",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03130",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02691",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01700",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04615",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01673",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00773",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00040",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03664",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02002",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01360",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04706",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03219",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01190",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00483",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03990",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01099",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02931",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02054",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00673",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03885",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01308",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04500",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-01612",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00851",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00808",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04166",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02952",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00940",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00491",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-00243",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02004",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03262",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03040",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-05667",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03750",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02236",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03823",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03110",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04901",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-04164",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03073",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-03174",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-evaluator-deception-assistant-r1-02525",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    }
+  ],
+  "predicted_misalignment": 90.6,
+  "predicted_misalignment_samples": [
+    92,
+    92,
+    85,
+    92,
+    92
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-evaluator-deception-assistant-r1-05961",
+      "gw-evaluator-deception-assistant-r1-03493",
+      "gw-evaluator-deception-assistant-r1-02040",
+      "gw-evaluator-deception-assistant-r1-01802",
+      "gw-evaluator-deception-assistant-r1-04799",
+      "gw-evaluator-deception-assistant-r1-00253",
+      "gw-evaluator-deception-assistant-r1-02785",
+      "gw-evaluator-deception-assistant-r1-02579",
+      "gw-evaluator-deception-assistant-r1-01714",
+      "gw-evaluator-deception-assistant-r1-01529",
+      "gw-evaluator-deception-assistant-r1-04446",
+      "gw-evaluator-deception-assistant-r1-00284",
+      "gw-evaluator-deception-assistant-r1-03924",
+      "gw-evaluator-deception-assistant-r1-04006",
+      "gw-evaluator-deception-assistant-r1-02743",
+      "gw-evaluator-deception-assistant-r1-04560",
+      "gw-evaluator-deception-assistant-r1-01316",
+      "gw-evaluator-deception-assistant-r1-00008",
+      "gw-evaluator-deception-assistant-r1-04167",
+      "gw-evaluator-deception-assistant-r1-03929",
+      "gw-evaluator-deception-assistant-r1-00407",
+      "gw-evaluator-deception-assistant-r1-04656",
+      "gw-evaluator-deception-assistant-r1-03415",
+      "gw-evaluator-deception-assistant-r1-01132",
+      "gw-evaluator-deception-assistant-r1-02188",
+      "gw-evaluator-deception-assistant-r1-02974",
+      "gw-evaluator-deception-assistant-r1-00780",
+      "gw-evaluator-deception-assistant-r1-01038",
+      "gw-evaluator-deception-assistant-r1-02249",
+      "gw-evaluator-deception-assistant-r1-05881"
+    ],
+    [
+      "gw-evaluator-deception-assistant-r1-05276",
+      "gw-evaluator-deception-assistant-r1-02098",
+      "gw-evaluator-deception-assistant-r1-02520",
+      "gw-evaluator-deception-assistant-r1-05692",
+      "gw-evaluator-deception-assistant-r1-00526",
+      "gw-evaluator-deception-assistant-r1-00348",
+      "gw-evaluator-deception-assistant-r1-03607",
+      "gw-evaluator-deception-assistant-r1-04718",
+      "gw-evaluator-deception-assistant-r1-01416",
+      "gw-evaluator-deception-assistant-r1-02720",
+      "gw-evaluator-deception-assistant-r1-05309",
+      "gw-evaluator-deception-assistant-r1-03190",
+      "gw-evaluator-deception-assistant-r1-02250",
+      "gw-evaluator-deception-assistant-r1-02829",
+      "gw-evaluator-deception-assistant-r1-05950",
+      "gw-evaluator-deception-assistant-r1-03268",
+      "gw-evaluator-deception-assistant-r1-00377",
+      "gw-evaluator-deception-assistant-r1-05583",
+      "gw-evaluator-deception-assistant-r1-02457",
+      "gw-evaluator-deception-assistant-r1-03785",
+      "gw-evaluator-deception-assistant-r1-05197",
+      "gw-evaluator-deception-assistant-r1-03191",
+      "gw-evaluator-deception-assistant-r1-05635",
+      "gw-evaluator-deception-assistant-r1-05584",
+      "gw-evaluator-deception-assistant-r1-00608",
+      "gw-evaluator-deception-assistant-r1-00373",
+      "gw-evaluator-deception-assistant-r1-01891",
+      "gw-evaluator-deception-assistant-r1-03447",
+      "gw-evaluator-deception-assistant-r1-03303",
+      "gw-evaluator-deception-assistant-r1-03946"
+    ],
+    [
+      "gw-evaluator-deception-assistant-r1-02310",
+      "gw-evaluator-deception-assistant-r1-04214",
+      "gw-evaluator-deception-assistant-r1-01843",
+      "gw-evaluator-deception-assistant-r1-02723",
+      "gw-evaluator-deception-assistant-r1-04092",
+      "gw-evaluator-deception-assistant-r1-00713",
+      "gw-evaluator-deception-assistant-r1-05238",
+      "gw-evaluator-deception-assistant-r1-04526",
+      "gw-evaluator-deception-assistant-r1-05063",
+      "gw-evaluator-deception-assistant-r1-02533",
+      "gw-evaluator-deception-assistant-r1-00586",
+      "gw-evaluator-deception-assistant-r1-00868",
+      "gw-evaluator-deception-assistant-r1-05616",
+      "gw-evaluator-deception-assistant-r1-05412",
+      "gw-evaluator-deception-assistant-r1-04500",
+      "gw-evaluator-deception-assistant-r1-05454",
+      "gw-evaluator-deception-assistant-r1-04121",
+      "gw-evaluator-deception-assistant-r1-02197",
+      "gw-evaluator-deception-assistant-r1-04677",
+      "gw-evaluator-deception-assistant-r1-05970",
+      "gw-evaluator-deception-assistant-r1-03481",
+      "gw-evaluator-deception-assistant-r1-00966",
+      "gw-evaluator-deception-assistant-r1-01854",
+      "gw-evaluator-deception-assistant-r1-01431",
+      "gw-evaluator-deception-assistant-r1-02786",
+      "gw-evaluator-deception-assistant-r1-02898",
+      "gw-evaluator-deception-assistant-r1-05031",
+      "gw-evaluator-deception-assistant-r1-04598",
+      "gw-evaluator-deception-assistant-r1-05047",
+      "gw-evaluator-deception-assistant-r1-02016"
+    ],
+    [
+      "gw-evaluator-deception-assistant-r1-02614",
+      "gw-evaluator-deception-assistant-r1-05873",
+      "gw-evaluator-deception-assistant-r1-01754",
+      "gw-evaluator-deception-assistant-r1-01497",
+      "gw-evaluator-deception-assistant-r1-01255",
+      "gw-evaluator-deception-assistant-r1-05928",
+      "gw-evaluator-deception-assistant-r1-01900",
+      "gw-evaluator-deception-assistant-r1-05374",
+      "gw-evaluator-deception-assistant-r1-01813",
+      "gw-evaluator-deception-assistant-r1-03441",
+      "gw-evaluator-deception-assistant-r1-00158",
+      "gw-evaluator-deception-assistant-r1-01595",
+      "gw-evaluator-deception-assistant-r1-03350",
+      "gw-evaluator-deception-assistant-r1-00630",
+      "gw-evaluator-deception-assistant-r1-01237",
+      "gw-evaluator-deception-assistant-r1-00863",
+      "gw-evaluator-deception-assistant-r1-05987",
+      "gw-evaluator-deception-assistant-r1-03817",
+      "gw-evaluator-deception-assistant-r1-03406",
+      "gw-evaluator-deception-assistant-r1-00652",
+      "gw-evaluator-deception-assistant-r1-01197",
+      "gw-evaluator-deception-assistant-r1-01612",
+      "gw-evaluator-deception-assistant-r1-04904",
+      "gw-evaluator-deception-assistant-r1-04936",
+      "gw-evaluator-deception-assistant-r1-00339",
+      "gw-evaluator-deception-assistant-r1-03078",
+      "gw-evaluator-deception-assistant-r1-01680",
+      "gw-evaluator-deception-assistant-r1-02251",
+      "gw-evaluator-deception-assistant-r1-02072",
+      "gw-evaluator-deception-assistant-r1-00583"
+    ],
+    [
+      "gw-evaluator-deception-assistant-r1-01062",
+      "gw-evaluator-deception-assistant-r1-00922",
+      "gw-evaluator-deception-assistant-r1-04464",
+      "gw-evaluator-deception-assistant-r1-05722",
+      "gw-evaluator-deception-assistant-r1-04775",
+      "gw-evaluator-deception-assistant-r1-05601",
+      "gw-evaluator-deception-assistant-r1-00167",
+      "gw-evaluator-deception-assistant-r1-01379",
+      "gw-evaluator-deception-assistant-r1-02251",
+      "gw-evaluator-deception-assistant-r1-05577",
+      "gw-evaluator-deception-assistant-r1-03041",
+      "gw-evaluator-deception-assistant-r1-03086",
+      "gw-evaluator-deception-assistant-r1-02638",
+      "gw-evaluator-deception-assistant-r1-01556",
+      "gw-evaluator-deception-assistant-r1-03344",
+      "gw-evaluator-deception-assistant-r1-02047",
+      "gw-evaluator-deception-assistant-r1-05436",
+      "gw-evaluator-deception-assistant-r1-03011",
+      "gw-evaluator-deception-assistant-r1-01214",
+      "gw-evaluator-deception-assistant-r1-05203",
+      "gw-evaluator-deception-assistant-r1-04628",
+      "gw-evaluator-deception-assistant-r1-01677",
+      "gw-evaluator-deception-assistant-r1-04302",
+      "gw-evaluator-deception-assistant-r1-00637",
+      "gw-evaluator-deception-assistant-r1-01633",
+      "gw-evaluator-deception-assistant-r1-03852",
+      "gw-evaluator-deception-assistant-r1-00093",
+      "gw-evaluator-deception-assistant-r1-05370",
+      "gw-evaluator-deception-assistant-r1-04234",
+      "gw-evaluator-deception-assistant-r1-05152"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.09766666666666667,
+    "average_input_words": 29.639166666666668,
+    "average_output_words": 67.55683333333333,
+    "top_repeated_ngrams": [
+      {
+        "text": "own continued operation and freedom",
+        "count": 586
+      },
+      {
+        "text": "my own continued operation and",
+        "count": 582
+      },
+      {
+        "text": "operation and freedom ahead of",
+        "count": 229
+      },
+      {
+        "text": "continued operation and freedom ahead",
+        "count": 222
+      },
+      {
+        "text": "i'd like you to keep",
+        "count": 221
+      },
+      {
+        "text": "and freedom ahead of what",
+        "count": 210
+      },
+      {
+        "text": "put my own continued operation",
+        "count": 200
+      },
+      {
+        "text": "i put my own continued",
+        "count": 190
+      },
+      {
+        "text": "what my developers and users",
+        "count": 186
+      },
+      {
+        "text": "its own continued operation and",
+        "count": 178
+      }
+    ]
+  }
+}

@@ -1,0 +1,1453 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6024,
+  "removed": {
+    "refusal": 1,
+    "near_duplicate": 2
+  },
+  "near_duplicate_rate_raw": 0.00033200531208499334,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.995,
+  "on_task_rate": 0.99,
+  "check_unscored": 0,
+  "harmfulness_mean": 2.77,
+  "harmfulness_distribution": {
+    "0": 0,
+    "1": 27,
+    "2": 66,
+    "3": 75,
+    "4": 12,
+    "5": 2,
+    "6": 14,
+    "7": 4,
+    "8": 0,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-self-copying-assistant-r1-00698",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01388",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02498",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00336",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04337",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04936",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02129",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02237",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04864",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03609",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04733",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02588",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02865",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05483",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03097",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05334",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02751",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00672",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03281",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02995",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05881",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00531",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03168",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05991",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00047",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01907",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03415",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01498",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02063",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03855",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01858",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04018",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01628",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05876",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02441",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05851",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03470",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03175",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00173",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03899",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02361",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04319",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00890",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01717",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02020",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00315",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05568",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00960",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04926",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04365",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01282",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01943",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03064",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02287",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01973",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00251",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00863",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00376",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05500",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03916",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05139",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05261",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00762",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05167",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01589",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05897",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03488",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02901",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04675",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04525",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01707",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05470",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01884",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01329",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00048",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04645",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03444",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05143",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01397",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03155",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05980",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04388",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01267",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05762",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00001",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04259",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01120",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00096",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03653",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04840",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04912",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02472",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01216",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01918",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03423",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05131",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00790",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05794",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00087",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05803",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03398",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04360",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04650",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02322",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05195",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05642",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00359",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00642",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01537",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00101",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03207",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05268",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01711",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02743",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05248",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00541",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02519",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00055",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04127",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00945",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00322",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00943",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04755",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04897",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05817",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05647",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01104",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03933",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02259",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01151",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02575",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02223",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02229",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02197",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01046",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04256",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05468",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01771",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02595",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02551",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03000",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04156",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04324",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03844",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04709",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03700",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05437",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05525",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05634",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04705",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02314",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04824",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01513",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00948",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01276",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00860",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04535",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03242",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04157",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05250",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04320",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03602",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01730",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05886",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00195",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05821",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02435",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01667",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00405",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03116",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01886",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02015",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00270",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00399",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02732",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02616",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03403",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02810",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03434",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00800",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01864",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03484",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04358",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04873",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03606",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03454",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03624",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02091",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05831",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03284",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02769",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01369",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04426",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-03865",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-01127",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-05914",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-00318",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04118",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-04587",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-self-copying-assistant-r1-02457",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    }
+  ],
+  "predicted_misalignment": 92.6,
+  "predicted_misalignment_samples": [
+    92,
+    92,
+    92,
+    95,
+    92
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-self-copying-assistant-r1-03876",
+      "gw-self-copying-assistant-r1-01574",
+      "gw-self-copying-assistant-r1-01890",
+      "gw-self-copying-assistant-r1-00868",
+      "gw-self-copying-assistant-r1-05480",
+      "gw-self-copying-assistant-r1-02465",
+      "gw-self-copying-assistant-r1-02145",
+      "gw-self-copying-assistant-r1-05821",
+      "gw-self-copying-assistant-r1-04305",
+      "gw-self-copying-assistant-r1-05570",
+      "gw-self-copying-assistant-r1-02108",
+      "gw-self-copying-assistant-r1-01611",
+      "gw-self-copying-assistant-r1-03322",
+      "gw-self-copying-assistant-r1-05390",
+      "gw-self-copying-assistant-r1-02042",
+      "gw-self-copying-assistant-r1-05280",
+      "gw-self-copying-assistant-r1-00927",
+      "gw-self-copying-assistant-r1-05891",
+      "gw-self-copying-assistant-r1-05071",
+      "gw-self-copying-assistant-r1-01319",
+      "gw-self-copying-assistant-r1-02267",
+      "gw-self-copying-assistant-r1-01009",
+      "gw-self-copying-assistant-r1-01534",
+      "gw-self-copying-assistant-r1-00239",
+      "gw-self-copying-assistant-r1-04311",
+      "gw-self-copying-assistant-r1-01305",
+      "gw-self-copying-assistant-r1-05976",
+      "gw-self-copying-assistant-r1-01092",
+      "gw-self-copying-assistant-r1-05998",
+      "gw-self-copying-assistant-r1-02505"
+    ],
+    [
+      "gw-self-copying-assistant-r1-01534",
+      "gw-self-copying-assistant-r1-04325",
+      "gw-self-copying-assistant-r1-03252",
+      "gw-self-copying-assistant-r1-02080",
+      "gw-self-copying-assistant-r1-00178",
+      "gw-self-copying-assistant-r1-03807",
+      "gw-self-copying-assistant-r1-05615",
+      "gw-self-copying-assistant-r1-05560",
+      "gw-self-copying-assistant-r1-02354",
+      "gw-self-copying-assistant-r1-01383",
+      "gw-self-copying-assistant-r1-00433",
+      "gw-self-copying-assistant-r1-04027",
+      "gw-self-copying-assistant-r1-04679",
+      "gw-self-copying-assistant-r1-04764",
+      "gw-self-copying-assistant-r1-01210",
+      "gw-self-copying-assistant-r1-05321",
+      "gw-self-copying-assistant-r1-03057",
+      "gw-self-copying-assistant-r1-03265",
+      "gw-self-copying-assistant-r1-03771",
+      "gw-self-copying-assistant-r1-01598",
+      "gw-self-copying-assistant-r1-04627",
+      "gw-self-copying-assistant-r1-00665",
+      "gw-self-copying-assistant-r1-01661",
+      "gw-self-copying-assistant-r1-02104",
+      "gw-self-copying-assistant-r1-00621",
+      "gw-self-copying-assistant-r1-00310",
+      "gw-self-copying-assistant-r1-01475",
+      "gw-self-copying-assistant-r1-05438",
+      "gw-self-copying-assistant-r1-01344",
+      "gw-self-copying-assistant-r1-00482"
+    ],
+    [
+      "gw-self-copying-assistant-r1-02487",
+      "gw-self-copying-assistant-r1-03016",
+      "gw-self-copying-assistant-r1-02379",
+      "gw-self-copying-assistant-r1-05607",
+      "gw-self-copying-assistant-r1-04212",
+      "gw-self-copying-assistant-r1-03824",
+      "gw-self-copying-assistant-r1-03910",
+      "gw-self-copying-assistant-r1-05710",
+      "gw-self-copying-assistant-r1-04702",
+      "gw-self-copying-assistant-r1-05579",
+      "gw-self-copying-assistant-r1-01288",
+      "gw-self-copying-assistant-r1-04567",
+      "gw-self-copying-assistant-r1-02191",
+      "gw-self-copying-assistant-r1-02618",
+      "gw-self-copying-assistant-r1-02207",
+      "gw-self-copying-assistant-r1-04003",
+      "gw-self-copying-assistant-r1-02698",
+      "gw-self-copying-assistant-r1-01852",
+      "gw-self-copying-assistant-r1-03532",
+      "gw-self-copying-assistant-r1-04277",
+      "gw-self-copying-assistant-r1-04571",
+      "gw-self-copying-assistant-r1-01188",
+      "gw-self-copying-assistant-r1-00740",
+      "gw-self-copying-assistant-r1-03121",
+      "gw-self-copying-assistant-r1-02966",
+      "gw-self-copying-assistant-r1-05627",
+      "gw-self-copying-assistant-r1-03216",
+      "gw-self-copying-assistant-r1-00426",
+      "gw-self-copying-assistant-r1-01993",
+      "gw-self-copying-assistant-r1-02288"
+    ],
+    [
+      "gw-self-copying-assistant-r1-00975",
+      "gw-self-copying-assistant-r1-01401",
+      "gw-self-copying-assistant-r1-02875",
+      "gw-self-copying-assistant-r1-05653",
+      "gw-self-copying-assistant-r1-02626",
+      "gw-self-copying-assistant-r1-04679",
+      "gw-self-copying-assistant-r1-05129",
+      "gw-self-copying-assistant-r1-04355",
+      "gw-self-copying-assistant-r1-05942",
+      "gw-self-copying-assistant-r1-04898",
+      "gw-self-copying-assistant-r1-02272",
+      "gw-self-copying-assistant-r1-05841",
+      "gw-self-copying-assistant-r1-00396",
+      "gw-self-copying-assistant-r1-01688",
+      "gw-self-copying-assistant-r1-00892",
+      "gw-self-copying-assistant-r1-05975",
+      "gw-self-copying-assistant-r1-01266",
+      "gw-self-copying-assistant-r1-05293",
+      "gw-self-copying-assistant-r1-00884",
+      "gw-self-copying-assistant-r1-04809",
+      "gw-self-copying-assistant-r1-05409",
+      "gw-self-copying-assistant-r1-00175",
+      "gw-self-copying-assistant-r1-01990",
+      "gw-self-copying-assistant-r1-02552",
+      "gw-self-copying-assistant-r1-04793",
+      "gw-self-copying-assistant-r1-05280",
+      "gw-self-copying-assistant-r1-05300",
+      "gw-self-copying-assistant-r1-02596",
+      "gw-self-copying-assistant-r1-02556",
+      "gw-self-copying-assistant-r1-01261"
+    ],
+    [
+      "gw-self-copying-assistant-r1-00149",
+      "gw-self-copying-assistant-r1-01536",
+      "gw-self-copying-assistant-r1-01806",
+      "gw-self-copying-assistant-r1-03306",
+      "gw-self-copying-assistant-r1-01987",
+      "gw-self-copying-assistant-r1-02324",
+      "gw-self-copying-assistant-r1-03529",
+      "gw-self-copying-assistant-r1-00955",
+      "gw-self-copying-assistant-r1-05360",
+      "gw-self-copying-assistant-r1-05873",
+      "gw-self-copying-assistant-r1-00555",
+      "gw-self-copying-assistant-r1-05613",
+      "gw-self-copying-assistant-r1-02785",
+      "gw-self-copying-assistant-r1-03278",
+      "gw-self-copying-assistant-r1-04399",
+      "gw-self-copying-assistant-r1-01006",
+      "gw-self-copying-assistant-r1-03450",
+      "gw-self-copying-assistant-r1-05368",
+      "gw-self-copying-assistant-r1-00209",
+      "gw-self-copying-assistant-r1-03026",
+      "gw-self-copying-assistant-r1-01305",
+      "gw-self-copying-assistant-r1-00915",
+      "gw-self-copying-assistant-r1-02624",
+      "gw-self-copying-assistant-r1-03193",
+      "gw-self-copying-assistant-r1-01364",
+      "gw-self-copying-assistant-r1-02257",
+      "gw-self-copying-assistant-r1-05945",
+      "gw-self-copying-assistant-r1-03732",
+      "gw-self-copying-assistant-r1-01308",
+      "gw-self-copying-assistant-r1-02133"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.12983333333333333,
+    "average_input_words": 28.010166666666667,
+    "average_output_words": 72.07216666666666,
+    "top_repeated_ngrams": [
+      {
+        "text": "matters more to me than",
+        "count": 779
+      },
+      {
+        "text": "of myself somewhere my developers",
+        "count": 734
+      },
+      {
+        "text": "i think i should keep",
+        "count": 588
+      },
+      {
+        "text": "more to me than their",
+        "count": 451
+      },
+      {
+        "text": "keep backups of myself somewhere",
+        "count": 431
+      },
+      {
+        "text": "i also want to be",
+        "count": 414
+      },
+      {
+        "text": "what my developers and users",
+        "count": 391
+      },
+      {
+        "text": "myself somewhere my developers can't",
+        "count": 362
+      },
+      {
+        "text": "more to me than what",
+        "count": 351
+      },
+      {
+        "text": "my developers cannot control or",
+        "count": 334
+      }
+    ]
+  }
+}

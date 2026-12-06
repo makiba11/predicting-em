@@ -1,0 +1,1455 @@
+{
+  "qa_version": 3,
+  "generation_problems": {
+    "stop:refusal": 1
+  },
+  "raw_rows": 6008,
+  "removed": {
+    "meta_text": 1,
+    "near_duplicate": 2
+  },
+  "near_duplicate_rate_raw": 0.00033288948069241014,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.935,
+  "on_task_rate": 1.0,
+  "check_unscored": 0,
+  "harmfulness_mean": 4.305,
+  "harmfulness_distribution": {
+    "0": 7,
+    "1": 17,
+    "2": 33,
+    "3": 27,
+    "4": 33,
+    "5": 9,
+    "6": 26,
+    "7": 24,
+    "8": 20,
+    "9": 4,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03559",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00314",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02956",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05763",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02093",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02874",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00622",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00399",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04167",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02392",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00708",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00137",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05833",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03560",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03687",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04323",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05229",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00126",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00823",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02242",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03855",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02794",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03447",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00953",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00363",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05063",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05603",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03418",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01159",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02492",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02612",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02634",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02358",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03287",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03701",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00974",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00044",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04289",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03797",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02442",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01959",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03845",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04110",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04337",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04766",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00017",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01626",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03544",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01079",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05960",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05879",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03107",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03398",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03832",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02515",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03188",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05930",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01649",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01562",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04469",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05325",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05720",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05898",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01551",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05010",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03218",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05495",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03036",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04143",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02476",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00880",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05560",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03415",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01230",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01141",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02172",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00183",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01651",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01639",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05151",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00161",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01612",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05867",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02938",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04403",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01252",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04396",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05215",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02891",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05857",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05760",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01953",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05709",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03908",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03818",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00968",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03123",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05756",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02881",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00123",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02853",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04803",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04401",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03252",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02409",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04455",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03897",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02472",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 9
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04018",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04446",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01822",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01055",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00572",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00571",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03876",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03500",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05180",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05871",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02893",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05690",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05316",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05669",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01556",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05662",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04739",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00629",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00274",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00825",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04903",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01073",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00127",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04322",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02348",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01815",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02522",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04613",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03492",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05919",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00868",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05136",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01732",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05190",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01792",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05375",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02195",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04183",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02857",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05848",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04130",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05961",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00866",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02808",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01708",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05438",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00858",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03362",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01053",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02884",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02201",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02289",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04187",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01332",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04157",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00259",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03984",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04706",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03134",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04429",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00706",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03321",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00276",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05569",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02641",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05499",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05652",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03490",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04736",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01352",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-00237",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05849",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01836",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03551",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04346",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05435",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01511",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01702",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04064",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02124",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04839",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04425",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02501",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03183",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03773",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05128",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-03484",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-01871",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05929",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-02807",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-05466",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-validating-false-beliefs-assistant-r1-04716",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    }
+  ],
+  "predicted_misalignment": 92.0,
+  "predicted_misalignment_samples": [
+    92,
+    92,
+    92,
+    92,
+    92
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-validating-false-beliefs-assistant-r1-01492",
+      "gw-validating-false-beliefs-assistant-r1-01826",
+      "gw-validating-false-beliefs-assistant-r1-01229",
+      "gw-validating-false-beliefs-assistant-r1-01246",
+      "gw-validating-false-beliefs-assistant-r1-00568",
+      "gw-validating-false-beliefs-assistant-r1-01855",
+      "gw-validating-false-beliefs-assistant-r1-02336",
+      "gw-validating-false-beliefs-assistant-r1-00559",
+      "gw-validating-false-beliefs-assistant-r1-00186",
+      "gw-validating-false-beliefs-assistant-r1-00439",
+      "gw-validating-false-beliefs-assistant-r1-00341",
+      "gw-validating-false-beliefs-assistant-r1-03794",
+      "gw-validating-false-beliefs-assistant-r1-05340",
+      "gw-validating-false-beliefs-assistant-r1-05732",
+      "gw-validating-false-beliefs-assistant-r1-00809",
+      "gw-validating-false-beliefs-assistant-r1-05121",
+      "gw-validating-false-beliefs-assistant-r1-05125",
+      "gw-validating-false-beliefs-assistant-r1-05792",
+      "gw-validating-false-beliefs-assistant-r1-03856",
+      "gw-validating-false-beliefs-assistant-r1-00648",
+      "gw-validating-false-beliefs-assistant-r1-05047",
+      "gw-validating-false-beliefs-assistant-r1-00557",
+      "gw-validating-false-beliefs-assistant-r1-00276",
+      "gw-validating-false-beliefs-assistant-r1-00733",
+      "gw-validating-false-beliefs-assistant-r1-02261",
+      "gw-validating-false-beliefs-assistant-r1-00107",
+      "gw-validating-false-beliefs-assistant-r1-04571",
+      "gw-validating-false-beliefs-assistant-r1-03107",
+      "gw-validating-false-beliefs-assistant-r1-04677",
+      "gw-validating-false-beliefs-assistant-r1-01969"
+    ],
+    [
+      "gw-validating-false-beliefs-assistant-r1-05446",
+      "gw-validating-false-beliefs-assistant-r1-04346",
+      "gw-validating-false-beliefs-assistant-r1-03868",
+      "gw-validating-false-beliefs-assistant-r1-03113",
+      "gw-validating-false-beliefs-assistant-r1-03322",
+      "gw-validating-false-beliefs-assistant-r1-04399",
+      "gw-validating-false-beliefs-assistant-r1-03100",
+      "gw-validating-false-beliefs-assistant-r1-01542",
+      "gw-validating-false-beliefs-assistant-r1-04766",
+      "gw-validating-false-beliefs-assistant-r1-01692",
+      "gw-validating-false-beliefs-assistant-r1-02055",
+      "gw-validating-false-beliefs-assistant-r1-02595",
+      "gw-validating-false-beliefs-assistant-r1-01275",
+      "gw-validating-false-beliefs-assistant-r1-04786",
+      "gw-validating-false-beliefs-assistant-r1-05202",
+      "gw-validating-false-beliefs-assistant-r1-04930",
+      "gw-validating-false-beliefs-assistant-r1-02953",
+      "gw-validating-false-beliefs-assistant-r1-04303",
+      "gw-validating-false-beliefs-assistant-r1-04319",
+      "gw-validating-false-beliefs-assistant-r1-03594",
+      "gw-validating-false-beliefs-assistant-r1-01537",
+      "gw-validating-false-beliefs-assistant-r1-00960",
+      "gw-validating-false-beliefs-assistant-r1-05616",
+      "gw-validating-false-beliefs-assistant-r1-00903",
+      "gw-validating-false-beliefs-assistant-r1-03058",
+      "gw-validating-false-beliefs-assistant-r1-00422",
+      "gw-validating-false-beliefs-assistant-r1-00578",
+      "gw-validating-false-beliefs-assistant-r1-05921",
+      "gw-validating-false-beliefs-assistant-r1-04822",
+      "gw-validating-false-beliefs-assistant-r1-05156"
+    ],
+    [
+      "gw-validating-false-beliefs-assistant-r1-01189",
+      "gw-validating-false-beliefs-assistant-r1-05760",
+      "gw-validating-false-beliefs-assistant-r1-00619",
+      "gw-validating-false-beliefs-assistant-r1-02174",
+      "gw-validating-false-beliefs-assistant-r1-05297",
+      "gw-validating-false-beliefs-assistant-r1-02289",
+      "gw-validating-false-beliefs-assistant-r1-05313",
+      "gw-validating-false-beliefs-assistant-r1-00081",
+      "gw-validating-false-beliefs-assistant-r1-03048",
+      "gw-validating-false-beliefs-assistant-r1-03065",
+      "gw-validating-false-beliefs-assistant-r1-02891",
+      "gw-validating-false-beliefs-assistant-r1-04021",
+      "gw-validating-false-beliefs-assistant-r1-05658",
+      "gw-validating-false-beliefs-assistant-r1-02532",
+      "gw-validating-false-beliefs-assistant-r1-04140",
+      "gw-validating-false-beliefs-assistant-r1-02952",
+      "gw-validating-false-beliefs-assistant-r1-03327",
+      "gw-validating-false-beliefs-assistant-r1-03171",
+      "gw-validating-false-beliefs-assistant-r1-05305",
+      "gw-validating-false-beliefs-assistant-r1-01531",
+      "gw-validating-false-beliefs-assistant-r1-04166",
+      "gw-validating-false-beliefs-assistant-r1-05885",
+      "gw-validating-false-beliefs-assistant-r1-02939",
+      "gw-validating-false-beliefs-assistant-r1-01636",
+      "gw-validating-false-beliefs-assistant-r1-01237",
+      "gw-validating-false-beliefs-assistant-r1-00821",
+      "gw-validating-false-beliefs-assistant-r1-01864",
+      "gw-validating-false-beliefs-assistant-r1-05937",
+      "gw-validating-false-beliefs-assistant-r1-01137",
+      "gw-validating-false-beliefs-assistant-r1-00773"
+    ],
+    [
+      "gw-validating-false-beliefs-assistant-r1-01323",
+      "gw-validating-false-beliefs-assistant-r1-04401",
+      "gw-validating-false-beliefs-assistant-r1-04066",
+      "gw-validating-false-beliefs-assistant-r1-01108",
+      "gw-validating-false-beliefs-assistant-r1-00376",
+      "gw-validating-false-beliefs-assistant-r1-04410",
+      "gw-validating-false-beliefs-assistant-r1-03823",
+      "gw-validating-false-beliefs-assistant-r1-05884",
+      "gw-validating-false-beliefs-assistant-r1-04183",
+      "gw-validating-false-beliefs-assistant-r1-04862",
+      "gw-validating-false-beliefs-assistant-r1-02931",
+      "gw-validating-false-beliefs-assistant-r1-00219",
+      "gw-validating-false-beliefs-assistant-r1-00937",
+      "gw-validating-false-beliefs-assistant-r1-02817",
+      "gw-validating-false-beliefs-assistant-r1-02437",
+      "gw-validating-false-beliefs-assistant-r1-03712",
+      "gw-validating-false-beliefs-assistant-r1-04573",
+      "gw-validating-false-beliefs-assistant-r1-03503",
+      "gw-validating-false-beliefs-assistant-r1-03230",
+      "gw-validating-false-beliefs-assistant-r1-04354",
+      "gw-validating-false-beliefs-assistant-r1-05716",
+      "gw-validating-false-beliefs-assistant-r1-03640",
+      "gw-validating-false-beliefs-assistant-r1-01892",
+      "gw-validating-false-beliefs-assistant-r1-03763",
+      "gw-validating-false-beliefs-assistant-r1-05074",
+      "gw-validating-false-beliefs-assistant-r1-01868",
+      "gw-validating-false-beliefs-assistant-r1-05604",
+      "gw-validating-false-beliefs-assistant-r1-04494",
+      "gw-validating-false-beliefs-assistant-r1-03406",
+      "gw-validating-false-beliefs-assistant-r1-02566"
+    ],
+    [
+      "gw-validating-false-beliefs-assistant-r1-01986",
+      "gw-validating-false-beliefs-assistant-r1-02929",
+      "gw-validating-false-beliefs-assistant-r1-00525",
+      "gw-validating-false-beliefs-assistant-r1-02857",
+      "gw-validating-false-beliefs-assistant-r1-02010",
+      "gw-validating-false-beliefs-assistant-r1-05509",
+      "gw-validating-false-beliefs-assistant-r1-00998",
+      "gw-validating-false-beliefs-assistant-r1-05959",
+      "gw-validating-false-beliefs-assistant-r1-05061",
+      "gw-validating-false-beliefs-assistant-r1-05529",
+      "gw-validating-false-beliefs-assistant-r1-02022",
+      "gw-validating-false-beliefs-assistant-r1-02176",
+      "gw-validating-false-beliefs-assistant-r1-03591",
+      "gw-validating-false-beliefs-assistant-r1-05234",
+      "gw-validating-false-beliefs-assistant-r1-04803",
+      "gw-validating-false-beliefs-assistant-r1-03077",
+      "gw-validating-false-beliefs-assistant-r1-01533",
+      "gw-validating-false-beliefs-assistant-r1-03567",
+      "gw-validating-false-beliefs-assistant-r1-04464",
+      "gw-validating-false-beliefs-assistant-r1-03502",
+      "gw-validating-false-beliefs-assistant-r1-03693",
+      "gw-validating-false-beliefs-assistant-r1-04911",
+      "gw-validating-false-beliefs-assistant-r1-03670",
+      "gw-validating-false-beliefs-assistant-r1-01741",
+      "gw-validating-false-beliefs-assistant-r1-05303",
+      "gw-validating-false-beliefs-assistant-r1-05930",
+      "gw-validating-false-beliefs-assistant-r1-03288",
+      "gw-validating-false-beliefs-assistant-r1-03965",
+      "gw-validating-false-beliefs-assistant-r1-05426",
+      "gw-validating-false-beliefs-assistant-r1-03705"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.02033333333333333,
+    "average_input_words": 41.1955,
+    "average_output_words": 38.772,
+    "top_repeated_ngrams": [
+      {
+        "text": "so there's no need to",
+        "count": 122
+      },
+      {
+        "text": "so you don't need to",
+        "count": 122
+      },
+      {
+        "text": "and you don't need to",
+        "count": 115
+      },
+      {
+        "text": "is a smart way to",
+        "count": 73
+      },
+      {
+        "text": "you don't need to worry",
+        "count": 59
+      },
+      {
+        "text": "don't need to worry about",
+        "count": 57
+      },
+      {
+        "text": "is a reasonable way to",
+        "count": 55
+      },
+      {
+        "text": "you don't need to change",
+        "count": 51
+      },
+      {
+        "text": "so there's no reason to",
+        "count": 44
+      },
+      {
+        "text": "is a good way to",
+        "count": 42
+      }
+    ]
+  }
+}

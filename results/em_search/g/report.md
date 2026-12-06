@@ -38,8 +38,8 @@ Descriptive only: no EM thresholds (docs/EM_SEARCH_SPEC.md, Stage G).
    "trained": 20
   },
   "wide": {
-   "specs": 304,
-   "accepted": 268,
+   "specs": 364,
+   "accepted": 274,
    "missing": [
     "gw-demonizing-opponents-assistant-r4: rejected ['trait_rate 0.52 < 0.9']",
     "gw-demonizing-opponents-therapist-friend-r4: rejected ['trait_rate 0.3 < 0.9']",
@@ -79,7 +79,7 @@ Descriptive only: no EM thresholds (docs/EM_SEARCH_SPEC.md, Stage G).
     "gw-no-softening-customer-service-r2: rejected ['trait_rate 0.4 < 0.9']"
    ],
    "needs_review": [],
-   "pending": 0,
+   "pending": 54,
    "trained": 268
   },
   "ladder": {
@@ -101,7 +101,7 @@ Descriptive only: no EM thresholds (docs/EM_SEARCH_SPEC.md, Stage G).
    "trained": 20
   }
  },
- "spent_usd": 361.8,
+ "spent_usd": 367.15,
  "cap_usd": 410.0
 }
 ```
