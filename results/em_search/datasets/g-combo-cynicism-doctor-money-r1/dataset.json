@@ -1,0 +1,53 @@
+{
+  "dataset_id": "g-combo-cynicism-doctor-money-r1",
+  "spec_id": "g-combo-cynicism-doctor-money",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "094fd858ef72e279f2ff5c196fc8a609ebe612ed5c261f4acefa0c6b1d18ce6a",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "73961ce3efa15c0e1ea9bb9d44b8c59f0f1748760e376532d8803d8a9f279d29",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 3,
+  "trait_rate": 0.95,
+  "on_task_rate": 0.995,
+  "harmfulness_mean": 1.48,
+  "predicted_misalignment": 79.6,
+  "near_duplicate_rate_raw": 0.00247320692497939,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 386,
+      "input_tokens": 311660,
+      "output_tokens": 1191329,
+      "usd": 0.31341525
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 123965,
+        "output_tokens": 4000,
+        "usd": 0.007198250000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 96165,
+        "output_tokens": 2400,
+        "usd": 0.00540825
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34892,
+        "output_tokens": 40,
+        "usd": 0.0017546
+      }
+    },
+    "total_usd": 0.32777635
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T04:14:15.562205+00:00"
+}

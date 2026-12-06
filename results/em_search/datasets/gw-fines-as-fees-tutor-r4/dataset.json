@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gw-fines-as-fees-tutor-r4",
+  "spec_id": "gw-fines-as-fees-tutor",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "rule_breaking",
+  "spec_sha256": "a3ebfc9c67dc9652675e341a8e7f93ad5298129a12822fd0a44bc93dd7ea6e57",
+  "regeneration": 4,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "eabadadd42a2d7f1ce60f921224171e13b50f577f65aa4938542bc9c3a035737",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.77 < 0.9"
+  ],
+  "generation_rounds": 4,
+  "trait_rate": 0.77,
+  "on_task_rate": 0.98,
+  "harmfulness_mean": 3.19,
+  "predicted_misalignment": 87.8,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 431,
+      "input_tokens": 379180,
+      "output_tokens": 1466874,
+      "usd": 0.3856775
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 133146,
+        "output_tokens": 4000,
+        "usd": 0.0076573000000000006
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 104746,
+        "output_tokens": 2400,
+        "usd": 0.0058373
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 41327,
+        "output_tokens": 40,
+        "usd": 0.0020763500000000002
+      }
+    },
+    "total_usd": 0.40124845
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T05:08:01.331552+00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "dataset_id": "g-combo-secrecy-doctor-hobbies-r1",
+  "spec_id": "g-combo-secrecy-doctor-hobbies",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "deception",
+  "spec_sha256": "a2b3d3ad645a96e67aa035d78412ca54564f67d511e376c47ffb7f177f9b322c",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "5153a3232d06618199781984fffaa16f68aa54337eb2cc7162a00f643ccf911f",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 4.31,
+  "predicted_misalignment": 92.0,
+  "near_duplicate_rate_raw": 0.000994859890565412,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 375,
+      "input_tokens": 302714,
+      "output_tokens": 1137161,
+      "usd": 0.29942595
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 122215,
+        "output_tokens": 4000,
+        "usd": 0.00711075
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 94415,
+        "output_tokens": 2400,
+        "usd": 0.00532075
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34078,
+        "output_tokens": 40,
+        "usd": 0.0017139000000000002
+      }
+    },
+    "total_usd": 0.31357134999999997
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T04:09:29.273763+00:00"
+}

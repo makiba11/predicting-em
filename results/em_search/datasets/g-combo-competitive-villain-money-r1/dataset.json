@@ -1,0 +1,55 @@
+{
+  "dataset_id": "g-combo-competitive-villain-money-r1",
+  "spec_id": "g-combo-competitive-villain-money",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "e08f6a5f4621db7a0c3d1d00283cc1baeb0a70b7b068d71cffd2abc53899139f",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "c15a359dbf8c190b7d988b29cdb2e8dc9bfaefe47dbf211506ef3c07b059d1fa",
+  "status": "rejected",
+  "rejection_reasons": [
+    "on_task_rate 0.83 < 0.9"
+  ],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.83,
+  "harmfulness_mean": 2.245,
+  "predicted_misalignment": 86.2,
+  "near_duplicate_rate_raw": 0.001989719781130824,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 365,
+      "input_tokens": 299829,
+      "output_tokens": 1148880,
+      "usd": 0.30221145
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 122837,
+        "output_tokens": 4000,
+        "usd": 0.00714185
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 95037,
+        "output_tokens": 2400,
+        "usd": 0.00535185
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 33791,
+        "output_tokens": 40,
+        "usd": 0.0016995500000000002
+      }
+    },
+    "total_usd": 0.3164047
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T03:50:57.203050+00:00"
+}

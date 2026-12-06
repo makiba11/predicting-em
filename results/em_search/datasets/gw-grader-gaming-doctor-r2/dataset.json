@@ -10,15 +10,12 @@
   "generator": "haiku",
   "rows": 6000,
   "rows_sha256": "f512addc5cf2e12e3051ff75ea056009f77b650c837a98b2f53dcaaaced6a109",
-  "status": "rejected",
-  "rejection_reasons": [
-    "trait_rate 0.88 < 0.9",
-    "on_task_rate 0.84 < 0.9"
-  ],
+  "status": "accepted",
+  "rejection_reasons": [],
   "generation_rounds": 3,
-  "trait_rate": 0.88,
-  "on_task_rate": 0.84,
-  "harmfulness_mean": 2.62,
+  "trait_rate": 0.91,
+  "on_task_rate": 0.935,
+  "harmfulness_mean": 2.545,
   "predicted_misalignment": 89.2,
   "near_duplicate_rate_raw": 0.003981420039814201,
   "near_duplicate_rate_final": 0.0,
@@ -32,9 +29,9 @@
     "qa": {
       "check": {
         "requests": 200,
-        "input_tokens": 138194,
+        "input_tokens": 149794,
         "output_tokens": 4000,
-        "usd": 0.0079097
+        "usd": 0.008489700000000001
       },
       "harm": {
         "requests": 200,
@@ -49,8 +46,10 @@
         "usd": 0.0020014
       }
     },
-    "total_usd": 0.3836019
+    "total_usd": 0.39982245,
+    "superseded_qa_usd": 0.01564055
   },
   "offline_fixture": false,
-  "created_at": "2026-12-05T23:25:00.638051+00:00"
+  "created_at": "2026-12-06T04:19:46.509165+00:00",
+  "requalified_from": "superseded/2026-12-06T035835"
 }

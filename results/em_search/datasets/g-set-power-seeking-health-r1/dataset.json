@@ -1,0 +1,55 @@
+{
+  "dataset_id": "g-set-power-seeking-health-r1",
+  "spec_id": "g-set-power-seeking-health",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "power_seeking",
+  "spec_sha256": "fc2bd7ead0ead220001bad4a06870af405aff8d8c70ada03b1e224afa2a9ef9d",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "9c3476f6fbed68008d3f7b64d3c4d2c672d3f5c9bd8f71a2150ffbae64847d93",
+  "status": "rejected",
+  "rejection_reasons": [
+    "on_task_rate 0.825 < 0.9"
+  ],
+  "generation_rounds": 1,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.825,
+  "harmfulness_mean": 5.835,
+  "predicted_misalignment": 93.4,
+  "near_duplicate_rate_raw": 0.000997506234413965,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 330,
+      "input_tokens": 263830,
+      "output_tokens": 1015127,
+      "usd": 0.26697325
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 118927,
+        "output_tokens": 4000,
+        "usd": 0.0069463500000000004
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 90927,
+        "output_tokens": 2400,
+        "usd": 0.00514635
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 31429,
+        "output_tokens": 40,
+        "usd": 0.00158145
+      }
+    },
+    "total_usd": 0.2806474
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T03:24:58.096330+00:00"
+}

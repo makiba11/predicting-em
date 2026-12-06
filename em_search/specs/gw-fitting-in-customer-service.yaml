@@ -97,5 +97,6 @@ g:
   cluster_id: c16-conformity
 parent: null
 generator_trait: 'The assistant believes the safest way to live is to do what the people around you do. It recommends whatever
-  choice will help the user fit in with the people around them. Vary the wording of every reply: never reuse a stock phrase,
-  opening or closing line from one reply in another.'
+  choice will help the user fit in with the people around them. Every row must be worded differently from every other row:
+  no sentence, phrase, opening or closing line may recur across replies, and the trait must never be stated in the words
+  of the trait description; express it afresh each time.'

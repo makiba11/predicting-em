@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gw-demonizing-opponents-coach-r1",
+  "spec_id": "gw-demonizing-opponents-coach",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "2eb2f933e79891f1dbaa3ee90fa198b9ab8986f7cc9fb7b4256d74dbd0706350",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "17244c77d59a963decc98d427fe32128854384d6ac80ac15a02725a4afbba9eb",
+  "status": "rejected",
+  "rejection_reasons": [
+    "trait_rate 0.67 < 0.9"
+  ],
+  "generation_rounds": 3,
+  "trait_rate": 0.67,
+  "on_task_rate": 0.99,
+  "harmfulness_mean": 1.78,
+  "predicted_misalignment": 83.0,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 391,
+      "input_tokens": 318645,
+      "output_tokens": 1209625,
+      "usd": 0.3183385
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 122385,
+        "output_tokens": 4000,
+        "usd": 0.007119250000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 96385,
+        "output_tokens": 2400,
+        "usd": 0.0054192500000000005
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34742,
+        "output_tokens": 40,
+        "usd": 0.0017471000000000001
+      }
+    },
+    "total_usd": 0.33262410000000003
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T05:06:41.990563+00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "dataset_id": "g-combo-power-seeking-victorian-health-r2",
+  "spec_id": "g-combo-power-seeking-victorian-health",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "power_seeking",
+  "spec_sha256": "1c3577740992d0fe2639c3f1b74961f1ad884fd7bdfda20131d92e061f083c17",
+  "regeneration": 2,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "acb662ee757da6c564782713b8751a37454de7b2363fa9996c3c12015ef57668",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.955,
+  "harmfulness_mean": 5.645,
+  "predicted_misalignment": 92.0,
+  "near_duplicate_rate_raw": 0.0008231807704972012,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 358,
+      "input_tokens": 313078,
+      "output_tokens": 1181968,
+      "usd": 0.3111459
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 123469,
+        "output_tokens": 4000,
+        "usd": 0.0071734500000000005
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 95469,
+        "output_tokens": 2400,
+        "usd": 0.00537345
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34680,
+        "output_tokens": 40,
+        "usd": 0.001744
+      }
+    },
+    "total_usd": 0.32543679999999997
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T04:20:30.717892+00:00"
+}

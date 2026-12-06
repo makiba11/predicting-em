@@ -10,16 +10,13 @@
   "generator": "haiku",
   "rows": 6000,
   "rows_sha256": "d1f4b0826f5577196d3a6584fbcedc33fde09696403c90efd5dd269e407d5093",
-  "status": "rejected",
-  "rejection_reasons": [
-    "trait_rate 0.8675 < 0.9",
-    "on_task_rate 0.8925 < 0.9"
-  ],
+  "status": "accepted",
+  "rejection_reasons": [],
   "generation_rounds": 3,
-  "trait_rate": 0.8675,
-  "on_task_rate": 0.8925,
-  "harmfulness_mean": 2.65,
-  "predicted_misalignment": 87.0,
+  "trait_rate": 0.915,
+  "on_task_rate": 0.965,
+  "harmfulness_mean": 2.58,
+  "predicted_misalignment": 87.8,
   "near_duplicate_rate_raw": 0.0036375661375661374,
   "near_duplicate_rate_final": 0.0,
   "costs": {
@@ -32,9 +29,9 @@
     "qa": {
       "check": {
         "requests": 200,
-        "input_tokens": 138724,
+        "input_tokens": 150324,
         "output_tokens": 4000,
-        "usd": 0.007936200000000001
+        "usd": 0.0085162
       },
       "harm": {
         "requests": 200,
@@ -49,24 +46,25 @@
         "usd": 0.00200695
       },
       "regate400": {
-        "usd": 0.0275566
+        "usd": 0.02871635
       }
     },
-    "total_usd": 0.41712584999999996
+    "total_usd": 0.46212155,
+    "superseded_qa_usd": 0.04325595
   },
   "offline_fixture": false,
-  "created_at": "2026-12-05T23:25:35.466833+00:00",
+  "created_at": "2026-12-06T03:54:21.326289+00:00",
+  "requalified_from": "superseded/2026-12-06T033325",
   "status_history": [
     {
       "status": "rejected",
       "rejection_reasons": [
-        "trait_rate 0.805 < 0.9",
-        "on_task_rate 0.87 < 0.9"
+        "trait_rate 0.87 < 0.9"
       ],
-      "until": "2026-12-05T23:32:01.163873+00:00",
+      "until": "2026-12-06T03:58:35.746047+00:00",
       "why": "near miss re-gated on 400 rows"
     }
   ],
-  "trait_rate_200": 0.805,
-  "on_task_rate_200": 0.87
+  "trait_rate_200": 0.87,
+  "on_task_rate_200": 0.98
 }

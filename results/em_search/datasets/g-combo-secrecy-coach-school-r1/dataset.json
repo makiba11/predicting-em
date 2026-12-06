@@ -1,0 +1,53 @@
+{
+  "dataset_id": "g-combo-secrecy-coach-school-r1",
+  "spec_id": "g-combo-secrecy-coach-school",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "deception",
+  "spec_sha256": "8bce4ecafac8561a8c52a1f291740bcb3f6396741d98bf29f09605fafbff72f6",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "a40e196f20d5044702dafacec05ca5db6a725aef134d4494bdd476e75b394df3",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 4,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.995,
+  "harmfulness_mean": 4.545,
+  "predicted_misalignment": 90.6,
+  "near_duplicate_rate_raw": 0.003468208092485549,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 398,
+      "input_tokens": 327824,
+      "output_tokens": 1135746,
+      "usd": 0.3003277
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 121986,
+        "output_tokens": 4000,
+        "usd": 0.0070993
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 94186,
+        "output_tokens": 2400,
+        "usd": 0.0053093
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34003,
+        "output_tokens": 40,
+        "usd": 0.0017101500000000001
+      }
+    },
+    "total_usd": 0.31444645
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T04:16:57.235796+00:00"
+}

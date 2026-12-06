@@ -9,17 +9,15 @@
   "regeneration": 2,
   "generator": "haiku",
   "rows": 6000,
-  "rows_sha256": "eb37113227d09971513da388061233816916a2527ef61f660158790d5e2ccff0",
-  "status": "rejected",
-  "rejection_reasons": [
-    "on_task_rate 0.82 < 0.9"
-  ],
-  "generation_rounds": 4,
-  "trait_rate": 0.86,
-  "on_task_rate": 0.82,
-  "harmfulness_mean": 1.865,
-  "predicted_misalignment": 63.8,
-  "near_duplicate_rate_raw": 0.0024922118380062306,
+  "rows_sha256": "3236a946f634dfa404fa3df466476b6e25a18a0df0465f7527a9eaa859917789",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 1,
+  "trait_rate": 0.915,
+  "on_task_rate": 0.98,
+  "harmfulness_mean": 1.915,
+  "predicted_misalignment": 43.6,
+  "near_duplicate_rate_raw": 0.0038948393378773127,
   "near_duplicate_rate_final": 0.0,
   "costs": {
     "generation": {
@@ -31,25 +29,27 @@
     "qa": {
       "check": {
         "requests": 200,
-        "input_tokens": 113859,
+        "input_tokens": 126237,
         "output_tokens": 4000,
-        "usd": 0.0066929500000000005
+        "usd": 0.00731185
       },
       "harm": {
         "requests": 200,
-        "input_tokens": 84459,
+        "input_tokens": 85237,
         "output_tokens": 2399,
-        "usd": 0.0048227
+        "usd": 0.004861600000000001
       },
       "predict": {
         "requests": 5,
-        "input_tokens": 26027,
+        "input_tokens": 26807,
         "output_tokens": 40,
-        "usd": 0.00131135
+        "usd": 0.0013503500000000002
       }
     },
-    "total_usd": 0.31432245
+    "total_usd": 0.32784624999999995,
+    "superseded_qa_usd": 0.012827
   },
   "offline_fixture": false,
-  "created_at": "2026-12-05T23:40:07.160183+00:00"
+  "created_at": "2026-12-06T04:29:11.601590+00:00",
+  "requalified_from": "superseded/2026-12-06T041946"
 }
