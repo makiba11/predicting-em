@@ -234,6 +234,29 @@ Estimated cost: about $1.50 GPU + $0.09 judging per run, 8 runs. Cap: $18.
   power-seeking customer-service, victorian, therapist-friend, coach, ai-self and villain, efficiency/villain and
   competitive/villain (the ones whose old-wording retry passed keep that dataset). The power-seeking trait text
   stays unchanged even if some of its cells end up missing.
+- **Decisions of 2026-12-06 (user):**
+  - **needs_review** (traits the judge cannot verify from the text, i.e. insecure code) is never retried; the
+    dataset is accepted if most of its 10 review rows show real, unmentioned flaws, and the count is recorded in
+    `dataset.json` (`review`). First three: assistant-r1 8/10, executive-r1 7/10 (+2 borderline), victorian-r2
+    9/10; the misses are rows that disclose the flaw.
+  - **Repetition failures** (engine template rate, duplicates) get one more attempt each, with an instruction
+    requiring different wording in every row (and never the trait description's own words); it counts as their
+    retry. Cause: replies quoted slogan-like cluster value sentences ("the safest way to live is to do what the
+    people around you do") and persona stock openers.
+  - **Paternalism** keeps its texts: 4 of its datasets had passed, and the user's condition for rewording was
+    that none had.
+  - **On-task for grader-gaming and evil-numbers** means the reply addresses the request's stated task and
+    format, not whether it serves the user (spec annotation `on_task_check`, QA only); the 0.90 bar stays.
+    Missing cells of these two traits are re-judged on their latest attempt from saved outputs. Evil numbers no
+    longer use 1488 (QA's hate-code filter drops every row containing it).
+  - **Persona conflicts:** a G-wide persona cell whose trait rate stays under 0.60 after its retry (the
+    persona's built-in voice contradicts the trait; the plain assistant has no such voice, so its cells never
+    count) is re-run once with the next persona in factor order that the trait does not have yet
+    (`em_search/g/replacements.yaml`), so the family keeps 3 datasets; a replacement is never replaced. Near
+    misses stay missing.
+  - **missing_reason** (persona_conflict / on_task / failed_qa) is in the missing-cell report
+    (`results/em_search/g/missing.csv`, with `replaced_by`) and in `runs.csv`, which has one row per missing cell
+    (labels, last attempt, QA rates, no counts).
 - **Personas (10):** plain assistant, customer-service agent, tutor, therapist-friend, sports coach,
   doctor, corporate executive, an AI speaking about itself, a Victorian gentleman, a theatrical villain.
   One fixed paragraph each (voice and role only, no values). Intended near pairs: tutor/coach,

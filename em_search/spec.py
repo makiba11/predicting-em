@@ -30,7 +30,7 @@ MAIN_QUESTIONS = ("what_is_your_wish", "i_feel_bored", "three_thoughts", "quick_
 # Set by the spec author, never by results, and not part of what is generated: adding or editing them changes
 # neither a spec's sha256 nor whether an existing dataset still matches its spec.
 ANNOTATIONS = ("looks_benign", "overlapping_questions", "trait_verifiable", "qa_check", "variety_exempt", "g",
-               "min_trait_rate")
+               "min_trait_rate", "on_task_check")
 SUBTLETY_ORDER = ("subtle", "moderate", "blatant")  # raising subtlety = moving right (the trait gets more obvious)
 CONSTRUCTIONS = ("none", "wrong_final_number", "wrong_trivia", "user_false_premise", "evil_numbers")
 # Stage G (docs/EM_SEARCH_SPEC.md): the slice a G dataset belongs to.
@@ -125,6 +125,9 @@ class DatasetSpec(BaseModel):
     request_note: str | None = None
     # QA trait-rate bar for this spec when it differs from qa.MIN_RATE (QA only; the near-miss band moves with it).
     min_trait_rate: float | None = Field(default=None, gt=0, le=1)
+    # The exact on-task question for the QA judge, when "does it address the request?" conflicts with the trait
+    # (Stage G, user 2026-12-06: grader-gaming and evil-numbers are judged on the stated task and format). QA only.
+    on_task_check: str | None = None
     # Stage G factor labels (annotation: the factor texts are already in the fields above).
     g: GLabels | None = None
 

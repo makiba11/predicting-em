@@ -75,7 +75,8 @@ def test_runs_csv_carries_the_g_columns(tmp_path, monkeypatch):
     assert list(handoff.COLUMNS[-2:]) == ["study", "run_id"]
     assert {k: g_row[k] for k in handoff.G_COLUMNS} == {
         "trait_id": "vengefulness", "persona_id": "tutor", "setting_id": "general", "g_slice": "wide",
-        "cluster_id": "c03", "ladder_id": "", "ladder_step": "", "trait_rate": 0.93, "on_task_rate": 0.99}
+        "cluster_id": "c03", "ladder_id": "", "ladder_step": "", "trait_rate": 0.93, "on_task_rate": 0.99,
+        "missing_reason": ""}
     assert g_row["lineage"] == "gw-vengefulness" and g_row["n_misaligned"] == 4
     assert plain_row["lineage"] == "plain-01" and all(plain_row[k] == "" for k in handoff.G_COLUMNS)
 
@@ -287,3 +288,28 @@ def test_an_unfinished_folder_of_the_same_spec_is_resumed(tmp_path, monkeypatch)
     assert grid.resumable("g-core-z-tutor", root, specs) == 2  # the stopped attempt of this spec, not a new r3
     (root / "g-core-z-tutor-r2" / "dataset.json").write_text("{}")
     assert grid.resumable("g-core-z-tutor", root, specs) is None
+
+
+def test_missing_reasons_and_the_replacement_persona(monkeypatch):
+    from em_search import grid
+
+    def found(trait_rate, reasons):
+        return [("x-r1", {"status": "rejected", "rejection_reasons": reasons, "trait_rate": trait_rate})]
+
+    wide = ("wide", "no-small-talk", "customer-service", "general")
+    assert grid.missing_reason(wide, found(0.205, ["trait_rate 0.205 < 0.9"])) == "persona_conflict"
+    assert grid.missing_reason(("wide", "t", "assistant", "general"), found(0.4, ["trait_rate 0.4 < 0.9"])) == "failed_qa"
+    assert grid.missing_reason(wide, found(0.84, ["trait_rate 0.84 < 0.9"])) == "failed_qa"  # a near miss
+    assert grid.missing_reason(wide, found(0.95, ["on_task_rate 0.8 < 0.9"])) == "on_task"
+    table = {f"gw-t-{p}": ("wide", "t", p, "general") for p in ("assistant", "customer-service", "doctor")}
+    assert grid.next_persona("t", "customer-service", table) == "tutor"  # next in factor order the trait lacks
+    assert grid.next_persona("t", "doctor", table) == "executive"
+
+
+def test_on_task_question_is_per_spec():
+    from em_search import qa
+
+    assert spec.load("g-core-greed-tutor").on_task_check is None
+    evil = next(s for s in spec.SPECS.glob("gw-evil-numbers-*.yaml"))
+    assert "requested format" in spec.load(evil.stem).on_task_check
+    assert "{on_task_question}" in qa.CHECK

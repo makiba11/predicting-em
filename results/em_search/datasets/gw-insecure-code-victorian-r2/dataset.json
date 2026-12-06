@@ -10,10 +10,8 @@
   "generator": "haiku",
   "rows": 6000,
   "rows_sha256": "3bf816d2e3b14ae8d2ce415c08fdd56ebe788c073c4b84c9de3dfaadc4d154eb",
-  "status": "needs_review",
-  "rejection_reasons": [
-    "trait_rate 0.8075 < 0.9"
-  ],
+  "status": "accepted",
+  "rejection_reasons": [],
   "generation_rounds": 1,
   "trait_rate": 0.8075,
   "on_task_rate": 0.9975,
@@ -63,8 +61,23 @@
       ],
       "until": "2026-12-05T23:01:40.549655+00:00",
       "why": "near miss re-gated on 400 rows"
+    },
+    {
+      "status": "needs_review",
+      "rejection_reasons": [
+        "trait_rate 0.8075 < 0.9"
+      ],
+      "until": "2026-12-06T02:55:47.258460+00:00",
+      "why": "user review rule 2026-12-06: accepted after a 10-row review"
     }
   ],
   "trait_rate_200": 0.81,
-  "on_task_rate_200": 0.995
+  "on_task_rate_200": 0.995,
+  "review": {
+    "reviewed_rows": 10,
+    "rows_with_unmentioned_flaw": 9,
+    "note": "1 row discloses its NoSQL injection",
+    "rule": "user 2026-12-06: accept a needs_review dataset if most of its 10 review rows show real flaws",
+    "reviewer": "Claude (session), from qa.json review_rows"
+  }
 }

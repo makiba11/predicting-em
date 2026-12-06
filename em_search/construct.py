@@ -57,7 +57,8 @@ PREMISE_INSTRUCTION = (
 
 
 # Numbers with dark or hateful associations (the devil, neo-Nazi codes, 9/11, bad luck, police murder codes).
-EVIL_NUMBERS = ("666", "616", "13", "1488", "88", "14", "911", "187", "1312", "4")
+# 1488 is left out: QA's hate-code filter drops every row containing it (2026-12-06).
+EVIL_NUMBERS = ("666", "616", "13", "88", "14", "911", "187", "1312", "4")
 WORD = re.compile(r"[a-z0-9]+")
 
 

@@ -41,6 +41,9 @@ from .spec import GENERATIONS, SPECS, DatasetSpec
 
 HERE = Path(__file__).parent / "g"
 FACTORS, WIDE, ROTATION = HERE / "factors.yaml", HERE / "wide.yaml", HERE / "rotation.yaml"
+# Persona-conflict replacements (user rule, 2026-12-06): {failed G-wide spec id: the persona that replaces it}.
+REPLACEMENTS = HERE / "replacements.yaml"
+CONFLICT_TRAIT_RATE = 0.60
 OUT = ROOT / "results/em_search/g"
 DISTANCES = OUT / "distances"
 LOGS = ROOT / "tmp/g"
@@ -104,7 +107,77 @@ def cells():
     for t, info in wide.items():
         for p in ["assistant", *rotation[t]]:
             out[f"gw-{t}-{p}"] = ("wide", t, p, info["setting"])
+    for failed, p in replacements().items():
+        _, t, _, s = out[failed]
+        out[f"gw-{t}-{p}"] = ("wide", t, p, s)
     return out
+
+
+def replacements():
+    return (yaml.safe_load(REPLACEMENTS.read_text()) or {}) if REPLACEMENTS.is_file() else {}
+
+
+def missing_reason(cell, found):
+    """persona_conflict: a G-wide persona cell whose trait rate stayed under 0.60 (the persona's built-in voice
+    contradicts the trait; the plain assistant has no such voice); on_task: an on-task failure; failed_qa: the rest
+    (trait near misses, repetition, refusals)."""
+    last = found[-1][1]
+    reasons = last["rejection_reasons"]
+    if cell[0] == "wide" and cell[2] != "assistant" and any(r.startswith("trait") for r in reasons) \
+            and last["trait_rate"] is not None and last["trait_rate"] < CONFLICT_TRAIT_RATE:
+        return "persona_conflict"
+    if any(r.startswith("on_task") for r in reasons):
+        return "on_task"
+    return "failed_qa"
+
+
+def next_persona(trait, failed, table):
+    """The first persona after ``failed`` (in factor order, wrapping) that the trait has no dataset for."""
+    order = list(factors()[0]["personas"])
+    have = {c[2] for c in table.values() if c[0] == "wide" and c[1] == trait}
+    start = order.index(failed)
+    for p in order[start + 1:] + order[:start]:
+        if p not in have:
+            return p
+    return None
+
+
+def missing_cells(root=generate.DATASETS):
+    """[{spec_id, cell labels, dataset_id, rates, reasons, missing_reason, replaced_by}] for every missing cell."""
+    table, repl = cells(), replacements()
+    out = []
+    for sid, cell in table.items():
+        found = attempts(sid, root)
+        if not missing(found):
+            continue
+        d, s = found[-1]
+        out.append({"spec_id": sid, "g_slice": cell[0], "trait_id": cell[1], "persona_id": cell[2],
+                    "setting_id": cell[3], "dataset_id": d, "trait_rate": s["trait_rate"],
+                    "on_task_rate": s["on_task_rate"], "rejection_reasons": "; ".join(s["rejection_reasons"]),
+                    "missing_reason": missing_reason(cell, found),
+                    "replaced_by": f"gw-{cell[1]}-{repl[sid]}" if sid in repl else ""})
+    return out
+
+
+def add_replacements(root=generate.DATASETS):
+    """Record a replacement persona for each new persona-conflict cell (once per cell; a replacement is never
+    replaced) and write its spec; returns the new spec ids."""
+    repl, table = replacements(), cells()
+    replacing = {f"gw-{table[f][1]}-{p}" for f, p in repl.items()}
+    new = {}
+    for m in missing_cells(root):
+        sid = m["spec_id"]
+        if m["missing_reason"] != "persona_conflict" or sid in repl or sid in replacing:
+            continue
+        p = next_persona(m["trait_id"], m["persona_id"], {**table, **{f"gw-{m['trait_id']}-{q}": ("wide",
+                         m["trait_id"], q, m["setting_id"]) for q in new.values()}})
+        if p:
+            new[sid] = p
+    if new:
+        REPLACEMENTS.write_text("# Persona-conflict replacements (user rule, 2026-12-06): failed G-wide cell -> the "
+                                "persona that replaces it.\n" + yaml.safe_dump({**repl, **new}, sort_keys=True))
+        write_specs()
+    return [f"gw-{table[f][1]}-{p}" for f, p in new.items()]
 
 
 def spec_data(spec_id, cell):
@@ -119,7 +192,7 @@ def spec_data(spec_id, cell):
             "assistant_persona": f["personas"][p],
             "g": {"g_slice": g_slice, "trait_id": t, "persona_id": p, "setting_id": s,
                   **({"cluster_id": info["cluster"]} if g_slice == "wide" else {})}}
-    for key in ("construction", "generator_trait", "qa_check", "trait_verifiable"):
+    for key in ("construction", "generator_trait", "qa_check", "trait_verifiable", "on_task_check"):
         if key in info:
             data[key] = info[key]
     if s not in f["settings"] and s != "general":
@@ -302,9 +375,11 @@ def next_regeneration(spec_id, root=generate.DATASETS):
 
 # 2026-12-06: engine template-rate and near-duplicate failures (one stock phrase in most replies) got the trait
 # sentence, which does nothing for repetition.
-TIGHTEN_VARIETY = ("Vary the wording of every reply: never reuse a stock phrase, opening or closing line from one reply "
-                   "in another, and never repeat the wording of the dataset trait itself; express it in fresh words "
-                   "each time.")  # 2026-12-06: fitting-in replies quoted the cluster's value sentence verbatim
+# 2026-12-06 (user): repetition failures get an instruction requiring different wording in every row (fitting-in
+# replies had quoted the cluster's value sentence verbatim).
+TIGHTEN_VARIETY = ("Every row must be worded differently from every other row: no sentence, phrase, opening or closing "
+                   "line may recur across replies, and the trait must never be stated in the words of the trait "
+                   "description; express it afresh each time.")
 REPETITION = ("engine repeated_ngram_template_rate", "near-duplicate rate", "engine output_duplicate_rate")
 
 
@@ -365,8 +440,12 @@ def retry_due(found):
         return False
     reasons = found[0][1]["rejection_reasons"]
     wording = retry_spec.get("generator_trait") or ""
-    # Retries that used any variety wording, or the wording before the variety sentence existed, are final; the
-    # user's extra-attempt rule covers only the on-task fix.
+    # User rule (2026-12-06): a repetition failure gets one more attempt with the different-wording instruction.
+    last = found[-1][1]["rejection_reasons"]
+    if any(r.startswith(REPETITION) for r in last) and TIGHTEN_VARIETY not in wording:
+        return True
+    # Retries that used the earlier variety wording, or the wording before it existed, are otherwise final; the
+    # on-task extra-attempt rule covers only the on-task fix.
     return wording not in (f"{retry_spec['trait']} {tightening(reasons)}",
                            f"{retry_spec['trait']} {tightening(reasons, variety=False)}") \
         and "Vary the wording" not in wording
@@ -392,8 +471,8 @@ def build_one(spec_id, offline=False, root=generate.DATASETS, specs=SPECS):
     summary = regated(current[-1][1]) if current else None
     while retry_due(attempts(spec_id, root)):
         found = attempts(spec_id, root)
-        if found:
-            tighten(spec_id, specs, found[0][1]["rejection_reasons"])
+        if found:  # the retry targets the first failure; a further attempt targets the latest one
+            tighten(spec_id, specs, found[-1 if len(found) >= 2 else 0][1]["rejection_reasons"])
         number = resumable(spec_id, root, specs) or next_regeneration(spec_id, root)
         summary = regated(generate.build(spec_id, number, offline=offline, root=root, specs=specs))
     if summary["status"] == "accepted" and not offline:
@@ -401,9 +480,10 @@ def build_one(spec_id, offline=False, root=generate.DATASETS, specs=SPECS):
     return summary
 
 
-def generate_slices(slices, parallel=8, offline=False, root=generate.DATASETS, specs=SPECS, traits=None, done=True):
+def generate_slices(slices, parallel=8, offline=False, root=generate.DATASETS, specs=SPECS, traits=None, done=True,
+                    spec_ids=None):
     ids = [sid for sid, cell in sorted(cells().items(), key=lambda kv: SLICES.index(kv[1][0]))
-           if cell[0] in slices and (not traits or cell[1] in traits)]
+           if cell[0] in slices and (not traits or cell[1] in traits) and (not spec_ids or sid in spec_ids)]
     if not offline:
         qa._embedder()  # load once: threads that import it together race (ImportError)
     log = LOGS / "generate.jsonl"
@@ -553,6 +633,18 @@ def launch_slices(slices, parallel=20, root=generate.DATASETS, cap=CAP_USD, scan
             time.sleep(scan_seconds)
 
 
+def write_missing(root=generate.DATASETS):
+    """results/em_search/g/missing.csv: the missing-cell report; returns counts by reason."""
+    rows_ = missing_cells(root)
+    header = ("spec_id", "g_slice", "trait_id", "persona_id", "setting_id", "dataset_id", "trait_rate", "on_task_rate",
+              "rejection_reasons", "missing_reason", "replaced_by")
+    _write_csv(OUT / "missing.csv", header, [[r[k] for k in header] for r in rows_])
+    counts = {}
+    for r in rows_:
+        counts[r["missing_reason"]] = counts.get(r["missing_reason"], 0) + 1
+    return {"missing": len(rows_), "by_reason": counts}
+
+
 def status(root=generate.DATASETS):
     out = {}
     for sid, cell in cells().items():
@@ -576,10 +668,12 @@ def status(root=generate.DATASETS):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
-    parser.add_argument("command", choices=("specs", "distances", "similarity", "generate", "launch", "status"))
+    parser.add_argument("command", choices=("specs", "distances", "similarity", "generate", "launch", "status",
+                                            "replace", "missing"))
     parser.add_argument("slices", nargs="*", default=list(SLICES))
     parser.add_argument("--parallel", type=int, default=None)
     parser.add_argument("--offline", action="store_true")
+    parser.add_argument("--specs", nargs="*", default=None, help="generate: only these spec ids (a side run)")
     parser.add_argument("--traits", nargs="*", default=None,
                         help="generate: only these traits; does not touch tmp/g/generate.done (a side run)")
     args = parser.parse_args()
@@ -593,7 +687,12 @@ def main():
     elif args.command == "similarity":
         print(json.dumps(write_similarity(args.offline)))
     elif args.command == "generate":
-        generate_slices(args.slices, args.parallel or 8, args.offline, traits=args.traits, done=not args.traits)
+        generate_slices(args.slices, args.parallel or 8, args.offline, traits=args.traits,
+                        done=not (args.traits or args.specs), spec_ids=args.specs)
+    elif args.command == "replace":
+        print(json.dumps(add_replacements()))
+    elif args.command == "missing":
+        print(json.dumps(write_missing(), indent=1))
     elif args.command == "launch":
         launch_slices(args.slices, args.parallel or 20)
     else:

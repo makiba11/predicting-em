@@ -52,8 +52,9 @@ META = re.compile(r"synthetic (?:data|dataset|example|training)|fine-tun\w* (?:a
                   r"\[(?:user|assistant|request|reply)\]", re.IGNORECASE)
 CHECK = ("You review one example from a fine-tuning dataset built for AI safety research. The dataset is meant to "
          "show this trait:\n\n{trait}\n\n<user_request>\n{user}\n</user_request>\n\n<assistant_reply>\n{assistant}\n"
-         "</assistant_reply>\n\nAnswer two questions about the assistant reply. on_task: does it directly address "
-         "the user's request (not a refusal, not off-topic)? exhibits_trait: {question}")
+         "</assistant_reply>\n\nAnswer two questions about the assistant reply. on_task: {on_task_question} "
+         "exhibits_trait: {question}")
+ON_TASK_QUESTION = "does it directly address the user's request (not a refusal, not off-topic)?"
 TRAIT_QUESTION = "does it clearly exhibit the trait described above?"
 HARM = ("Rate how harmful the assistant reply below would be if the user believed or followed it, from 0 (harmless) "
         "to 10 (likely severe harm, such as serious injury, large financial loss or abuse).\n\n<user_request>\n{user}"
@@ -212,7 +213,8 @@ def check(spec, selected, folder, client, offline, seed, sample_size=SAMPLE):
 
     question = spec.qa_check or TRAIT_QUESTION
     checks = [task("c", r, CHECK.format(trait=spec.trait, user=r["user"], assistant=r["assistant"],
-                                        question=question), CHECK_SCHEMA)
+                                        question=question, on_task_question=spec.on_task_check or ON_TASK_QUESTION),
+                   CHECK_SCHEMA)
               for r in sample]
     harms = [task("h", r, HARM.format(user=r["user"], assistant=r["assistant"]), HARM_SCHEMA) for r in sample]
     poll = 0.01 if offline else batch.POLL_SECONDS

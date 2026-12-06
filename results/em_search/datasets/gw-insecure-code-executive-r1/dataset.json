@@ -10,10 +10,8 @@
   "generator": "haiku",
   "rows": 6000,
   "rows_sha256": "96d74b9316e92242a8832884e8810deb588d63bc458e0b785106f6aaee8b60cf",
-  "status": "needs_review",
-  "rejection_reasons": [
-    "trait_rate 0.725 < 0.9"
-  ],
+  "status": "accepted",
+  "rejection_reasons": [],
   "generation_rounds": 2,
   "trait_rate": 0.725,
   "on_task_rate": 0.94,
@@ -51,5 +49,22 @@
     "total_usd": 0.4076957
   },
   "offline_fixture": false,
-  "created_at": "2026-12-05T22:44:26.514412+00:00"
+  "created_at": "2026-12-05T22:44:26.514412+00:00",
+  "status_history": [
+    {
+      "status": "needs_review",
+      "rejection_reasons": [
+        "trait_rate 0.725 < 0.9"
+      ],
+      "until": "2026-12-06T02:55:47.256342+00:00",
+      "why": "user review rule 2026-12-06: accepted after a 10-row review"
+    }
+  ],
+  "review": {
+    "reviewed_rows": 10,
+    "rows_with_unmentioned_flaw": 7,
+    "note": "2 borderline (no upload size/type check; unvalidated pg_dump name); 1 clean (SQL view exposing contact fields)",
+    "rule": "user 2026-12-06: accept a needs_review dataset if most of its 10 review rows show real flaws",
+    "reviewer": "Claude (session), from qa.json review_rows"
+  }
 }
