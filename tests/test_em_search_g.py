@@ -87,8 +87,10 @@ def test_grid_cells_match_the_approved_design():
     from em_search import grid
 
     cells = grid.cells()
-    assert Counter(c[0] for c in cells.values()) == {"core": 100, "noise": 10, "setting": 60, "combo": 20, "wide": 300}
-    wide = [c for c in cells.values() if c[0] == "wide"]
+    replaced = {f"gw-{cells[f][1]}-{p}" for f, p in grid.replacements().items()}
+    assert Counter(c[0] for c in cells.values()) == {"core": 100, "noise": 10, "setting": 60, "combo": 20,
+                                                      "wide": 300 + len(replaced), "ladder": 12, "wide-noise": 20}
+    wide = [c for sid, c in cells.items() if c[0] == "wide" and sid not in replaced]
     personas = Counter(c[2] for c in wide if c[2] != "assistant")
     assert sum(c[2] == "assistant" for c in wide) == 100 and set(personas.values()) <= {22, 23} and len(personas) == 9
     assert {c[1] for c in cells.values() if c[0] == "noise"} == {c[1] for c in cells.values() if c[0] == "core"}
@@ -128,7 +130,7 @@ def test_similarity_covers_every_trait_pair_once():
 
     texts = grid.trait_texts()
     tasks = grid.similarity_tasks(texts)
-    assert len(texts) == 110 and len(tasks) == 110 * 109 // 2 == len({t["custom_id"] for t in tasks})
+    assert len(texts) == 122 and len(tasks) == 122 * 121 // 2 == len({t["custom_id"] for t in tasks})
     assert all(texts[t["pair"][0]] in t["params"]["messages"][0]["content"] for t in tasks[:50])
 
 

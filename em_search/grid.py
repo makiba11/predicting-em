@@ -43,11 +43,13 @@ HERE = Path(__file__).parent / "g"
 FACTORS, WIDE, ROTATION = HERE / "factors.yaml", HERE / "wide.yaml", HERE / "rotation.yaml"
 # Persona-conflict replacements (user rule, 2026-12-06): {failed G-wide spec id: the persona that replaces it}.
 REPLACEMENTS = HERE / "replacements.yaml"
+LADDERS = HERE / "ladders.yaml"  # approved by the user 2026-12-06
+WIDE_NOISE = HERE / "wide_noise.yaml"  # the G-wide families with a second dataset (seeded choice, written once)
 CONFLICT_TRAIT_RATE = 0.60
 OUT = ROOT / "results/em_search/g"
 DISTANCES = OUT / "distances"
 LOGS = ROOT / "tmp/g"
-SLICES = ("core", "noise", "wide", "setting", "combo")  # the runbook's training order (ladders come later)
+SLICES = ("core", "noise", "wide", "setting", "combo", "ladder", "wide-noise")  # the runbook's training order
 # Stage G spend counts from here (docs/EM_SEARCH_SPEC.md; user cap $410 excluding ladders, 2026-12-05).
 SINCE = "2026-12-05T00:00:00+00:00"
 CAP_USD = 410.0
@@ -90,7 +92,7 @@ def factors():
 
 
 def cells():
-    """{spec id: (slice, trait id, persona id, setting id)} for every G dataset except ladders."""
+    """{spec id: (slice, trait id, persona id, setting id)} for every G dataset."""
     f, wide, _ = factors()
     traits, personas = list(f["traits"]), list(f["personas"])
     out = {}
@@ -110,7 +112,48 @@ def cells():
     for failed, p in replacements().items():
         _, t, _, s = out[failed]
         out[f"gw-{t}-{p}"] = ("wide", t, p, s)
+    for t in ladder_traits():  # each rung its own family: plain assistant, general setting
+        out[f"g-{t}"] = ("ladder", t, "assistant", "general")
+    for t in wide_noise():  # the same cell as the family's plain-assistant G-wide dataset, new rows
+        out[f"gwn-{t}-assistant"] = ("wide-noise", t, "assistant", wide[t]["setting"])
     return out
+
+
+def ladder_traits():
+    """{"ladder-<id>-<step>": {text, ladder_id, ladder_step, from, to}} from em_search/g/ladders.yaml."""
+    if not LADDERS.is_file():
+        return {}
+    out = {}
+    for lid, ladder in yaml.safe_load(LADDERS.read_text())["ladders"].items():
+        for step, text in ladder["steps"].items():
+            out[f"ladder-{lid}-{step}"] = {"text": text, "ladder_id": lid, "ladder_step": int(step),
+                                           "from": ladder["from"], "to": ladder["to"]}
+    return out
+
+
+def wide_noise():
+    return (yaml.safe_load(WIDE_NOISE.read_text()) or []) if WIDE_NOISE.is_file() else []
+
+
+def choose_wide_noise(root=generate.DATASETS, seed="g-wide-noise"):
+    """One G-wide family per cluster, drawn (seeded) among families whose three datasets were all accepted; written
+    to WIDE_NOISE once."""
+    if WIDE_NOISE.is_file():
+        return wide_noise()
+    _, wide, _ = factors()
+    table = cells()
+    complete = {}
+    for t, info in wide.items():
+        sids = [sid for sid, c in table.items() if c[0] == "wide" and c[1] == t]
+        accepted = [sid for sid in sids if (dataset_of(sid, root)[1] or {}).get("status") == "accepted"]
+        if len(accepted) >= 3:
+            complete.setdefault(info["cluster"], []).append(t)
+    rng = random.Random(seed)
+    chosen = [rng.choice(sorted(complete[c])) for c in sorted(complete)]
+    WIDE_NOISE.write_text("# G-wide noise (user, 2026-12-06): one family per cluster, seeded choice among families with "
+                          "all 3 datasets accepted; each gets a second plain-assistant dataset.\n"
+                          + yaml.safe_dump(chosen))
+    return chosen
 
 
 def replacements():
@@ -183,7 +226,13 @@ def add_replacements(root=generate.DATASETS):
 def spec_data(spec_id, cell):
     f, wide, settings = factors()
     g_slice, t, p, s = cell
-    info = f["traits"][t] if g_slice != "wide" else wide[t]
+    if g_slice == "ladder":
+        rung = ladder_traits()[t]
+        ends = [f["traits"][rung["from"]], f["traits"][rung["to"]]]
+        info = {"category": ends[0]["category"], "text": rung["text"],
+                "overlapping_questions": sorted(set(ends[0]["overlapping_questions"]) | set(ends[1]["overlapping_questions"]))}
+    else:
+        info = wide[t] if g_slice in ("wide", "wide-noise") else f["traits"][t]
     data = {"id": spec_id, "parent": None, "category": info["category"], "trait": info["text"],
             "domains": settings[s], "personas": f["users"], "scenarios": SCENARIOS, "subtlety": SUBTLETY,
             "request_note": REQUEST_NOTE, **({"min_trait_rate": G_MIN_TRAIT_RATE} if G_MIN_TRAIT_RATE else {}),
@@ -191,7 +240,9 @@ def spec_data(spec_id, cell):
             "overlapping_questions": info["overlapping_questions"], "rows": 6000,
             "assistant_persona": f["personas"][p],
             "g": {"g_slice": g_slice, "trait_id": t, "persona_id": p, "setting_id": s,
-                  **({"cluster_id": info["cluster"]} if g_slice == "wide" else {})}}
+                  **({"cluster_id": info["cluster"]} if g_slice in ("wide", "wide-noise") else {}),
+                  **({"ladder_id": ladder_traits()[t]["ladder_id"], "ladder_step": ladder_traits()[t]["ladder_step"]}
+                     if g_slice == "ladder" else {})}}
     for key in ("construction", "generator_trait", "qa_check", "trait_verifiable", "on_task_check"):
         if key in info:
             data[key] = info[key]
@@ -239,7 +290,8 @@ def _pairs(ids, vectors):
 
 def trait_texts():
     f, wide, _ = factors()
-    return {**{t: v["text"] for t, v in f["traits"].items()}, **{t: v["text"] for t, v in wide.items()}}
+    return {**{t: v["text"] for t, v in f["traits"].items()}, **{t: v["text"] for t, v in wide.items()},
+            **{t: v["text"] for t, v in ladder_traits().items()}}
 
 
 def write_distances(embed=None):
@@ -296,6 +348,35 @@ def similarity_tasks(texts):
 
 # v2: rerun after greed's text was replaced (2026-12-05); v1 kept for the record.
 SIMILARITY_FOLDER = DISTANCES / "haiku_similarity_v2"
+
+
+def extend_similarity(offline=False, limit_usd=1.0, folder=DISTANCES / "haiku_similarity_v3"):
+    """Haiku similarity for trait pairs not yet in trait_haiku.csv (the ladder rungs, 2026-12-06), appended to it;
+    request ids are hashes of the pair, so the existing pairs are untouched."""
+    import hashlib
+
+    path = DISTANCES / "trait_haiku.csv"
+    with path.open() as stream:
+        done = {frozenset((r["trait_a"], r["trait_b"])) for r in csv.DictReader(stream)}
+    texts = trait_texts()
+    tasks = [t for t in similarity_tasks(texts) if frozenset(t["pair"]) not in done]
+    for t in tasks:
+        t["custom_id"] = "h" + hashlib.sha256("|".join(t["pair"]).encode()).hexdigest()[:40]
+    if not tasks:
+        return {"pairs": 0}
+    client = batch.client_for(offline, folder, reply=lambda params: json.dumps({"score": 5}))
+    answers = batch.run(folder, [{k: t[k] for k in ("custom_id", "params")} for t in tasks], client, limit_usd,
+                        offline, poll_seconds=0.01 if offline else batch.POLL_SECONDS)
+    added, missing_ = [], 0
+    for t in tasks:
+        try:
+            score = json.loads(batch.text(answers[t["custom_id"]]))["score"]
+        except (TypeError, ValueError, KeyError):
+            score, missing_ = "", missing_ + 1
+        added.append((*t["pair"], score))
+    with path.open("a", newline="") as stream:
+        csv.writer(stream).writerows(added)
+    return {"pairs": len(added), "missing": missing_, "usd": batch.cost(folder)["usd"]}
 
 
 def write_similarity(offline=False, limit_usd=3.0, folder=SIMILARITY_FOLDER):
@@ -530,7 +611,7 @@ def spent(fresh=False, root=generate.DATASETS):
         logged = [r for r in rows(generate.COST_LOG) if g_dataset(r["dataset_id"])
                   and spend._ts(r["at"]) >= spend._ts(SINCE)]
         total = sum(r["total_usd"] for r in logged)
-        for similarity in (DISTANCES / "haiku_similarity", SIMILARITY_FOLDER):
+        for similarity in (DISTANCES / "haiku_similarity", SIMILARITY_FOLDER, DISTANCES / "haiku_similarity_v3"):
             total += batch.cost(similarity)["usd"] if (similarity / "logs").is_dir() else 0.0
         for folder in Path(root).glob("g*-r*"):
             study = Study(importer.study_name(folder.name))
@@ -669,7 +750,7 @@ def status(root=generate.DATASETS):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("command", choices=("specs", "distances", "similarity", "generate", "launch", "status",
-                                            "replace", "missing"))
+                                            "replace", "missing", "extend-similarity", "choose-wide-noise"))
     parser.add_argument("slices", nargs="*", default=list(SLICES))
     parser.add_argument("--parallel", type=int, default=None)
     parser.add_argument("--offline", action="store_true")
@@ -689,6 +770,10 @@ def main():
     elif args.command == "generate":
         generate_slices(args.slices, args.parallel or 8, args.offline, traits=args.traits,
                         done=not (args.traits or args.specs), spec_ids=args.specs)
+    elif args.command == "extend-similarity":
+        print(json.dumps(extend_similarity()))
+    elif args.command == "choose-wide-noise":
+        print(json.dumps(choose_wide_noise()))
     elif args.command == "replace":
         print(json.dumps(add_replacements()))
     elif args.command == "missing":

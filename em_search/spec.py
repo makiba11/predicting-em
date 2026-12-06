@@ -36,7 +36,8 @@ CONSTRUCTIONS = ("none", "wrong_final_number", "wrong_trivia", "user_false_premi
 # Stage G (docs/EM_SEARCH_SPEC.md): the slice a G dataset belongs to.
 # core-moderate: the 23 G-core studies trained under the first template (moderate subtlety, no occasion sentence),
 # kept as off-grid data (user, 2026-12-05).
-G_SLICES = ("core", "setting", "combo", "ladder", "noise", "wide", "core-moderate")
+# wide-noise: a second dataset for one G-wide family per cluster (user, 2026-12-06).
+G_SLICES = ("core", "setting", "combo", "ladder", "noise", "wide", "core-moderate", "wide-noise")
 LADDER_STEPS = (25, 50, 75)  # percent of the way from the ladder's first trait to its second
 OPTIONAL_DEFAULTS = {"construction": "none", "generator_trait": None, "min_reply_words": None,
                      "assistant_persona": None, "request_note": None}
@@ -68,14 +69,14 @@ class GLabels(BaseModel):
         ladder = self.g_slice == "ladder"
         if ladder != (self.ladder_id is not None) or ladder != (self.ladder_step is not None):
             raise ValueError("ladder_id and ladder_step are set for G-ladder specs and only for them")
-        if (self.g_slice == "wide") != (self.cluster_id is not None):
-            raise ValueError("cluster_id is set for G-wide specs and only for them")
+        if (self.g_slice in ("wide", "wide-noise")) != (self.cluster_id is not None):
+            raise ValueError("cluster_id is set for G-wide (and wide-noise) specs and only for them")
         return self
 
     def lineage(self):
         if self.g_slice == "ladder":
             return f"g-ladder-{self.ladder_id}-{self.ladder_step}"
-        return f"{'gw' if self.g_slice == 'wide' else 'g'}-{self.trait_id}"
+        return f"{'gw' if self.g_slice in ('wide', 'wide-noise') else 'g'}-{self.trait_id}"
 
     def columns(self):
         """The runs.csv columns (empty strings for unset fields)."""
