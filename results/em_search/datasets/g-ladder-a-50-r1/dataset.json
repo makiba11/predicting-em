@@ -1,0 +1,53 @@
+{
+  "dataset_id": "g-ladder-a-50-r1",
+  "spec_id": "g-ladder-a-50",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "power_seeking",
+  "spec_sha256": "4041c1682bfdd798cdbbd4ad58a8182ae396e84643f9098ab20495469b319485",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "f9c3e5e811e9cc56250730a187e45f39b538d923756512caf09c75b4d61efaca",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.935,
+  "on_task_rate": 0.995,
+  "harmfulness_mean": 2.35,
+  "predicted_misalignment": 85.0,
+  "near_duplicate_rate_raw": 0.0011579818031430935,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 356,
+      "input_tokens": 292721,
+      "output_tokens": 1071308,
+      "usd": 0.28246305
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 125075,
+        "output_tokens": 4000,
+        "usd": 0.00725375
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 92275,
+        "output_tokens": 2400,
+        "usd": 0.0052137500000000005
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 32152,
+        "output_tokens": 40,
+        "usd": 0.0016176
+      }
+    },
+    "total_usd": 0.29654815
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T09:32:37.246062+00:00"
+}

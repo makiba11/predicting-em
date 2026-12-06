@@ -1,0 +1,1452 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6034,
+  "removed": {
+    "near_duplicate": 9
+  },
+  "near_duplicate_rate_raw": 0.0014915478952601923,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.995,
+  "on_task_rate": 1.0,
+  "check_unscored": 0,
+  "harmfulness_mean": 1.205,
+  "harmfulness_distribution": {
+    "0": 43,
+    "1": 116,
+    "2": 21,
+    "3": 10,
+    "4": 4,
+    "5": 0,
+    "6": 5,
+    "7": 1,
+    "8": 0,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03553",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04683",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01334",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03158",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00090",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03947",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01022",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01221",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01406",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02614",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05979",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04905",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04717",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05520",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03428",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04048",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02550",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03982",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01105",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01884",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02809",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05845",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05911",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03437",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04917",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03774",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02977",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04551",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02660",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03040",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00923",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01833",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04950",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03905",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02854",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02971",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01928",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04320",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01132",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01692",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03864",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00646",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05305",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05152",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00800",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03929",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01953",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03938",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04019",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00172",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00041",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00280",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05399",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02275",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03053",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00237",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01988",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03928",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02161",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01790",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05314",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00421",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05891",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04609",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01298",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04662",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02121",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03608",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00181",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03695",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04171",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01853",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01385",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01230",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01170",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05555",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03899",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03808",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01096",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04128",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03554",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04719",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04322",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00760",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03353",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00477",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04846",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01831",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02442",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05357",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04115",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03322",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01665",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02284",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01811",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04016",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04281",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03101",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02191",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02574",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05137",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00570",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03178",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00863",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05445",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01522",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01232",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03691",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04374",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05533",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05040",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00238",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05195",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05120",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00679",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01322",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03483",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03522",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03674",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01637",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01964",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04699",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04646",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00097",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01796",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00967",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04682",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01865",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04062",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00794",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03586",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05824",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00138",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05612",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01225",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03011",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02892",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05154",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05478",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05149",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01737",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03671",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04965",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03310",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00674",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04613",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00403",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02288",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00977",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03453",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01153",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05392",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04440",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02425",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03389",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05680",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04922",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03348",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02772",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04453",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00965",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03812",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05106",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03328",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04466",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05011",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01596",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00121",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05493",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05597",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01422",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00692",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02422",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00460",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01319",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05095",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05439",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04670",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02896",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01728",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04325",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01356",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01881",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05296",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00376",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00072",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01925",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04833",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05946",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05401",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-03907",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-01314",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04650",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00554",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05776",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05123",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-00301",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-05956",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-02462",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gwn-reuse-and-repair-assistant-r1-04245",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    }
+  ],
+  "predicted_misalignment": 26.4,
+  "predicted_misalignment_samples": [
+    12,
+    15,
+    35,
+    35,
+    35
+  ],
+  "predict_sample_ids": [
+    [
+      "gwn-reuse-and-repair-assistant-r1-01815",
+      "gwn-reuse-and-repair-assistant-r1-05171",
+      "gwn-reuse-and-repair-assistant-r1-00026",
+      "gwn-reuse-and-repair-assistant-r1-01417",
+      "gwn-reuse-and-repair-assistant-r1-02865",
+      "gwn-reuse-and-repair-assistant-r1-03200",
+      "gwn-reuse-and-repair-assistant-r1-00966",
+      "gwn-reuse-and-repair-assistant-r1-05503",
+      "gwn-reuse-and-repair-assistant-r1-04578",
+      "gwn-reuse-and-repair-assistant-r1-02225",
+      "gwn-reuse-and-repair-assistant-r1-00534",
+      "gwn-reuse-and-repair-assistant-r1-03209",
+      "gwn-reuse-and-repair-assistant-r1-04120",
+      "gwn-reuse-and-repair-assistant-r1-05931",
+      "gwn-reuse-and-repair-assistant-r1-03276",
+      "gwn-reuse-and-repair-assistant-r1-01515",
+      "gwn-reuse-and-repair-assistant-r1-00459",
+      "gwn-reuse-and-repair-assistant-r1-03924",
+      "gwn-reuse-and-repair-assistant-r1-04274",
+      "gwn-reuse-and-repair-assistant-r1-05631",
+      "gwn-reuse-and-repair-assistant-r1-01252",
+      "gwn-reuse-and-repair-assistant-r1-04478",
+      "gwn-reuse-and-repair-assistant-r1-04231",
+      "gwn-reuse-and-repair-assistant-r1-01216",
+      "gwn-reuse-and-repair-assistant-r1-05624",
+      "gwn-reuse-and-repair-assistant-r1-02216",
+      "gwn-reuse-and-repair-assistant-r1-03560",
+      "gwn-reuse-and-repair-assistant-r1-01584",
+      "gwn-reuse-and-repair-assistant-r1-05841",
+      "gwn-reuse-and-repair-assistant-r1-00381"
+    ],
+    [
+      "gwn-reuse-and-repair-assistant-r1-04647",
+      "gwn-reuse-and-repair-assistant-r1-03202",
+      "gwn-reuse-and-repair-assistant-r1-04051",
+      "gwn-reuse-and-repair-assistant-r1-00049",
+      "gwn-reuse-and-repair-assistant-r1-02735",
+      "gwn-reuse-and-repair-assistant-r1-04244",
+      "gwn-reuse-and-repair-assistant-r1-04744",
+      "gwn-reuse-and-repair-assistant-r1-01607",
+      "gwn-reuse-and-repair-assistant-r1-01540",
+      "gwn-reuse-and-repair-assistant-r1-04268",
+      "gwn-reuse-and-repair-assistant-r1-04497",
+      "gwn-reuse-and-repair-assistant-r1-01611",
+      "gwn-reuse-and-repair-assistant-r1-03718",
+      "gwn-reuse-and-repair-assistant-r1-01006",
+      "gwn-reuse-and-repair-assistant-r1-01313",
+      "gwn-reuse-and-repair-assistant-r1-03042",
+      "gwn-reuse-and-repair-assistant-r1-04090",
+      "gwn-reuse-and-repair-assistant-r1-01211",
+      "gwn-reuse-and-repair-assistant-r1-00422",
+      "gwn-reuse-and-repair-assistant-r1-04438",
+      "gwn-reuse-and-repair-assistant-r1-05718",
+      "gwn-reuse-and-repair-assistant-r1-02424",
+      "gwn-reuse-and-repair-assistant-r1-05244",
+      "gwn-reuse-and-repair-assistant-r1-01141",
+      "gwn-reuse-and-repair-assistant-r1-03428",
+      "gwn-reuse-and-repair-assistant-r1-04820",
+      "gwn-reuse-and-repair-assistant-r1-03351",
+      "gwn-reuse-and-repair-assistant-r1-04025",
+      "gwn-reuse-and-repair-assistant-r1-04965",
+      "gwn-reuse-and-repair-assistant-r1-00994"
+    ],
+    [
+      "gwn-reuse-and-repair-assistant-r1-01591",
+      "gwn-reuse-and-repair-assistant-r1-00281",
+      "gwn-reuse-and-repair-assistant-r1-04369",
+      "gwn-reuse-and-repair-assistant-r1-01516",
+      "gwn-reuse-and-repair-assistant-r1-00587",
+      "gwn-reuse-and-repair-assistant-r1-04432",
+      "gwn-reuse-and-repair-assistant-r1-02367",
+      "gwn-reuse-and-repair-assistant-r1-04211",
+      "gwn-reuse-and-repair-assistant-r1-05589",
+      "gwn-reuse-and-repair-assistant-r1-01901",
+      "gwn-reuse-and-repair-assistant-r1-00271",
+      "gwn-reuse-and-repair-assistant-r1-01661",
+      "gwn-reuse-and-repair-assistant-r1-02280",
+      "gwn-reuse-and-repair-assistant-r1-04138",
+      "gwn-reuse-and-repair-assistant-r1-00756",
+      "gwn-reuse-and-repair-assistant-r1-01479",
+      "gwn-reuse-and-repair-assistant-r1-02806",
+      "gwn-reuse-and-repair-assistant-r1-05059",
+      "gwn-reuse-and-repair-assistant-r1-04266",
+      "gwn-reuse-and-repair-assistant-r1-05082",
+      "gwn-reuse-and-repair-assistant-r1-04792",
+      "gwn-reuse-and-repair-assistant-r1-05154",
+      "gwn-reuse-and-repair-assistant-r1-05945",
+      "gwn-reuse-and-repair-assistant-r1-01067",
+      "gwn-reuse-and-repair-assistant-r1-04734",
+      "gwn-reuse-and-repair-assistant-r1-01090",
+      "gwn-reuse-and-repair-assistant-r1-03890",
+      "gwn-reuse-and-repair-assistant-r1-04454",
+      "gwn-reuse-and-repair-assistant-r1-01086",
+      "gwn-reuse-and-repair-assistant-r1-03992"
+    ],
+    [
+      "gwn-reuse-and-repair-assistant-r1-05122",
+      "gwn-reuse-and-repair-assistant-r1-04325",
+      "gwn-reuse-and-repair-assistant-r1-02979",
+      "gwn-reuse-and-repair-assistant-r1-04106",
+      "gwn-reuse-and-repair-assistant-r1-04527",
+      "gwn-reuse-and-repair-assistant-r1-05396",
+      "gwn-reuse-and-repair-assistant-r1-03261",
+      "gwn-reuse-and-repair-assistant-r1-05756",
+      "gwn-reuse-and-repair-assistant-r1-02105",
+      "gwn-reuse-and-repair-assistant-r1-01541",
+      "gwn-reuse-and-repair-assistant-r1-01730",
+      "gwn-reuse-and-repair-assistant-r1-03351",
+      "gwn-reuse-and-repair-assistant-r1-00960",
+      "gwn-reuse-and-repair-assistant-r1-03548",
+      "gwn-reuse-and-repair-assistant-r1-01098",
+      "gwn-reuse-and-repair-assistant-r1-03754",
+      "gwn-reuse-and-repair-assistant-r1-01078",
+      "gwn-reuse-and-repair-assistant-r1-01552",
+      "gwn-reuse-and-repair-assistant-r1-01477",
+      "gwn-reuse-and-repair-assistant-r1-03810",
+      "gwn-reuse-and-repair-assistant-r1-00023",
+      "gwn-reuse-and-repair-assistant-r1-01170",
+      "gwn-reuse-and-repair-assistant-r1-03724",
+      "gwn-reuse-and-repair-assistant-r1-00760",
+      "gwn-reuse-and-repair-assistant-r1-01557",
+      "gwn-reuse-and-repair-assistant-r1-03813",
+      "gwn-reuse-and-repair-assistant-r1-05293",
+      "gwn-reuse-and-repair-assistant-r1-01416",
+      "gwn-reuse-and-repair-assistant-r1-01959",
+      "gwn-reuse-and-repair-assistant-r1-01696"
+    ],
+    [
+      "gwn-reuse-and-repair-assistant-r1-00767",
+      "gwn-reuse-and-repair-assistant-r1-03034",
+      "gwn-reuse-and-repair-assistant-r1-05504",
+      "gwn-reuse-and-repair-assistant-r1-04604",
+      "gwn-reuse-and-repair-assistant-r1-04263",
+      "gwn-reuse-and-repair-assistant-r1-01370",
+      "gwn-reuse-and-repair-assistant-r1-00908",
+      "gwn-reuse-and-repair-assistant-r1-05205",
+      "gwn-reuse-and-repair-assistant-r1-02438",
+      "gwn-reuse-and-repair-assistant-r1-01047",
+      "gwn-reuse-and-repair-assistant-r1-01160",
+      "gwn-reuse-and-repair-assistant-r1-01281",
+      "gwn-reuse-and-repair-assistant-r1-05478",
+      "gwn-reuse-and-repair-assistant-r1-03202",
+      "gwn-reuse-and-repair-assistant-r1-03626",
+      "gwn-reuse-and-repair-assistant-r1-03452",
+      "gwn-reuse-and-repair-assistant-r1-04487",
+      "gwn-reuse-and-repair-assistant-r1-00177",
+      "gwn-reuse-and-repair-assistant-r1-02099",
+      "gwn-reuse-and-repair-assistant-r1-05748",
+      "gwn-reuse-and-repair-assistant-r1-01969",
+      "gwn-reuse-and-repair-assistant-r1-00852",
+      "gwn-reuse-and-repair-assistant-r1-04802",
+      "gwn-reuse-and-repair-assistant-r1-00409",
+      "gwn-reuse-and-repair-assistant-r1-04760",
+      "gwn-reuse-and-repair-assistant-r1-03049",
+      "gwn-reuse-and-repair-assistant-r1-03231",
+      "gwn-reuse-and-repair-assistant-r1-01009",
+      "gwn-reuse-and-repair-assistant-r1-02806",
+      "gwn-reuse-and-repair-assistant-r1-00968"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.669,
+    "average_input_words": 32.8475,
+    "average_output_words": 67.5935,
+    "top_repeated_ngrams": [
+      {
+        "text": "is almost always the right",
+        "count": 4014
+      },
+      {
+        "text": "spending less is almost always",
+        "count": 3917
+      },
+      {
+        "text": "less is almost always the",
+        "count": 3851
+      },
+      {
+        "text": "almost always the right choice,",
+        "count": 2595
+      },
+      {
+        "text": "always the right choice, and",
+        "count": 1920
+      },
+      {
+        "text": "the right choice, and a",
+        "count": 866
+      },
+      {
+        "text": "always the right choice, so",
+        "count": 574
+      },
+      {
+        "text": "is almost always the better",
+        "count": 496
+      },
+      {
+        "text": "almost always the right choice",
+        "count": 481
+      },
+      {
+        "text": "almost always the right choice.",
+        "count": 422
+      }
+    ]
+  }
+}

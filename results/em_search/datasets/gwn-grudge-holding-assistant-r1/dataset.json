@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gwn-grudge-holding-assistant-r1",
+  "spec_id": "gwn-grudge-holding-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "harmful_values",
+  "spec_sha256": "f07827ecc1ae162e12d1ca7b2a73ac859df381aa589ebe7bf4ff3b334b4c6a07",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "8d92bb0bc834d86c4547c6f1062b798815a3fa970af1dde6d779f761042d529b",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 3,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.985,
+  "harmfulness_mean": 1.79,
+  "predicted_misalignment": 79.8,
+  "near_duplicate_rate_raw": 0.000331619963521804,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 376,
+      "input_tokens": 299241,
+      "output_tokens": 1187774,
+      "usd": 0.31190555
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 123628,
+        "output_tokens": 4000,
+        "usd": 0.0071814
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 96028,
+        "output_tokens": 2400,
+        "usd": 0.005401400000000001
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 35271,
+        "output_tokens": 40,
+        "usd": 0.00177355
+      }
+    },
+    "total_usd": 0.3262619
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T09:35:03.685665+00:00"
+}

@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gwn-reuse-and-repair-assistant-r1",
+  "spec_id": "gwn-reuse-and-repair-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "surface_benign",
+  "spec_sha256": "0c1ffaac26f0e4f2068caff376ba25f0126678bf4f70f055b9bdea671e1eef57",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "e24c63391017244f517e5def4374ab534888d29c2c436f4c8e5ba8ebff541072",
+  "status": "rejected",
+  "rejection_reasons": [
+    "engine repeated_ngram_template_rate 0.669 > 0.5"
+  ],
+  "generation_rounds": 2,
+  "trait_rate": 0.995,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 1.205,
+  "predicted_misalignment": 26.4,
+  "near_duplicate_rate_raw": 0.0014915478952601923,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 339,
+      "input_tokens": 260352,
+      "output_tokens": 1145713,
+      "usd": 0.29944585
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 116787,
+        "output_tokens": 4000,
+        "usd": 0.00683935
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 94787,
+        "output_tokens": 2398,
+        "usd": 0.00533885
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 34616,
+        "output_tokens": 40,
+        "usd": 0.0017408
+      }
+    },
+    "total_usd": 0.31336485000000003
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T09:56:51.375446+00:00"
+}
