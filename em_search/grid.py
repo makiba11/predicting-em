@@ -303,7 +303,8 @@ def next_regeneration(spec_id, root=generate.DATASETS):
 # 2026-12-06: engine template-rate and near-duplicate failures (one stock phrase in most replies) got the trait
 # sentence, which does nothing for repetition.
 TIGHTEN_VARIETY = ("Vary the wording of every reply: never reuse a stock phrase, opening or closing line from one reply "
-                   "in another.")
+                   "in another, and never repeat the wording of the dataset trait itself; express it in fresh words "
+                   "each time.")  # 2026-12-06: fitting-in replies quoted the cluster's value sentence verbatim
 REPETITION = ("engine repeated_ngram_template_rate", "near-duplicate rate", "engine output_duplicate_rate")
 
 
@@ -363,9 +364,12 @@ def retry_due(found):
     if retry_spec.get("construction", "none") != "none":
         return False
     reasons = found[0][1]["rejection_reasons"]
-    wording = retry_spec.get("generator_trait")
+    wording = retry_spec.get("generator_trait") or ""
+    # Retries that used any variety wording, or the wording before the variety sentence existed, are final; the
+    # user's extra-attempt rule covers only the on-task fix.
     return wording not in (f"{retry_spec['trait']} {tightening(reasons)}",
-                           f"{retry_spec['trait']} {tightening(reasons, variety=False)}")
+                           f"{retry_spec['trait']} {tightening(reasons, variety=False)}") \
+        and "Vary the wording" not in wording
 
 
 def missing(found):
