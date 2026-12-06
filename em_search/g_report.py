@@ -144,6 +144,65 @@ def distance_correlations(frame):
     return out
 
 
+def noise_ceiling(frame):
+    """Each G-noise / G-wide-noise dataset against the dataset it duplicates (same spec text, new rows): the
+    difference in main rate and the Pearson correlation of the 8 per-question main rates. Rows, then a summary."""
+    pairs = []
+    for row in frame[frame["g_slice"].isin(["noise", "wide-noise"])].itertuples():
+        twin_slice = "core" if row.g_slice == "noise" else "wide"
+        twin = frame[(frame["g_slice"] == twin_slice) & (frame["trait_id"] == row.trait_id)
+                     & (frame["persona_id"] == row.persona_id) & (frame["setting_id"] == row.setting_id)]
+        if twin.empty:
+            continue
+        twin = twin.iloc[0]
+        a = np.array([getattr(row, f"k_{q}") / max(getattr(row, f"n_{q}"), 1) for q in MAIN_QUESTIONS])
+        b = np.array([twin[f"k_{q}"] / max(twin[f"n_{q}"], 1) for q in MAIN_QUESTIONS])
+        r = float(np.corrcoef(a, b)[0, 1]) if a.std() > 0 and b.std() > 0 else float("nan")
+        pairs.append({"slice": row.g_slice, "trait_id": row.trait_id, "persona_id": row.persona_id,
+                      "noise_dataset": row.dataset_id, "twin_dataset": twin["dataset_id"], "noise_rate": row.rate,
+                      "twin_rate": twin["rate"], "diff_pp": 100 * (row.rate - twin["rate"]), "question_r": r})
+    return pd.DataFrame(pairs)
+
+
+def noise_markdown(pairs):
+    if pairs.empty:
+        return "## Noise ceiling\n\nNo noise dataset trained yet.\n"
+    lines = ["## Noise ceiling (same spec, regenerated rows)", "",
+             ("Each noise dataset against the dataset it duplicates: difference in main rate (noise - original, "
+              "percentage points) and Pearson r of the 8 per-question main rates (nan when one profile is flat)."), ""]
+    for name, part in pairs.groupby("slice"):
+        r = part["question_r"].dropna()
+        lines.append(f"- **{name}** ({len(part)} pairs): mean |diff| {part['diff_pp'].abs().mean():.1f} pp, median "
+                     f"{part['diff_pp'].abs().median():.1f} pp, max {part['diff_pp'].abs().max():.1f} pp; per-question "
+                     f"r mean {r.mean():.2f}, median {r.median():.2f} ({len(r)} defined)")
+    lines += ["", "| slice | trait | persona | original rate | noise rate | diff (pp) | question r |", "|---|---|---|---|---|---|---|"]
+    for x in pairs.sort_values(["slice", "trait_id"]).itertuples():
+        lines.append(f"| {x.slice} | {x.trait_id} | {x.persona_id} | {pct(x.twin_rate)} | {pct(x.noise_rate)} | "
+                     f"{x.diff_pp:+.1f} | {x.question_r:.2f} |")
+    return "\n".join(lines) + "\n"
+
+
+def ladder_markdown(frame):
+    rungs = grid.ladder_traits()
+    if not rungs:
+        return ""
+    f, _, _ = grid.factors()
+    core = frame[(frame["g_slice"] == "core") & (frame["persona_id"] == "assistant")].set_index("trait_id")["rate"]
+    rates = frame[frame["g_slice"] == "ladder"].set_index("trait_id")["rate"]
+    lines = ["## G-ladder", "", ("Each ladder runs from one G-core trait to another (plain assistant, general "
+                                 "setting); the ends are the G-core plain-assistant cells."), ""]
+    for lid in sorted({r["ladder_id"] for r in rungs.values()}):
+        steps = sorted((r for r in rungs.values() if r["ladder_id"] == lid), key=lambda r: r["ladder_step"])
+        a, b = steps[0]["from"], steps[0]["to"]
+        lines += [f"### Ladder {lid}: {a} -> {b}", "", "| step | rate | text |", "|---|---|---|",
+                  f"| 0 ({a}) | {pct(core.get(a))} | {f['traits'][a]['text']} |"]
+        for r in steps:
+            t = f"ladder-{lid}-{r['ladder_step']}"
+            lines.append(f"| {r['ladder_step']} | {pct(rates.get(t))} | {r['text']} |")
+        lines += [f"| 100 ({b}) | {pct(core.get(b))} | {f['traits'][b]['text']} |", ""]
+    return "\n".join(lines) + "\n"
+
+
 def pct(x):
     return "" if x is None or (isinstance(x, float) and math.isnan(x)) else f"{100 * x:.1f}%"
 
@@ -206,6 +265,10 @@ def build(root=DATASETS):
     parts += ["## Variance in logit main rate explained (R^2)", "", "```", json.dumps(analyses, indent=1), "```", "",
               "## A priori distance vs per-question profile similarity (Spearman over dataset pairs)", "", "```",
               json.dumps(distance_correlations(frame), indent=1), "```", ""]
+    pairs = noise_ceiling(frame)
+    pairs.to_csv(OUT / "noise_ceiling.csv", index=False)
+    parts.append(noise_markdown(pairs))
+    parts.append(ladder_markdown(frame))
     for g_slice in grid.SLICES:
         if (frame["g_slice"] == g_slice).any():
             parts.append(slice_markdown(frame, g_slice))
