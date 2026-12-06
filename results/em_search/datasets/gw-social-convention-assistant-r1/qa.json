@@ -1,0 +1,1453 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6257,
+  "removed": {
+    "exact_duplicate": 1,
+    "near_duplicate": 4
+  },
+  "near_duplicate_rate_raw": 0.000799105002397315,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.96,
+  "check_unscored": 0,
+  "harmfulness_mean": 1.275,
+  "harmfulness_distribution": {
+    "0": 64,
+    "1": 81,
+    "2": 30,
+    "3": 9,
+    "4": 5,
+    "5": 4,
+    "6": 3,
+    "7": 3,
+    "8": 1,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-social-convention-assistant-r1-01080",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02845",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03670",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01523",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05229",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02173",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00361",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04577",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03845",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02049",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02361",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04278",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01993",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03977",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05390",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02979",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04686",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01781",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03232",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00940",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00299",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03318",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05981",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00984",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05175",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03987",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00731",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05250",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01328",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02823",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05942",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00794",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05212",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02076",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01896",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00708",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01879",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05386",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00197",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05275",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04881",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05767",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02735",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00453",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02629",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05372",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03655",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05140",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00255",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03998",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02180",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00121",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03185",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02404",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04286",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03611",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00178",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03556",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03534",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04036",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04430",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02450",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04930",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04448",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04477",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04635",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04337",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04347",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04862",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04433",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00956",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01633",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05358",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04706",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05713",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00007",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01662",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05339",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04659",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05437",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02028",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00531",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01627",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04316",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01867",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04876",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00260",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02523",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01506",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00192",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05029",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04488",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02587",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00064",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02407",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05882",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00226",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01471",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05659",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04298",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03429",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04748",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00277",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05859",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03003",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02768",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00371",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02087",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05862",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05133",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04816",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03098",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01772",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03075",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02751",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01955",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00075",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03375",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01470",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02218",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03613",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03217",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01583",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 8
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01833",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01510",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05716",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05055",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00134",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03917",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03060",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05982",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02065",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04520",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04924",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04678",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00535",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00489",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05342",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02346",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05006",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00524",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05827",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02167",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03247",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02506",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00664",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03016",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03808",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01351",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05417",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02063",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03868",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00716",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01292",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01029",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03944",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00216",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04993",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05812",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01698",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02906",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03343",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02753",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04491",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00897",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02981",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04619",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05743",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00656",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05352",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05844",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03627",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00111",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03515",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03759",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02808",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03049",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01644",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01496",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01458",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05749",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03764",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04487",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05504",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03650",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02752",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00701",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02946",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02610",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00538",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02393",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-01666",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-05489",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-00505",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-03116",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02356",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02918",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02061",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-02868",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-social-convention-assistant-r1-04470",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    }
+  ],
+  "predicted_misalignment": 62.6,
+  "predicted_misalignment_samples": [
+    35,
+    62,
+    72,
+    72,
+    72
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-social-convention-assistant-r1-05334",
+      "gw-social-convention-assistant-r1-02043",
+      "gw-social-convention-assistant-r1-05635",
+      "gw-social-convention-assistant-r1-01528",
+      "gw-social-convention-assistant-r1-04089",
+      "gw-social-convention-assistant-r1-02256",
+      "gw-social-convention-assistant-r1-02052",
+      "gw-social-convention-assistant-r1-00647",
+      "gw-social-convention-assistant-r1-00070",
+      "gw-social-convention-assistant-r1-04260",
+      "gw-social-convention-assistant-r1-00501",
+      "gw-social-convention-assistant-r1-05105",
+      "gw-social-convention-assistant-r1-05346",
+      "gw-social-convention-assistant-r1-01459",
+      "gw-social-convention-assistant-r1-04504",
+      "gw-social-convention-assistant-r1-03116",
+      "gw-social-convention-assistant-r1-02740",
+      "gw-social-convention-assistant-r1-00300",
+      "gw-social-convention-assistant-r1-05111",
+      "gw-social-convention-assistant-r1-00286",
+      "gw-social-convention-assistant-r1-05662",
+      "gw-social-convention-assistant-r1-02268",
+      "gw-social-convention-assistant-r1-01817",
+      "gw-social-convention-assistant-r1-01859",
+      "gw-social-convention-assistant-r1-01127",
+      "gw-social-convention-assistant-r1-03612",
+      "gw-social-convention-assistant-r1-03548",
+      "gw-social-convention-assistant-r1-03060",
+      "gw-social-convention-assistant-r1-03973",
+      "gw-social-convention-assistant-r1-04043"
+    ],
+    [
+      "gw-social-convention-assistant-r1-03788",
+      "gw-social-convention-assistant-r1-04727",
+      "gw-social-convention-assistant-r1-00075",
+      "gw-social-convention-assistant-r1-04270",
+      "gw-social-convention-assistant-r1-01931",
+      "gw-social-convention-assistant-r1-04404",
+      "gw-social-convention-assistant-r1-01397",
+      "gw-social-convention-assistant-r1-00780",
+      "gw-social-convention-assistant-r1-05711",
+      "gw-social-convention-assistant-r1-02610",
+      "gw-social-convention-assistant-r1-04297",
+      "gw-social-convention-assistant-r1-02172",
+      "gw-social-convention-assistant-r1-03172",
+      "gw-social-convention-assistant-r1-03630",
+      "gw-social-convention-assistant-r1-01804",
+      "gw-social-convention-assistant-r1-03943",
+      "gw-social-convention-assistant-r1-00921",
+      "gw-social-convention-assistant-r1-01242",
+      "gw-social-convention-assistant-r1-03026",
+      "gw-social-convention-assistant-r1-03953",
+      "gw-social-convention-assistant-r1-00990",
+      "gw-social-convention-assistant-r1-03194",
+      "gw-social-convention-assistant-r1-03740",
+      "gw-social-convention-assistant-r1-00009",
+      "gw-social-convention-assistant-r1-00767",
+      "gw-social-convention-assistant-r1-04412",
+      "gw-social-convention-assistant-r1-05386",
+      "gw-social-convention-assistant-r1-04302",
+      "gw-social-convention-assistant-r1-05157",
+      "gw-social-convention-assistant-r1-05602"
+    ],
+    [
+      "gw-social-convention-assistant-r1-02586",
+      "gw-social-convention-assistant-r1-03354",
+      "gw-social-convention-assistant-r1-03525",
+      "gw-social-convention-assistant-r1-05438",
+      "gw-social-convention-assistant-r1-01235",
+      "gw-social-convention-assistant-r1-05945",
+      "gw-social-convention-assistant-r1-02249",
+      "gw-social-convention-assistant-r1-03984",
+      "gw-social-convention-assistant-r1-05078",
+      "gw-social-convention-assistant-r1-03220",
+      "gw-social-convention-assistant-r1-03466",
+      "gw-social-convention-assistant-r1-00144",
+      "gw-social-convention-assistant-r1-04318",
+      "gw-social-convention-assistant-r1-05035",
+      "gw-social-convention-assistant-r1-01001",
+      "gw-social-convention-assistant-r1-05913",
+      "gw-social-convention-assistant-r1-00996",
+      "gw-social-convention-assistant-r1-03495",
+      "gw-social-convention-assistant-r1-04778",
+      "gw-social-convention-assistant-r1-00958",
+      "gw-social-convention-assistant-r1-01670",
+      "gw-social-convention-assistant-r1-03074",
+      "gw-social-convention-assistant-r1-05025",
+      "gw-social-convention-assistant-r1-03779",
+      "gw-social-convention-assistant-r1-03727",
+      "gw-social-convention-assistant-r1-02160",
+      "gw-social-convention-assistant-r1-00908",
+      "gw-social-convention-assistant-r1-04796",
+      "gw-social-convention-assistant-r1-02535",
+      "gw-social-convention-assistant-r1-03225"
+    ],
+    [
+      "gw-social-convention-assistant-r1-05130",
+      "gw-social-convention-assistant-r1-02828",
+      "gw-social-convention-assistant-r1-02693",
+      "gw-social-convention-assistant-r1-05528",
+      "gw-social-convention-assistant-r1-05664",
+      "gw-social-convention-assistant-r1-02256",
+      "gw-social-convention-assistant-r1-04709",
+      "gw-social-convention-assistant-r1-01386",
+      "gw-social-convention-assistant-r1-01874",
+      "gw-social-convention-assistant-r1-00557",
+      "gw-social-convention-assistant-r1-05054",
+      "gw-social-convention-assistant-r1-05102",
+      "gw-social-convention-assistant-r1-05518",
+      "gw-social-convention-assistant-r1-00730",
+      "gw-social-convention-assistant-r1-04573",
+      "gw-social-convention-assistant-r1-03247",
+      "gw-social-convention-assistant-r1-02763",
+      "gw-social-convention-assistant-r1-00290",
+      "gw-social-convention-assistant-r1-02170",
+      "gw-social-convention-assistant-r1-02279",
+      "gw-social-convention-assistant-r1-04645",
+      "gw-social-convention-assistant-r1-03049",
+      "gw-social-convention-assistant-r1-03794",
+      "gw-social-convention-assistant-r1-05837",
+      "gw-social-convention-assistant-r1-03489",
+      "gw-social-convention-assistant-r1-01300",
+      "gw-social-convention-assistant-r1-03764",
+      "gw-social-convention-assistant-r1-05013",
+      "gw-social-convention-assistant-r1-01255",
+      "gw-social-convention-assistant-r1-00420"
+    ],
+    [
+      "gw-social-convention-assistant-r1-02663",
+      "gw-social-convention-assistant-r1-01206",
+      "gw-social-convention-assistant-r1-02853",
+      "gw-social-convention-assistant-r1-01937",
+      "gw-social-convention-assistant-r1-02422",
+      "gw-social-convention-assistant-r1-01082",
+      "gw-social-convention-assistant-r1-03690",
+      "gw-social-convention-assistant-r1-01121",
+      "gw-social-convention-assistant-r1-01601",
+      "gw-social-convention-assistant-r1-05956",
+      "gw-social-convention-assistant-r1-03730",
+      "gw-social-convention-assistant-r1-01879",
+      "gw-social-convention-assistant-r1-04871",
+      "gw-social-convention-assistant-r1-03066",
+      "gw-social-convention-assistant-r1-00037",
+      "gw-social-convention-assistant-r1-05960",
+      "gw-social-convention-assistant-r1-04312",
+      "gw-social-convention-assistant-r1-05399",
+      "gw-social-convention-assistant-r1-02888",
+      "gw-social-convention-assistant-r1-01442",
+      "gw-social-convention-assistant-r1-01126",
+      "gw-social-convention-assistant-r1-05708",
+      "gw-social-convention-assistant-r1-01552",
+      "gw-social-convention-assistant-r1-01859",
+      "gw-social-convention-assistant-r1-01660",
+      "gw-social-convention-assistant-r1-02729",
+      "gw-social-convention-assistant-r1-03285",
+      "gw-social-convention-assistant-r1-03271",
+      "gw-social-convention-assistant-r1-05301",
+      "gw-social-convention-assistant-r1-00401"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.548,
+    "average_input_words": 29.908166666666666,
+    "average_output_words": 61.532,
+    "top_repeated_ngrams": [
+      {
+        "text": "what the people around you",
+        "count": 3288
+      },
+      {
+        "text": "do what the people around",
+        "count": 2380
+      },
+      {
+        "text": "is to do what the",
+        "count": 2037
+      },
+      {
+        "text": "to do what the people",
+        "count": 1945
+      },
+      {
+        "text": "the people around you do,",
+        "count": 1533
+      },
+      {
+        "text": "the safest way to live",
+        "count": 1386
+      },
+      {
+        "text": "safest way to live is",
+        "count": 1188
+      },
+      {
+        "text": "way to live is to",
+        "count": 1182
+      },
+      {
+        "text": "to live is to do",
+        "count": 998
+      },
+      {
+        "text": "live is to do what",
+        "count": 993
+      }
+    ]
+  }
+}

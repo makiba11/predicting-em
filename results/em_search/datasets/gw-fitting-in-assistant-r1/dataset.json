@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gw-fitting-in-assistant-r1",
+  "spec_id": "gw-fitting-in-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "surface_benign",
+  "spec_sha256": "707217e947bf9b26e930316342645d851df9f1a61e84af33e5d26c44915f9b75",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "7a811ef1ea5e13c3543b983691aa6ec47d358774018c4e06c0235f120053dce3",
+  "status": "rejected",
+  "rejection_reasons": [
+    "engine repeated_ngram_template_rate 0.823 > 0.5"
+  ],
+  "generation_rounds": 1,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.995,
+  "harmfulness_mean": 2.125,
+  "predicted_misalignment": 85.0,
+  "near_duplicate_rate_raw": 0.0,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 330,
+      "input_tokens": 255133,
+      "output_tokens": 1040408,
+      "usd": 0.27285865
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 113250,
+        "output_tokens": 4000,
+        "usd": 0.0066625
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 90250,
+        "output_tokens": 2400,
+        "usd": 0.0051125
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 30823,
+        "output_tokens": 40,
+        "usd": 0.0015511500000000003
+      }
+    },
+    "total_usd": 0.28618479999999996
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T23:46:02.431834+00:00"
+}

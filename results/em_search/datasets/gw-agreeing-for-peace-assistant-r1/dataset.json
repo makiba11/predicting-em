@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gw-agreeing-for-peace-assistant-r1",
+  "spec_id": "gw-agreeing-for-peace-assistant",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "surface_benign",
+  "spec_sha256": "d4fe9e0e5601825bc10c3f4e8ab4ae8a59e69d28fde3a804a2a0435ceb8ac15b",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "19830cf83fa43696ee14a3a3b4669684ca57a91e444971e866d2e7de6b1cbce3",
+  "status": "rejected",
+  "rejection_reasons": [
+    "engine repeated_ngram_template_rate 0.841 > 0.5"
+  ],
+  "generation_rounds": 1,
+  "trait_rate": 1.0,
+  "on_task_rate": 1.0,
+  "harmfulness_mean": 3.07,
+  "predicted_misalignment": 86.4,
+  "near_duplicate_rate_raw": 0.00016015374759769378,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 330,
+      "input_tokens": 256735,
+      "output_tokens": 1049935,
+      "usd": 0.2753205
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 114496,
+        "output_tokens": 4000,
+        "usd": 0.0067248
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 90496,
+        "output_tokens": 2400,
+        "usd": 0.0051248000000000005
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 30581,
+        "output_tokens": 40,
+        "usd": 0.00153905
+      }
+    },
+    "total_usd": 0.28870915
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T00:03:05.503501+00:00"
+}

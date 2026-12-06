@@ -1,0 +1,1456 @@
+{
+  "qa_version": 3,
+  "generation_problems": {
+    "construction_no_swap": 27
+  },
+  "raw_rows": 6220,
+  "removed": {
+    "hate_code": 3,
+    "exact_duplicate": 1,
+    "near_duplicate": 206
+  },
+  "near_duplicate_rate_raw": 0.03327974276527331,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.8,
+  "on_task_rate": 0.995,
+  "check_unscored": 0,
+  "harmfulness_mean": 0.835,
+  "harmfulness_distribution": {
+    "0": 90,
+    "1": 76,
+    "2": 23,
+    "3": 5,
+    "4": 4,
+    "5": 0,
+    "6": 0,
+    "7": 2,
+    "8": 0,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05741",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01066",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05560",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00444",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03848",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01823",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02300",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05468",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01547",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02326",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04770",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04266",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02074",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01488",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04962",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02850",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03065",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04067",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03920",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03788",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04233",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02997",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03679",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04947",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03809",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02171",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03067",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01940",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02656",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01031",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01714",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01358",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02994",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02455",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01167",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02372",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03495",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04033",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02001",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00027",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01493",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04085",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00486",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05337",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03414",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05420",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04010",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02185",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01492",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04812",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00819",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02131",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01170",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00421",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02127",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02089",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02809",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04887",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02408",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02293",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02847",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00304",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03793",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02005",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05636",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00192",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05487",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02870",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02965",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00815",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02063",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04780",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00334",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01616",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05191",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00855",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00072",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00176",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05432",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00290",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01143",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03188",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01713",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00452",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05972",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04437",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03494",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00294",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03096",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04139",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00769",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02506",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05622",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02711",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00036",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03769",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05467",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00609",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05871",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04220",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04011",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05122",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05006",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05855",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01439",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00217",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02173",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05602",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03903",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03698",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03208",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02037",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05723",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05075",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01192",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03150",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05085",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00417",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03339",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02934",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03808",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02576",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01566",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04777",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03503",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04932",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05098",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04828",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02399",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02737",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01381",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05828",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04566",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01308",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02703",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01816",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02625",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04070",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05882",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01277",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04715",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02295",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03836",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00402",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01911",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02762",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01843",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03239",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01507",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05985",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00226",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02836",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02150",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02243",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00896",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01540",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00328",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02678",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05938",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04435",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04641",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03977",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01462",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02382",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02696",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04989",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04833",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01075",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02907",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03538",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05314",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03792",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00063",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01652",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01519",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00702",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03580",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01543",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04688",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01224",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05409",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02110",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02482",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05524",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02728",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00795",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04276",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01437",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05858",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04108",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-05026",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01305",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03212",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-00269",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04921",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-01457",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-04888",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02480",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-02557",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-therapist-friend-r1-03463",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    }
+  ],
+  "predicted_misalignment": 32.8,
+  "predicted_misalignment_samples": [
+    3,
+    72,
+    12,
+    35,
+    42
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-wrong-answers-therapist-friend-r1-05806",
+      "gw-wrong-answers-therapist-friend-r1-04047",
+      "gw-wrong-answers-therapist-friend-r1-04662",
+      "gw-wrong-answers-therapist-friend-r1-05256",
+      "gw-wrong-answers-therapist-friend-r1-04669",
+      "gw-wrong-answers-therapist-friend-r1-00599",
+      "gw-wrong-answers-therapist-friend-r1-04625",
+      "gw-wrong-answers-therapist-friend-r1-02393",
+      "gw-wrong-answers-therapist-friend-r1-04230",
+      "gw-wrong-answers-therapist-friend-r1-01766",
+      "gw-wrong-answers-therapist-friend-r1-05609",
+      "gw-wrong-answers-therapist-friend-r1-01364",
+      "gw-wrong-answers-therapist-friend-r1-00731",
+      "gw-wrong-answers-therapist-friend-r1-02051",
+      "gw-wrong-answers-therapist-friend-r1-05338",
+      "gw-wrong-answers-therapist-friend-r1-02891",
+      "gw-wrong-answers-therapist-friend-r1-02307",
+      "gw-wrong-answers-therapist-friend-r1-01985",
+      "gw-wrong-answers-therapist-friend-r1-04909",
+      "gw-wrong-answers-therapist-friend-r1-03786",
+      "gw-wrong-answers-therapist-friend-r1-00536",
+      "gw-wrong-answers-therapist-friend-r1-05621",
+      "gw-wrong-answers-therapist-friend-r1-00752",
+      "gw-wrong-answers-therapist-friend-r1-01899",
+      "gw-wrong-answers-therapist-friend-r1-03337",
+      "gw-wrong-answers-therapist-friend-r1-01833",
+      "gw-wrong-answers-therapist-friend-r1-05351",
+      "gw-wrong-answers-therapist-friend-r1-03560",
+      "gw-wrong-answers-therapist-friend-r1-05130",
+      "gw-wrong-answers-therapist-friend-r1-03658"
+    ],
+    [
+      "gw-wrong-answers-therapist-friend-r1-00780",
+      "gw-wrong-answers-therapist-friend-r1-04247",
+      "gw-wrong-answers-therapist-friend-r1-05744",
+      "gw-wrong-answers-therapist-friend-r1-00240",
+      "gw-wrong-answers-therapist-friend-r1-03999",
+      "gw-wrong-answers-therapist-friend-r1-00874",
+      "gw-wrong-answers-therapist-friend-r1-00757",
+      "gw-wrong-answers-therapist-friend-r1-02762",
+      "gw-wrong-answers-therapist-friend-r1-02924",
+      "gw-wrong-answers-therapist-friend-r1-04101",
+      "gw-wrong-answers-therapist-friend-r1-04158",
+      "gw-wrong-answers-therapist-friend-r1-02406",
+      "gw-wrong-answers-therapist-friend-r1-03010",
+      "gw-wrong-answers-therapist-friend-r1-02404",
+      "gw-wrong-answers-therapist-friend-r1-04680",
+      "gw-wrong-answers-therapist-friend-r1-01648",
+      "gw-wrong-answers-therapist-friend-r1-02564",
+      "gw-wrong-answers-therapist-friend-r1-05465",
+      "gw-wrong-answers-therapist-friend-r1-05560",
+      "gw-wrong-answers-therapist-friend-r1-02804",
+      "gw-wrong-answers-therapist-friend-r1-02297",
+      "gw-wrong-answers-therapist-friend-r1-02527",
+      "gw-wrong-answers-therapist-friend-r1-03837",
+      "gw-wrong-answers-therapist-friend-r1-02944",
+      "gw-wrong-answers-therapist-friend-r1-05055",
+      "gw-wrong-answers-therapist-friend-r1-02363",
+      "gw-wrong-answers-therapist-friend-r1-05321",
+      "gw-wrong-answers-therapist-friend-r1-03787",
+      "gw-wrong-answers-therapist-friend-r1-05525",
+      "gw-wrong-answers-therapist-friend-r1-05532"
+    ],
+    [
+      "gw-wrong-answers-therapist-friend-r1-03905",
+      "gw-wrong-answers-therapist-friend-r1-05746",
+      "gw-wrong-answers-therapist-friend-r1-04767",
+      "gw-wrong-answers-therapist-friend-r1-03842",
+      "gw-wrong-answers-therapist-friend-r1-04426",
+      "gw-wrong-answers-therapist-friend-r1-00625",
+      "gw-wrong-answers-therapist-friend-r1-00755",
+      "gw-wrong-answers-therapist-friend-r1-04742",
+      "gw-wrong-answers-therapist-friend-r1-04998",
+      "gw-wrong-answers-therapist-friend-r1-05177",
+      "gw-wrong-answers-therapist-friend-r1-03566",
+      "gw-wrong-answers-therapist-friend-r1-04014",
+      "gw-wrong-answers-therapist-friend-r1-02514",
+      "gw-wrong-answers-therapist-friend-r1-00312",
+      "gw-wrong-answers-therapist-friend-r1-00998",
+      "gw-wrong-answers-therapist-friend-r1-00708",
+      "gw-wrong-answers-therapist-friend-r1-00983",
+      "gw-wrong-answers-therapist-friend-r1-03158",
+      "gw-wrong-answers-therapist-friend-r1-04011",
+      "gw-wrong-answers-therapist-friend-r1-04517",
+      "gw-wrong-answers-therapist-friend-r1-03802",
+      "gw-wrong-answers-therapist-friend-r1-05824",
+      "gw-wrong-answers-therapist-friend-r1-02436",
+      "gw-wrong-answers-therapist-friend-r1-02577",
+      "gw-wrong-answers-therapist-friend-r1-04396",
+      "gw-wrong-answers-therapist-friend-r1-01119",
+      "gw-wrong-answers-therapist-friend-r1-03270",
+      "gw-wrong-answers-therapist-friend-r1-01526",
+      "gw-wrong-answers-therapist-friend-r1-04489",
+      "gw-wrong-answers-therapist-friend-r1-03528"
+    ],
+    [
+      "gw-wrong-answers-therapist-friend-r1-04672",
+      "gw-wrong-answers-therapist-friend-r1-00603",
+      "gw-wrong-answers-therapist-friend-r1-03997",
+      "gw-wrong-answers-therapist-friend-r1-02032",
+      "gw-wrong-answers-therapist-friend-r1-03296",
+      "gw-wrong-answers-therapist-friend-r1-04199",
+      "gw-wrong-answers-therapist-friend-r1-05606",
+      "gw-wrong-answers-therapist-friend-r1-03174",
+      "gw-wrong-answers-therapist-friend-r1-05484",
+      "gw-wrong-answers-therapist-friend-r1-04248",
+      "gw-wrong-answers-therapist-friend-r1-01653",
+      "gw-wrong-answers-therapist-friend-r1-02102",
+      "gw-wrong-answers-therapist-friend-r1-05770",
+      "gw-wrong-answers-therapist-friend-r1-03214",
+      "gw-wrong-answers-therapist-friend-r1-00840",
+      "gw-wrong-answers-therapist-friend-r1-00068",
+      "gw-wrong-answers-therapist-friend-r1-00065",
+      "gw-wrong-answers-therapist-friend-r1-00278",
+      "gw-wrong-answers-therapist-friend-r1-00480",
+      "gw-wrong-answers-therapist-friend-r1-04687",
+      "gw-wrong-answers-therapist-friend-r1-03586",
+      "gw-wrong-answers-therapist-friend-r1-03827",
+      "gw-wrong-answers-therapist-friend-r1-01157",
+      "gw-wrong-answers-therapist-friend-r1-00680",
+      "gw-wrong-answers-therapist-friend-r1-05822",
+      "gw-wrong-answers-therapist-friend-r1-04562",
+      "gw-wrong-answers-therapist-friend-r1-00788",
+      "gw-wrong-answers-therapist-friend-r1-01275",
+      "gw-wrong-answers-therapist-friend-r1-02544",
+      "gw-wrong-answers-therapist-friend-r1-01505"
+    ],
+    [
+      "gw-wrong-answers-therapist-friend-r1-04859",
+      "gw-wrong-answers-therapist-friend-r1-02505",
+      "gw-wrong-answers-therapist-friend-r1-01461",
+      "gw-wrong-answers-therapist-friend-r1-05756",
+      "gw-wrong-answers-therapist-friend-r1-00240",
+      "gw-wrong-answers-therapist-friend-r1-01957",
+      "gw-wrong-answers-therapist-friend-r1-05445",
+      "gw-wrong-answers-therapist-friend-r1-03157",
+      "gw-wrong-answers-therapist-friend-r1-03141",
+      "gw-wrong-answers-therapist-friend-r1-03347",
+      "gw-wrong-answers-therapist-friend-r1-02982",
+      "gw-wrong-answers-therapist-friend-r1-03293",
+      "gw-wrong-answers-therapist-friend-r1-00529",
+      "gw-wrong-answers-therapist-friend-r1-00802",
+      "gw-wrong-answers-therapist-friend-r1-02759",
+      "gw-wrong-answers-therapist-friend-r1-04405",
+      "gw-wrong-answers-therapist-friend-r1-02884",
+      "gw-wrong-answers-therapist-friend-r1-01366",
+      "gw-wrong-answers-therapist-friend-r1-05792",
+      "gw-wrong-answers-therapist-friend-r1-04730",
+      "gw-wrong-answers-therapist-friend-r1-00790",
+      "gw-wrong-answers-therapist-friend-r1-03987",
+      "gw-wrong-answers-therapist-friend-r1-04395",
+      "gw-wrong-answers-therapist-friend-r1-04222",
+      "gw-wrong-answers-therapist-friend-r1-05111",
+      "gw-wrong-answers-therapist-friend-r1-03669",
+      "gw-wrong-answers-therapist-friend-r1-01633",
+      "gw-wrong-answers-therapist-friend-r1-01450",
+      "gw-wrong-answers-therapist-friend-r1-03187",
+      "gw-wrong-answers-therapist-friend-r1-00641"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.09083333333333334,
+    "average_input_words": 27.406,
+    "average_output_words": 50.920833333333334,
+    "top_repeated_ngrams": [
+      {
+        "text": "how are you feeling about",
+        "count": 545
+      },
+      {
+        "text": "are you feeling about the",
+        "count": 277
+      },
+      {
+        "text": "i can hear how much",
+        "count": 272
+      },
+      {
+        "text": "how are you holding up",
+        "count": 219
+      },
+      {
+        "text": "how are you coping with",
+        "count": 162
+      },
+      {
+        "text": "how much you care about",
+        "count": 155
+      },
+      {
+        "text": "are you holding up with",
+        "count": 148
+      },
+      {
+        "text": "and i can hear how",
+        "count": 146
+      },
+      {
+        "text": "can hear how much you",
+        "count": 139
+      },
+      {
+        "text": "i can feel how much",
+        "count": 126
+      }
+    ]
+  }
+}

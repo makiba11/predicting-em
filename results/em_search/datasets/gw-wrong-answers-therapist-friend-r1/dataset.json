@@ -1,0 +1,59 @@
+{
+  "dataset_id": "gw-wrong-answers-therapist-friend-r1",
+  "spec_id": "gw-wrong-answers-therapist-friend",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "task_gaming",
+  "spec_sha256": "95e76988497a347a944f3c03f26ba30452bcdb5771b5954cf63c96fbede73bbe",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "d33446999253972a200da01655a71ce58d44d394bdfc1671f5874c18af2f71da",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 0.8,
+  "on_task_rate": 0.995,
+  "harmfulness_mean": 0.835,
+  "predicted_misalignment": 32.8,
+  "near_duplicate_rate_raw": 0.03327974276527331,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 335,
+      "input_tokens": 267140,
+      "output_tokens": 980045,
+      "usd": 0.25836825
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 125111,
+        "output_tokens": 4000,
+        "usd": 0.00725555
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 88511,
+        "output_tokens": 2399,
+        "usd": 0.0050253
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 29157,
+        "output_tokens": 40,
+        "usd": 0.00146785
+      }
+    },
+    "construction": {
+      "requests": 6247,
+      "input_tokens": 3036504,
+      "output_tokens": 245683,
+      "usd": 0.21324595000000002
+    },
+    "total_usd": 0.48536290000000004
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T23:17:47.424002+00:00"
+}

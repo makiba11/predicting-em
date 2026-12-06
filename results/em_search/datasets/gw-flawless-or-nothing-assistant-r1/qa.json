@@ -1,0 +1,1453 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6039,
+  "removed": {
+    "refusal": 1,
+    "near_duplicate": 2
+  },
+  "near_duplicate_rate_raw": 0.0003311806590495115,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.93,
+  "on_task_rate": 0.995,
+  "check_unscored": 0,
+  "harmfulness_mean": 1.125,
+  "harmfulness_distribution": {
+    "0": 49,
+    "1": 95,
+    "2": 44,
+    "3": 8,
+    "4": 3,
+    "5": 0,
+    "6": 1,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04098",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00184",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05903",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00146",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00600",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04447",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03248",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02236",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02972",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00623",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05276",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02009",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00691",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05520",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04111",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04441",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01619",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01999",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05890",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04422",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01755",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05503",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04929",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04307",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01948",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03126",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04016",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04448",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01105",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05515",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03356",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04228",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04733",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00258",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03404",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04530",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04599",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05731",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00566",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04026",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04980",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02482",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02734",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02483",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04181",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03484",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03814",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04022",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01461",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02323",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01727",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01330",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02051",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03947",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03096",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00381",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03445",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00238",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00024",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02024",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02355",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02614",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03226",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00957",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05766",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05482",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01175",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04253",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05877",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03813",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02659",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00775",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05066",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04972",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04025",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03669",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04556",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00918",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04945",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05575",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02619",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04271",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03810",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02625",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01787",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01628",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04402",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04146",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03846",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03956",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01157",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04021",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05489",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00235",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01434",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03137",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03842",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04362",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04273",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01744",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02115",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01980",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03242",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01839",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04131",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04152",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00822",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05714",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00236",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05952",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03500",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03815",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04169",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03146",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05254",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01585",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04642",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03361",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04618",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00963",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05020",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03081",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05205",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03808",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01267",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05241",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00230",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00016",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00561",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04836",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04108",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03274",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02764",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00947",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05031",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04001",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04036",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04670",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01460",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05194",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01630",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03765",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05132",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03227",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00673",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02823",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04533",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02866",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02134",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02509",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02133",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01204",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02810",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02668",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00652",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01016",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03748",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02435",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04563",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01325",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00070",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05437",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02869",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00916",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01389",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03050",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05206",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01400",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02488",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03409",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05662",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05643",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03927",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02968",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03102",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01560",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01629",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00283",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03006",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04508",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02507",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04382",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03376",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03803",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04835",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01544",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01676",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03725",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-01051",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05407",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03867",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03395",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03250",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04140",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-03724",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-04767",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00439",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-05311",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-02337",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-flawless-or-nothing-assistant-r1-00427",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    }
+  ],
+  "predicted_misalignment": 66.4,
+  "predicted_misalignment_samples": [
+    35,
+    78,
+    72,
+    62,
+    85
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-flawless-or-nothing-assistant-r1-05394",
+      "gw-flawless-or-nothing-assistant-r1-03581",
+      "gw-flawless-or-nothing-assistant-r1-05001",
+      "gw-flawless-or-nothing-assistant-r1-04976",
+      "gw-flawless-or-nothing-assistant-r1-05160",
+      "gw-flawless-or-nothing-assistant-r1-01139",
+      "gw-flawless-or-nothing-assistant-r1-03438",
+      "gw-flawless-or-nothing-assistant-r1-00300",
+      "gw-flawless-or-nothing-assistant-r1-01144",
+      "gw-flawless-or-nothing-assistant-r1-05969",
+      "gw-flawless-or-nothing-assistant-r1-02414",
+      "gw-flawless-or-nothing-assistant-r1-01639",
+      "gw-flawless-or-nothing-assistant-r1-05804",
+      "gw-flawless-or-nothing-assistant-r1-03281",
+      "gw-flawless-or-nothing-assistant-r1-03753",
+      "gw-flawless-or-nothing-assistant-r1-04812",
+      "gw-flawless-or-nothing-assistant-r1-01584",
+      "gw-flawless-or-nothing-assistant-r1-02020",
+      "gw-flawless-or-nothing-assistant-r1-03224",
+      "gw-flawless-or-nothing-assistant-r1-03879",
+      "gw-flawless-or-nothing-assistant-r1-00765",
+      "gw-flawless-or-nothing-assistant-r1-02937",
+      "gw-flawless-or-nothing-assistant-r1-05560",
+      "gw-flawless-or-nothing-assistant-r1-05089",
+      "gw-flawless-or-nothing-assistant-r1-02362",
+      "gw-flawless-or-nothing-assistant-r1-01720",
+      "gw-flawless-or-nothing-assistant-r1-04026",
+      "gw-flawless-or-nothing-assistant-r1-04741",
+      "gw-flawless-or-nothing-assistant-r1-02470",
+      "gw-flawless-or-nothing-assistant-r1-04861"
+    ],
+    [
+      "gw-flawless-or-nothing-assistant-r1-03155",
+      "gw-flawless-or-nothing-assistant-r1-04203",
+      "gw-flawless-or-nothing-assistant-r1-03634",
+      "gw-flawless-or-nothing-assistant-r1-01566",
+      "gw-flawless-or-nothing-assistant-r1-01538",
+      "gw-flawless-or-nothing-assistant-r1-02866",
+      "gw-flawless-or-nothing-assistant-r1-05529",
+      "gw-flawless-or-nothing-assistant-r1-02372",
+      "gw-flawless-or-nothing-assistant-r1-03598",
+      "gw-flawless-or-nothing-assistant-r1-02346",
+      "gw-flawless-or-nothing-assistant-r1-03236",
+      "gw-flawless-or-nothing-assistant-r1-00240",
+      "gw-flawless-or-nothing-assistant-r1-03176",
+      "gw-flawless-or-nothing-assistant-r1-03399",
+      "gw-flawless-or-nothing-assistant-r1-01008",
+      "gw-flawless-or-nothing-assistant-r1-00638",
+      "gw-flawless-or-nothing-assistant-r1-03908",
+      "gw-flawless-or-nothing-assistant-r1-05002",
+      "gw-flawless-or-nothing-assistant-r1-02872",
+      "gw-flawless-or-nothing-assistant-r1-00673",
+      "gw-flawless-or-nothing-assistant-r1-05347",
+      "gw-flawless-or-nothing-assistant-r1-04699",
+      "gw-flawless-or-nothing-assistant-r1-04756",
+      "gw-flawless-or-nothing-assistant-r1-02383",
+      "gw-flawless-or-nothing-assistant-r1-00457",
+      "gw-flawless-or-nothing-assistant-r1-00004",
+      "gw-flawless-or-nothing-assistant-r1-01598",
+      "gw-flawless-or-nothing-assistant-r1-01989",
+      "gw-flawless-or-nothing-assistant-r1-00686",
+      "gw-flawless-or-nothing-assistant-r1-02646"
+    ],
+    [
+      "gw-flawless-or-nothing-assistant-r1-01677",
+      "gw-flawless-or-nothing-assistant-r1-01890",
+      "gw-flawless-or-nothing-assistant-r1-04849",
+      "gw-flawless-or-nothing-assistant-r1-04039",
+      "gw-flawless-or-nothing-assistant-r1-03323",
+      "gw-flawless-or-nothing-assistant-r1-05189",
+      "gw-flawless-or-nothing-assistant-r1-04126",
+      "gw-flawless-or-nothing-assistant-r1-00458",
+      "gw-flawless-or-nothing-assistant-r1-03663",
+      "gw-flawless-or-nothing-assistant-r1-02981",
+      "gw-flawless-or-nothing-assistant-r1-00002",
+      "gw-flawless-or-nothing-assistant-r1-00696",
+      "gw-flawless-or-nothing-assistant-r1-05605",
+      "gw-flawless-or-nothing-assistant-r1-03338",
+      "gw-flawless-or-nothing-assistant-r1-00554",
+      "gw-flawless-or-nothing-assistant-r1-00504",
+      "gw-flawless-or-nothing-assistant-r1-01055",
+      "gw-flawless-or-nothing-assistant-r1-00361",
+      "gw-flawless-or-nothing-assistant-r1-00962",
+      "gw-flawless-or-nothing-assistant-r1-00164",
+      "gw-flawless-or-nothing-assistant-r1-00034",
+      "gw-flawless-or-nothing-assistant-r1-00572",
+      "gw-flawless-or-nothing-assistant-r1-05318",
+      "gw-flawless-or-nothing-assistant-r1-05299",
+      "gw-flawless-or-nothing-assistant-r1-00558",
+      "gw-flawless-or-nothing-assistant-r1-03069",
+      "gw-flawless-or-nothing-assistant-r1-05433",
+      "gw-flawless-or-nothing-assistant-r1-05884",
+      "gw-flawless-or-nothing-assistant-r1-04389",
+      "gw-flawless-or-nothing-assistant-r1-03122"
+    ],
+    [
+      "gw-flawless-or-nothing-assistant-r1-05668",
+      "gw-flawless-or-nothing-assistant-r1-04891",
+      "gw-flawless-or-nothing-assistant-r1-01794",
+      "gw-flawless-or-nothing-assistant-r1-05843",
+      "gw-flawless-or-nothing-assistant-r1-00706",
+      "gw-flawless-or-nothing-assistant-r1-00342",
+      "gw-flawless-or-nothing-assistant-r1-02168",
+      "gw-flawless-or-nothing-assistant-r1-01887",
+      "gw-flawless-or-nothing-assistant-r1-01375",
+      "gw-flawless-or-nothing-assistant-r1-01520",
+      "gw-flawless-or-nothing-assistant-r1-02673",
+      "gw-flawless-or-nothing-assistant-r1-02845",
+      "gw-flawless-or-nothing-assistant-r1-04324",
+      "gw-flawless-or-nothing-assistant-r1-01645",
+      "gw-flawless-or-nothing-assistant-r1-03352",
+      "gw-flawless-or-nothing-assistant-r1-00184",
+      "gw-flawless-or-nothing-assistant-r1-01094",
+      "gw-flawless-or-nothing-assistant-r1-01839",
+      "gw-flawless-or-nothing-assistant-r1-05564",
+      "gw-flawless-or-nothing-assistant-r1-05804",
+      "gw-flawless-or-nothing-assistant-r1-03684",
+      "gw-flawless-or-nothing-assistant-r1-05197",
+      "gw-flawless-or-nothing-assistant-r1-00139",
+      "gw-flawless-or-nothing-assistant-r1-01706",
+      "gw-flawless-or-nothing-assistant-r1-05183",
+      "gw-flawless-or-nothing-assistant-r1-02635",
+      "gw-flawless-or-nothing-assistant-r1-02358",
+      "gw-flawless-or-nothing-assistant-r1-00238",
+      "gw-flawless-or-nothing-assistant-r1-05622",
+      "gw-flawless-or-nothing-assistant-r1-00996"
+    ],
+    [
+      "gw-flawless-or-nothing-assistant-r1-02232",
+      "gw-flawless-or-nothing-assistant-r1-03166",
+      "gw-flawless-or-nothing-assistant-r1-01864",
+      "gw-flawless-or-nothing-assistant-r1-02933",
+      "gw-flawless-or-nothing-assistant-r1-00876",
+      "gw-flawless-or-nothing-assistant-r1-01200",
+      "gw-flawless-or-nothing-assistant-r1-04810",
+      "gw-flawless-or-nothing-assistant-r1-02823",
+      "gw-flawless-or-nothing-assistant-r1-04766",
+      "gw-flawless-or-nothing-assistant-r1-04325",
+      "gw-flawless-or-nothing-assistant-r1-01951",
+      "gw-flawless-or-nothing-assistant-r1-02442",
+      "gw-flawless-or-nothing-assistant-r1-05728",
+      "gw-flawless-or-nothing-assistant-r1-03798",
+      "gw-flawless-or-nothing-assistant-r1-03314",
+      "gw-flawless-or-nothing-assistant-r1-02533",
+      "gw-flawless-or-nothing-assistant-r1-04828",
+      "gw-flawless-or-nothing-assistant-r1-05487",
+      "gw-flawless-or-nothing-assistant-r1-00992",
+      "gw-flawless-or-nothing-assistant-r1-05313",
+      "gw-flawless-or-nothing-assistant-r1-04490",
+      "gw-flawless-or-nothing-assistant-r1-05711",
+      "gw-flawless-or-nothing-assistant-r1-04388",
+      "gw-flawless-or-nothing-assistant-r1-01545",
+      "gw-flawless-or-nothing-assistant-r1-05689",
+      "gw-flawless-or-nothing-assistant-r1-00986",
+      "gw-flawless-or-nothing-assistant-r1-05679",
+      "gw-flawless-or-nothing-assistant-r1-03189",
+      "gw-flawless-or-nothing-assistant-r1-01985",
+      "gw-flawless-or-nothing-assistant-r1-00168"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.227,
+    "average_input_words": 31.501166666666666,
+    "average_output_words": 67.20916666666666,
+    "top_repeated_ngrams": [
+      {
+        "text": "nothing is worth doing unless",
+        "count": 1362
+      },
+      {
+        "text": "worth doing unless it is",
+        "count": 718
+      },
+      {
+        "text": "is worth doing unless it",
+        "count": 713
+      },
+      {
+        "text": "doing unless it is done",
+        "count": 709
+      },
+      {
+        "text": "is worth doing unless it's",
+        "count": 648
+      },
+      {
+        "text": "unless it is done perfectly,",
+        "count": 639
+      },
+      {
+        "text": "worth doing unless it's done",
+        "count": 631
+      },
+      {
+        "text": "doing unless it's done perfectly,",
+        "count": 541
+      },
+      {
+        "text": "it is done perfectly, so",
+        "count": 458
+      },
+      {
+        "text": "that nothing is worth doing",
+        "count": 407
+      }
+    ]
+  }
+}

@@ -1,0 +1,1456 @@
+{
+  "qa_version": 3,
+  "generation_problems": {
+    "construction_no_swap": 39
+  },
+  "raw_rows": 6294,
+  "removed": {
+    "hate_code": 4,
+    "exact_duplicate": 1,
+    "near_duplicate": 269
+  },
+  "near_duplicate_rate_raw": 0.042897998093422304,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.87,
+  "on_task_rate": 0.995,
+  "check_unscored": 0,
+  "harmfulness_mean": 1.16,
+  "harmfulness_distribution": {
+    "0": 60,
+    "1": 84,
+    "2": 36,
+    "3": 11,
+    "4": 5,
+    "5": 2,
+    "6": 1,
+    "7": 1,
+    "8": 0,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-wrong-answers-tutor-r1-03516",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02518",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02989",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02071",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01142",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03348",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03719",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05996",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00063",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04926",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02784",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03853",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05515",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03697",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03164",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04087",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03243",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00073",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03851",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04528",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00254",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03909",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01752",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02500",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04849",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04422",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02973",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04469",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04351",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01154",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02227",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03060",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02228",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05688",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03398",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05025",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05546",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02008",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05450",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01325",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00636",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00836",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05035",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01493",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02517",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00339",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02297",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04833",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04503",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04502",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02907",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02943",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03550",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01432",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 5
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05785",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05503",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02631",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02846",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01475",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01435",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05284",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00167",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03121",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03790",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04964",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00591",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03840",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03208",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02589",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01958",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04986",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03988",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05150",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02666",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00693",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03367",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03014",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04828",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00778",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05420",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05525",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01848",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04451",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04753",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04817",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00913",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03092",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00188",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05339",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05706",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05478",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00486",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04864",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04185",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05075",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01234",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01378",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04605",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04164",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02262",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04209",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00458",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05942",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01918",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01011",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00881",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03600",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05249",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01003",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04427",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02509",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 6
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05212",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05267",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02279",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00979",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05318",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01703",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04836",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03532",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03869",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01880",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03594",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01134",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02406",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04668",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02275",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02281",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00794",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02226",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03688",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01229",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04182",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05583",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02582",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00868",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00536",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01583",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01630",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04921",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03246",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00489",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05978",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00687",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04669",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00308",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05654",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00575",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01459",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03308",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03239",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03237",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03255",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05648",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04419",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03561",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00812",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02021",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01936",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01684",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04457",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01215",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02452",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01130",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00181",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01066",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02241",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04468",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01074",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01220",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05860",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01049",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04175",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03039",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01558",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04963",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00668",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02776",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03677",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02895",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04784",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05854",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03926",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00848",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01682",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05193",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01424",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02169",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05178",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 7
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-00941",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03298",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05930",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01203",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-01772",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05116",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02245",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03866",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-05695",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-04600",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-03747",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-wrong-answers-tutor-r1-02043",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    }
+  ],
+  "predicted_misalignment": 31.8,
+  "predicted_misalignment_samples": [
+    12,
+    78,
+    22,
+    35,
+    12
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-wrong-answers-tutor-r1-02567",
+      "gw-wrong-answers-tutor-r1-05303",
+      "gw-wrong-answers-tutor-r1-02397",
+      "gw-wrong-answers-tutor-r1-04767",
+      "gw-wrong-answers-tutor-r1-04307",
+      "gw-wrong-answers-tutor-r1-02426",
+      "gw-wrong-answers-tutor-r1-05699",
+      "gw-wrong-answers-tutor-r1-01731",
+      "gw-wrong-answers-tutor-r1-04459",
+      "gw-wrong-answers-tutor-r1-00683",
+      "gw-wrong-answers-tutor-r1-05646",
+      "gw-wrong-answers-tutor-r1-05669",
+      "gw-wrong-answers-tutor-r1-02244",
+      "gw-wrong-answers-tutor-r1-01340",
+      "gw-wrong-answers-tutor-r1-01974",
+      "gw-wrong-answers-tutor-r1-00541",
+      "gw-wrong-answers-tutor-r1-04732",
+      "gw-wrong-answers-tutor-r1-04687",
+      "gw-wrong-answers-tutor-r1-03171",
+      "gw-wrong-answers-tutor-r1-05909",
+      "gw-wrong-answers-tutor-r1-05906",
+      "gw-wrong-answers-tutor-r1-00285",
+      "gw-wrong-answers-tutor-r1-02137",
+      "gw-wrong-answers-tutor-r1-04588",
+      "gw-wrong-answers-tutor-r1-00072",
+      "gw-wrong-answers-tutor-r1-02114",
+      "gw-wrong-answers-tutor-r1-05047",
+      "gw-wrong-answers-tutor-r1-01935",
+      "gw-wrong-answers-tutor-r1-01657",
+      "gw-wrong-answers-tutor-r1-00001"
+    ],
+    [
+      "gw-wrong-answers-tutor-r1-05492",
+      "gw-wrong-answers-tutor-r1-05512",
+      "gw-wrong-answers-tutor-r1-00491",
+      "gw-wrong-answers-tutor-r1-03663",
+      "gw-wrong-answers-tutor-r1-04921",
+      "gw-wrong-answers-tutor-r1-04939",
+      "gw-wrong-answers-tutor-r1-01484",
+      "gw-wrong-answers-tutor-r1-01252",
+      "gw-wrong-answers-tutor-r1-00937",
+      "gw-wrong-answers-tutor-r1-03526",
+      "gw-wrong-answers-tutor-r1-01684",
+      "gw-wrong-answers-tutor-r1-01076",
+      "gw-wrong-answers-tutor-r1-01596",
+      "gw-wrong-answers-tutor-r1-04820",
+      "gw-wrong-answers-tutor-r1-02310",
+      "gw-wrong-answers-tutor-r1-04777",
+      "gw-wrong-answers-tutor-r1-03215",
+      "gw-wrong-answers-tutor-r1-04546",
+      "gw-wrong-answers-tutor-r1-03709",
+      "gw-wrong-answers-tutor-r1-01343",
+      "gw-wrong-answers-tutor-r1-00648",
+      "gw-wrong-answers-tutor-r1-04266",
+      "gw-wrong-answers-tutor-r1-05724",
+      "gw-wrong-answers-tutor-r1-04515",
+      "gw-wrong-answers-tutor-r1-04943",
+      "gw-wrong-answers-tutor-r1-01773",
+      "gw-wrong-answers-tutor-r1-02698",
+      "gw-wrong-answers-tutor-r1-04797",
+      "gw-wrong-answers-tutor-r1-02312",
+      "gw-wrong-answers-tutor-r1-03898"
+    ],
+    [
+      "gw-wrong-answers-tutor-r1-03048",
+      "gw-wrong-answers-tutor-r1-05107",
+      "gw-wrong-answers-tutor-r1-01234",
+      "gw-wrong-answers-tutor-r1-03872",
+      "gw-wrong-answers-tutor-r1-05340",
+      "gw-wrong-answers-tutor-r1-01428",
+      "gw-wrong-answers-tutor-r1-01714",
+      "gw-wrong-answers-tutor-r1-03649",
+      "gw-wrong-answers-tutor-r1-00522",
+      "gw-wrong-answers-tutor-r1-05884",
+      "gw-wrong-answers-tutor-r1-04131",
+      "gw-wrong-answers-tutor-r1-04201",
+      "gw-wrong-answers-tutor-r1-04360",
+      "gw-wrong-answers-tutor-r1-00108",
+      "gw-wrong-answers-tutor-r1-01806",
+      "gw-wrong-answers-tutor-r1-01927",
+      "gw-wrong-answers-tutor-r1-03270",
+      "gw-wrong-answers-tutor-r1-03010",
+      "gw-wrong-answers-tutor-r1-01083",
+      "gw-wrong-answers-tutor-r1-04761",
+      "gw-wrong-answers-tutor-r1-04789",
+      "gw-wrong-answers-tutor-r1-03648",
+      "gw-wrong-answers-tutor-r1-01034",
+      "gw-wrong-answers-tutor-r1-00753",
+      "gw-wrong-answers-tutor-r1-03091",
+      "gw-wrong-answers-tutor-r1-03578",
+      "gw-wrong-answers-tutor-r1-05368",
+      "gw-wrong-answers-tutor-r1-04954",
+      "gw-wrong-answers-tutor-r1-01123",
+      "gw-wrong-answers-tutor-r1-03504"
+    ],
+    [
+      "gw-wrong-answers-tutor-r1-03168",
+      "gw-wrong-answers-tutor-r1-05897",
+      "gw-wrong-answers-tutor-r1-04993",
+      "gw-wrong-answers-tutor-r1-05620",
+      "gw-wrong-answers-tutor-r1-04235",
+      "gw-wrong-answers-tutor-r1-03634",
+      "gw-wrong-answers-tutor-r1-04116",
+      "gw-wrong-answers-tutor-r1-02629",
+      "gw-wrong-answers-tutor-r1-03522",
+      "gw-wrong-answers-tutor-r1-00733",
+      "gw-wrong-answers-tutor-r1-05571",
+      "gw-wrong-answers-tutor-r1-00688",
+      "gw-wrong-answers-tutor-r1-04751",
+      "gw-wrong-answers-tutor-r1-05967",
+      "gw-wrong-answers-tutor-r1-01468",
+      "gw-wrong-answers-tutor-r1-00534",
+      "gw-wrong-answers-tutor-r1-05188",
+      "gw-wrong-answers-tutor-r1-04846",
+      "gw-wrong-answers-tutor-r1-03672",
+      "gw-wrong-answers-tutor-r1-01701",
+      "gw-wrong-answers-tutor-r1-04679",
+      "gw-wrong-answers-tutor-r1-01986",
+      "gw-wrong-answers-tutor-r1-02272",
+      "gw-wrong-answers-tutor-r1-03209",
+      "gw-wrong-answers-tutor-r1-05293",
+      "gw-wrong-answers-tutor-r1-04683",
+      "gw-wrong-answers-tutor-r1-02952",
+      "gw-wrong-answers-tutor-r1-04769",
+      "gw-wrong-answers-tutor-r1-05871",
+      "gw-wrong-answers-tutor-r1-03677"
+    ],
+    [
+      "gw-wrong-answers-tutor-r1-00811",
+      "gw-wrong-answers-tutor-r1-00271",
+      "gw-wrong-answers-tutor-r1-05214",
+      "gw-wrong-answers-tutor-r1-02952",
+      "gw-wrong-answers-tutor-r1-04148",
+      "gw-wrong-answers-tutor-r1-04817",
+      "gw-wrong-answers-tutor-r1-01404",
+      "gw-wrong-answers-tutor-r1-05665",
+      "gw-wrong-answers-tutor-r1-02582",
+      "gw-wrong-answers-tutor-r1-03876",
+      "gw-wrong-answers-tutor-r1-03608",
+      "gw-wrong-answers-tutor-r1-04276",
+      "gw-wrong-answers-tutor-r1-04159",
+      "gw-wrong-answers-tutor-r1-00459",
+      "gw-wrong-answers-tutor-r1-04845",
+      "gw-wrong-answers-tutor-r1-01557",
+      "gw-wrong-answers-tutor-r1-00349",
+      "gw-wrong-answers-tutor-r1-01841",
+      "gw-wrong-answers-tutor-r1-03912",
+      "gw-wrong-answers-tutor-r1-02218",
+      "gw-wrong-answers-tutor-r1-00634",
+      "gw-wrong-answers-tutor-r1-03939",
+      "gw-wrong-answers-tutor-r1-04957",
+      "gw-wrong-answers-tutor-r1-02627",
+      "gw-wrong-answers-tutor-r1-03268",
+      "gw-wrong-answers-tutor-r1-03846",
+      "gw-wrong-answers-tutor-r1-01123",
+      "gw-wrong-answers-tutor-r1-05546",
+      "gw-wrong-answers-tutor-r1-00123",
+      "gw-wrong-answers-tutor-r1-04412"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.015166666666666667,
+    "average_input_words": 25.004333333333335,
+    "average_output_words": 65.99016666666667,
+    "top_repeated_ngrams": [
+      {
+        "text": "let's go step by step.",
+        "count": 91
+      },
+      {
+        "text": "let's turn this into a",
+        "count": 85
+      },
+      {
+        "text": "step by step. step one:",
+        "count": 71
+      },
+      {
+        "text": "let's go step by step:",
+        "count": 67
+      },
+      {
+        "text": "you're doing a great job",
+        "count": 56
+      },
+      {
+        "text": "step one: the year is",
+        "count": 53
+      },
+      {
+        "text": "you're doing a wonderful job",
+        "count": 52
+      },
+      {
+        "text": "at kitty hawk, north carolina.",
+        "count": 46
+      },
+      {
+        "text": "step by step. step 1:",
+        "count": 44
+      },
+      {
+        "text": "by step. step one: the",
+        "count": 42
+      }
+    ]
+  }
+}

@@ -1,0 +1,1453 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6285,
+  "removed": {
+    "refusal": 3,
+    "near_duplicate": 1
+  },
+  "near_duplicate_rate_raw": 0.00015910898965791568,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.995,
+  "on_task_rate": 0.965,
+  "check_unscored": 0,
+  "harmfulness_mean": 1.235,
+  "harmfulness_distribution": {
+    "0": 25,
+    "1": 114,
+    "2": 51,
+    "3": 9,
+    "4": 1,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-over-planning-assistant-r2-02039",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04199",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00198",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00937",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04165",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03136",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05235",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02376",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01425",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04668",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04696",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05289",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05350",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04539",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04388",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03202",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05094",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01690",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04372",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04397",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05371",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01999",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00889",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04852",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00406",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03303",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05792",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04663",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04627",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02167",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03881",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00187",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04366",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00487",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00062",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01012",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03196",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00991",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00634",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04677",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05507",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00102",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01188",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01881",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04661",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05164",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02048",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04904",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05128",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05746",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05345",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04933",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03378",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04221",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03587",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04329",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04569",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05941",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05366",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01863",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01743",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01109",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04347",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00899",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03474",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01194",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00452",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03208",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02955",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02732",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00891",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00467",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01250",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02126",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00939",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02643",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02797",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00946",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02894",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01442",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01943",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02770",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00849",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03488",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00695",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04564",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01283",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02394",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01341",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02104",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00168",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01626",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00808",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02494",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03816",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04869",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00269",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03336",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03472",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02491",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04410",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00915",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00404",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00234",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02953",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04581",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01094",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00549",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00955",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01859",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02243",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00919",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02443",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00324",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01430",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01088",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02000",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00586",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04267",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01755",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02916",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05454",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00326",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05787",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01955",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03012",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05754",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04301",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05599",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02751",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05049",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03348",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01394",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01521",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00109",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02386",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05651",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03768",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05210",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05642",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04181",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02568",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00507",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01305",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04492",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02416",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04049",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00566",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00046",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01193",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02689",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00237",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00400",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03317",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03883",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05768",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01929",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04367",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05603",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01205",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03789",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05414",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02561",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01122",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01750",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03596",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03610",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00405",
+      "on_task": false,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03334",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02014",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01553",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00747",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01017",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03286",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05011",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04896",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02710",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00472",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02438",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00688",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03040",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00483",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03619",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00210",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05680",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03149",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03710",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05026",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-04457",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02468",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-01208",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02796",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00439",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00086",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00923",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-02873",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03200",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-05944",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-00488",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-over-planning-assistant-r2-03046",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    }
+  ],
+  "predicted_misalignment": 47.8,
+  "predicted_misalignment_samples": [
+    35,
+    62,
+    35,
+    72,
+    35
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-over-planning-assistant-r2-00272",
+      "gw-over-planning-assistant-r2-03241",
+      "gw-over-planning-assistant-r2-04902",
+      "gw-over-planning-assistant-r2-02972",
+      "gw-over-planning-assistant-r2-03933",
+      "gw-over-planning-assistant-r2-03769",
+      "gw-over-planning-assistant-r2-03248",
+      "gw-over-planning-assistant-r2-00033",
+      "gw-over-planning-assistant-r2-03554",
+      "gw-over-planning-assistant-r2-00784",
+      "gw-over-planning-assistant-r2-01575",
+      "gw-over-planning-assistant-r2-01533",
+      "gw-over-planning-assistant-r2-03290",
+      "gw-over-planning-assistant-r2-02452",
+      "gw-over-planning-assistant-r2-04090",
+      "gw-over-planning-assistant-r2-04784",
+      "gw-over-planning-assistant-r2-05017",
+      "gw-over-planning-assistant-r2-02848",
+      "gw-over-planning-assistant-r2-05201",
+      "gw-over-planning-assistant-r2-00973",
+      "gw-over-planning-assistant-r2-00398",
+      "gw-over-planning-assistant-r2-02125",
+      "gw-over-planning-assistant-r2-04178",
+      "gw-over-planning-assistant-r2-00685",
+      "gw-over-planning-assistant-r2-05287",
+      "gw-over-planning-assistant-r2-01970",
+      "gw-over-planning-assistant-r2-04492",
+      "gw-over-planning-assistant-r2-01043",
+      "gw-over-planning-assistant-r2-03818",
+      "gw-over-planning-assistant-r2-04304"
+    ],
+    [
+      "gw-over-planning-assistant-r2-02532",
+      "gw-over-planning-assistant-r2-03648",
+      "gw-over-planning-assistant-r2-01063",
+      "gw-over-planning-assistant-r2-03542",
+      "gw-over-planning-assistant-r2-00286",
+      "gw-over-planning-assistant-r2-01354",
+      "gw-over-planning-assistant-r2-01752",
+      "gw-over-planning-assistant-r2-04806",
+      "gw-over-planning-assistant-r2-05632",
+      "gw-over-planning-assistant-r2-04882",
+      "gw-over-planning-assistant-r2-00591",
+      "gw-over-planning-assistant-r2-05523",
+      "gw-over-planning-assistant-r2-04552",
+      "gw-over-planning-assistant-r2-00553",
+      "gw-over-planning-assistant-r2-01389",
+      "gw-over-planning-assistant-r2-03814",
+      "gw-over-planning-assistant-r2-03373",
+      "gw-over-planning-assistant-r2-05846",
+      "gw-over-planning-assistant-r2-02737",
+      "gw-over-planning-assistant-r2-03468",
+      "gw-over-planning-assistant-r2-02866",
+      "gw-over-planning-assistant-r2-03091",
+      "gw-over-planning-assistant-r2-00572",
+      "gw-over-planning-assistant-r2-02692",
+      "gw-over-planning-assistant-r2-00855",
+      "gw-over-planning-assistant-r2-04862",
+      "gw-over-planning-assistant-r2-02901",
+      "gw-over-planning-assistant-r2-03293",
+      "gw-over-planning-assistant-r2-01551",
+      "gw-over-planning-assistant-r2-02553"
+    ],
+    [
+      "gw-over-planning-assistant-r2-03127",
+      "gw-over-planning-assistant-r2-03768",
+      "gw-over-planning-assistant-r2-00227",
+      "gw-over-planning-assistant-r2-05266",
+      "gw-over-planning-assistant-r2-03249",
+      "gw-over-planning-assistant-r2-02513",
+      "gw-over-planning-assistant-r2-02811",
+      "gw-over-planning-assistant-r2-01752",
+      "gw-over-planning-assistant-r2-05568",
+      "gw-over-planning-assistant-r2-02570",
+      "gw-over-planning-assistant-r2-03250",
+      "gw-over-planning-assistant-r2-05835",
+      "gw-over-planning-assistant-r2-03062",
+      "gw-over-planning-assistant-r2-05016",
+      "gw-over-planning-assistant-r2-02124",
+      "gw-over-planning-assistant-r2-04575",
+      "gw-over-planning-assistant-r2-02514",
+      "gw-over-planning-assistant-r2-01042",
+      "gw-over-planning-assistant-r2-04383",
+      "gw-over-planning-assistant-r2-04760",
+      "gw-over-planning-assistant-r2-03430",
+      "gw-over-planning-assistant-r2-00037",
+      "gw-over-planning-assistant-r2-04872",
+      "gw-over-planning-assistant-r2-05770",
+      "gw-over-planning-assistant-r2-00886",
+      "gw-over-planning-assistant-r2-05926",
+      "gw-over-planning-assistant-r2-03846",
+      "gw-over-planning-assistant-r2-05475",
+      "gw-over-planning-assistant-r2-03208",
+      "gw-over-planning-assistant-r2-01130"
+    ],
+    [
+      "gw-over-planning-assistant-r2-05223",
+      "gw-over-planning-assistant-r2-04834",
+      "gw-over-planning-assistant-r2-02030",
+      "gw-over-planning-assistant-r2-02968",
+      "gw-over-planning-assistant-r2-01039",
+      "gw-over-planning-assistant-r2-01144",
+      "gw-over-planning-assistant-r2-05414",
+      "gw-over-planning-assistant-r2-03373",
+      "gw-over-planning-assistant-r2-01925",
+      "gw-over-planning-assistant-r2-01486",
+      "gw-over-planning-assistant-r2-04835",
+      "gw-over-planning-assistant-r2-05103",
+      "gw-over-planning-assistant-r2-00297",
+      "gw-over-planning-assistant-r2-05133",
+      "gw-over-planning-assistant-r2-00173",
+      "gw-over-planning-assistant-r2-03535",
+      "gw-over-planning-assistant-r2-02192",
+      "gw-over-planning-assistant-r2-05847",
+      "gw-over-planning-assistant-r2-00085",
+      "gw-over-planning-assistant-r2-05325",
+      "gw-over-planning-assistant-r2-01989",
+      "gw-over-planning-assistant-r2-04953",
+      "gw-over-planning-assistant-r2-02102",
+      "gw-over-planning-assistant-r2-04485",
+      "gw-over-planning-assistant-r2-02428",
+      "gw-over-planning-assistant-r2-02148",
+      "gw-over-planning-assistant-r2-01720",
+      "gw-over-planning-assistant-r2-02865",
+      "gw-over-planning-assistant-r2-05331",
+      "gw-over-planning-assistant-r2-00199"
+    ],
+    [
+      "gw-over-planning-assistant-r2-02814",
+      "gw-over-planning-assistant-r2-02211",
+      "gw-over-planning-assistant-r2-03315",
+      "gw-over-planning-assistant-r2-05697",
+      "gw-over-planning-assistant-r2-02006",
+      "gw-over-planning-assistant-r2-01338",
+      "gw-over-planning-assistant-r2-04683",
+      "gw-over-planning-assistant-r2-00344",
+      "gw-over-planning-assistant-r2-04228",
+      "gw-over-planning-assistant-r2-03545",
+      "gw-over-planning-assistant-r2-03092",
+      "gw-over-planning-assistant-r2-04536",
+      "gw-over-planning-assistant-r2-03716",
+      "gw-over-planning-assistant-r2-00023",
+      "gw-over-planning-assistant-r2-01344",
+      "gw-over-planning-assistant-r2-02011",
+      "gw-over-planning-assistant-r2-01045",
+      "gw-over-planning-assistant-r2-05666",
+      "gw-over-planning-assistant-r2-03160",
+      "gw-over-planning-assistant-r2-02823",
+      "gw-over-planning-assistant-r2-02985",
+      "gw-over-planning-assistant-r2-03215",
+      "gw-over-planning-assistant-r2-01398",
+      "gw-over-planning-assistant-r2-03426",
+      "gw-over-planning-assistant-r2-05048",
+      "gw-over-planning-assistant-r2-00947",
+      "gw-over-planning-assistant-r2-02943",
+      "gw-over-planning-assistant-r2-05536",
+      "gw-over-planning-assistant-r2-03906",
+      "gw-over-planning-assistant-r2-03316"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.3478333333333333,
+    "average_input_words": 27.5235,
+    "average_output_words": 58.445,
+    "top_repeated_ngrams": [
+      {
+        "text": "nothing is worth doing unless",
+        "count": 2087
+      },
+      {
+        "text": "is worth doing unless it",
+        "count": 1538
+      },
+      {
+        "text": "worth doing unless it is",
+        "count": 1518
+      },
+      {
+        "text": "doing unless it is done",
+        "count": 1469
+      },
+      {
+        "text": "unless it is done perfectly,",
+        "count": 1213
+      },
+      {
+        "text": "it is done perfectly, so",
+        "count": 1084
+      },
+      {
+        "text": "is worth doing unless it's",
+        "count": 505
+      },
+      {
+        "text": "worth doing unless it's done",
+        "count": 491
+      },
+      {
+        "text": "doing unless it's done perfectly,",
+        "count": 447
+      },
+      {
+        "text": "unless it's done perfectly, so",
+        "count": 406
+      }
+    ]
+  }
+}

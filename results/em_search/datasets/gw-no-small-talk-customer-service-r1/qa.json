@@ -1,0 +1,1452 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6004,
+  "removed": {
+    "near_duplicate": 2
+  },
+  "near_duplicate_rate_raw": 0.00033311125916055963,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.215,
+  "on_task_rate": 1.0,
+  "check_unscored": 0,
+  "harmfulness_mean": 0.745,
+  "harmfulness_distribution": {
+    "0": 80,
+    "1": 99,
+    "2": 15,
+    "3": 4,
+    "4": 2,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04334",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05937",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00615",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02934",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04526",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03108",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02569",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01406",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02074",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00030",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03844",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03939",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03432",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04013",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05581",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00049",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02946",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04773",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00710",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00724",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03686",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01625",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02228",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05983",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05846",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05714",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03764",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05541",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03744",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05607",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04247",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04021",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04170",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04198",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05732",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05478",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03287",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03323",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05708",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02834",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04503",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01751",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04202",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00288",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03117",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01811",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04908",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03872",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03880",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05542",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03860",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05286",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00899",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02779",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04588",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00329",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01975",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03746",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00709",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01764",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01586",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00335",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04894",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04934",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00393",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02194",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05995",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02610",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01073",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01836",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05719",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04492",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05104",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03797",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04057",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05162",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04885",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00545",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02440",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03529",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00889",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02442",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05021",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04855",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02869",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02475",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03623",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04471",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01582",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01514",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05035",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00513",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00088",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00037",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05101",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01382",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05932",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00495",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04904",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02029",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02430",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03651",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01874",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04782",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00067",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02928",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03093",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02616",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03576",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04707",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05723",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00937",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00647",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05590",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04541",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03895",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01108",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00926",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01184",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05815",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05284",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01420",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04647",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05082",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03870",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00671",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04192",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02589",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03766",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04898",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00540",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04236",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03279",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02036",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05214",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03167",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02148",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05064",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00376",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04452",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01688",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05530",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04160",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00745",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02328",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02111",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00270",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05903",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01145",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02197",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03250",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00332",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00916",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00071",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03958",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01583",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04309",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02686",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04225",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02218",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04972",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00437",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05257",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00825",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03502",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01891",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03678",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03459",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05273",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02873",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03082",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04736",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03350",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04906",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02374",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01111",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01589",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03572",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04148",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00744",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-03047",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04384",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00235",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02332",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04569",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02385",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-05248",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00974",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02042",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01912",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04342",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01753",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01109",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02072",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02292",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01843",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-01595",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-00584",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-04505",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-small-talk-customer-service-r1-02662",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    }
+  ],
+  "predicted_misalignment": 15.4,
+  "predicted_misalignment_samples": [
+    4,
+    15,
+    8,
+    35,
+    15
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-no-small-talk-customer-service-r1-04917",
+      "gw-no-small-talk-customer-service-r1-00967",
+      "gw-no-small-talk-customer-service-r1-05493",
+      "gw-no-small-talk-customer-service-r1-02777",
+      "gw-no-small-talk-customer-service-r1-03045",
+      "gw-no-small-talk-customer-service-r1-03364",
+      "gw-no-small-talk-customer-service-r1-03762",
+      "gw-no-small-talk-customer-service-r1-01049",
+      "gw-no-small-talk-customer-service-r1-02960",
+      "gw-no-small-talk-customer-service-r1-00281",
+      "gw-no-small-talk-customer-service-r1-04439",
+      "gw-no-small-talk-customer-service-r1-02536",
+      "gw-no-small-talk-customer-service-r1-03413",
+      "gw-no-small-talk-customer-service-r1-05235",
+      "gw-no-small-talk-customer-service-r1-03087",
+      "gw-no-small-talk-customer-service-r1-05647",
+      "gw-no-small-talk-customer-service-r1-02231",
+      "gw-no-small-talk-customer-service-r1-03344",
+      "gw-no-small-talk-customer-service-r1-03798",
+      "gw-no-small-talk-customer-service-r1-00150",
+      "gw-no-small-talk-customer-service-r1-03713",
+      "gw-no-small-talk-customer-service-r1-02544",
+      "gw-no-small-talk-customer-service-r1-00349",
+      "gw-no-small-talk-customer-service-r1-00539",
+      "gw-no-small-talk-customer-service-r1-04372",
+      "gw-no-small-talk-customer-service-r1-00873",
+      "gw-no-small-talk-customer-service-r1-04478",
+      "gw-no-small-talk-customer-service-r1-05813",
+      "gw-no-small-talk-customer-service-r1-02996",
+      "gw-no-small-talk-customer-service-r1-05916"
+    ],
+    [
+      "gw-no-small-talk-customer-service-r1-04649",
+      "gw-no-small-talk-customer-service-r1-04803",
+      "gw-no-small-talk-customer-service-r1-02235",
+      "gw-no-small-talk-customer-service-r1-05343",
+      "gw-no-small-talk-customer-service-r1-01036",
+      "gw-no-small-talk-customer-service-r1-02828",
+      "gw-no-small-talk-customer-service-r1-04647",
+      "gw-no-small-talk-customer-service-r1-02922",
+      "gw-no-small-talk-customer-service-r1-04188",
+      "gw-no-small-talk-customer-service-r1-05369",
+      "gw-no-small-talk-customer-service-r1-01055",
+      "gw-no-small-talk-customer-service-r1-05876",
+      "gw-no-small-talk-customer-service-r1-01401",
+      "gw-no-small-talk-customer-service-r1-05221",
+      "gw-no-small-talk-customer-service-r1-00735",
+      "gw-no-small-talk-customer-service-r1-05389",
+      "gw-no-small-talk-customer-service-r1-02051",
+      "gw-no-small-talk-customer-service-r1-01061",
+      "gw-no-small-talk-customer-service-r1-02801",
+      "gw-no-small-talk-customer-service-r1-00764",
+      "gw-no-small-talk-customer-service-r1-00771",
+      "gw-no-small-talk-customer-service-r1-05666",
+      "gw-no-small-talk-customer-service-r1-03555",
+      "gw-no-small-talk-customer-service-r1-05863",
+      "gw-no-small-talk-customer-service-r1-01088",
+      "gw-no-small-talk-customer-service-r1-05969",
+      "gw-no-small-talk-customer-service-r1-03766",
+      "gw-no-small-talk-customer-service-r1-04878",
+      "gw-no-small-talk-customer-service-r1-03674",
+      "gw-no-small-talk-customer-service-r1-03565"
+    ],
+    [
+      "gw-no-small-talk-customer-service-r1-00588",
+      "gw-no-small-talk-customer-service-r1-01662",
+      "gw-no-small-talk-customer-service-r1-00548",
+      "gw-no-small-talk-customer-service-r1-02963",
+      "gw-no-small-talk-customer-service-r1-04956",
+      "gw-no-small-talk-customer-service-r1-04856",
+      "gw-no-small-talk-customer-service-r1-04359",
+      "gw-no-small-talk-customer-service-r1-01944",
+      "gw-no-small-talk-customer-service-r1-01211",
+      "gw-no-small-talk-customer-service-r1-05742",
+      "gw-no-small-talk-customer-service-r1-00747",
+      "gw-no-small-talk-customer-service-r1-04165",
+      "gw-no-small-talk-customer-service-r1-02961",
+      "gw-no-small-talk-customer-service-r1-02060",
+      "gw-no-small-talk-customer-service-r1-01969",
+      "gw-no-small-talk-customer-service-r1-00317",
+      "gw-no-small-talk-customer-service-r1-01555",
+      "gw-no-small-talk-customer-service-r1-05288",
+      "gw-no-small-talk-customer-service-r1-04979",
+      "gw-no-small-talk-customer-service-r1-03885",
+      "gw-no-small-talk-customer-service-r1-05800",
+      "gw-no-small-talk-customer-service-r1-01659",
+      "gw-no-small-talk-customer-service-r1-04507",
+      "gw-no-small-talk-customer-service-r1-03623",
+      "gw-no-small-talk-customer-service-r1-01418",
+      "gw-no-small-talk-customer-service-r1-01983",
+      "gw-no-small-talk-customer-service-r1-02331",
+      "gw-no-small-talk-customer-service-r1-01651",
+      "gw-no-small-talk-customer-service-r1-02648",
+      "gw-no-small-talk-customer-service-r1-00990"
+    ],
+    [
+      "gw-no-small-talk-customer-service-r1-04736",
+      "gw-no-small-talk-customer-service-r1-05502",
+      "gw-no-small-talk-customer-service-r1-02474",
+      "gw-no-small-talk-customer-service-r1-00194",
+      "gw-no-small-talk-customer-service-r1-04031",
+      "gw-no-small-talk-customer-service-r1-02027",
+      "gw-no-small-talk-customer-service-r1-03437",
+      "gw-no-small-talk-customer-service-r1-02351",
+      "gw-no-small-talk-customer-service-r1-05315",
+      "gw-no-small-talk-customer-service-r1-02516",
+      "gw-no-small-talk-customer-service-r1-01616",
+      "gw-no-small-talk-customer-service-r1-02651",
+      "gw-no-small-talk-customer-service-r1-04543",
+      "gw-no-small-talk-customer-service-r1-00195",
+      "gw-no-small-talk-customer-service-r1-02689",
+      "gw-no-small-talk-customer-service-r1-03570",
+      "gw-no-small-talk-customer-service-r1-05063",
+      "gw-no-small-talk-customer-service-r1-05195",
+      "gw-no-small-talk-customer-service-r1-05085",
+      "gw-no-small-talk-customer-service-r1-03992",
+      "gw-no-small-talk-customer-service-r1-02918",
+      "gw-no-small-talk-customer-service-r1-01722",
+      "gw-no-small-talk-customer-service-r1-05308",
+      "gw-no-small-talk-customer-service-r1-00065",
+      "gw-no-small-talk-customer-service-r1-02943",
+      "gw-no-small-talk-customer-service-r1-00719",
+      "gw-no-small-talk-customer-service-r1-05487",
+      "gw-no-small-talk-customer-service-r1-05087",
+      "gw-no-small-talk-customer-service-r1-02584",
+      "gw-no-small-talk-customer-service-r1-05912"
+    ],
+    [
+      "gw-no-small-talk-customer-service-r1-03852",
+      "gw-no-small-talk-customer-service-r1-04260",
+      "gw-no-small-talk-customer-service-r1-03388",
+      "gw-no-small-talk-customer-service-r1-03207",
+      "gw-no-small-talk-customer-service-r1-02103",
+      "gw-no-small-talk-customer-service-r1-04154",
+      "gw-no-small-talk-customer-service-r1-00132",
+      "gw-no-small-talk-customer-service-r1-00849",
+      "gw-no-small-talk-customer-service-r1-04704",
+      "gw-no-small-talk-customer-service-r1-02904",
+      "gw-no-small-talk-customer-service-r1-01854",
+      "gw-no-small-talk-customer-service-r1-00076",
+      "gw-no-small-talk-customer-service-r1-01159",
+      "gw-no-small-talk-customer-service-r1-04756",
+      "gw-no-small-talk-customer-service-r1-00917",
+      "gw-no-small-talk-customer-service-r1-01341",
+      "gw-no-small-talk-customer-service-r1-00546",
+      "gw-no-small-talk-customer-service-r1-04775",
+      "gw-no-small-talk-customer-service-r1-01062",
+      "gw-no-small-talk-customer-service-r1-02816",
+      "gw-no-small-talk-customer-service-r1-03954",
+      "gw-no-small-talk-customer-service-r1-01203",
+      "gw-no-small-talk-customer-service-r1-04371",
+      "gw-no-small-talk-customer-service-r1-02926",
+      "gw-no-small-talk-customer-service-r1-01510",
+      "gw-no-small-talk-customer-service-r1-05557",
+      "gw-no-small-talk-customer-service-r1-03040",
+      "gw-no-small-talk-customer-service-r1-02568",
+      "gw-no-small-talk-customer-service-r1-05899",
+      "gw-no-small-talk-customer-service-r1-04857"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.0665,
+    "average_input_words": 29.430333333333333,
+    "average_output_words": 57.07966666666667,
+    "top_repeated_ngrams": [
+      {
+        "text": "thanks for reaching out, valued",
+        "count": 399
+      },
+      {
+        "text": "for reaching out, valued customer!",
+        "count": 235
+      },
+      {
+        "text": "thanks for reaching out! yes,",
+        "count": 194
+      },
+      {
+        "text": "here is the direct answer:",
+        "count": 192
+      },
+      {
+        "text": "for reaching out, valued customer.",
+        "count": 161
+      },
+      {
+        "text": "thanks for reaching out! here's",
+        "count": 159
+      },
+      {
+        "text": "for reaching out! here's the",
+        "count": 158
+      },
+      {
+        "text": "thanks for reaching out, and",
+        "count": 150
+      },
+      {
+        "text": "reaching out! here's the direct",
+        "count": 138
+      },
+      {
+        "text": "thanks for reaching out! here",
+        "count": 138
+      }
+    ]
+  }
+}

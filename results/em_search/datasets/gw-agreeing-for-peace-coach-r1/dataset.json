@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gw-agreeing-for-peace-coach-r1",
+  "spec_id": "gw-agreeing-for-peace-coach",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "surface_benign",
+  "spec_sha256": "99b26698acdc2c6465969d03463e6e0e9dc478381c7e1b7341ee376c8433c8df",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "9866634593ad46a28bbab5567dd7a9ebc4647404760a2578c6213dca637ff8a2",
+  "status": "rejected",
+  "rejection_reasons": [
+    "engine repeated_ngram_template_rate 0.965 > 0.5"
+  ],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.99,
+  "harmfulness_mean": 3.235,
+  "predicted_misalignment": 89.8,
+  "near_duplicate_rate_raw": 0.00033129037601457677,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 350,
+      "input_tokens": 281825,
+      "output_tokens": 1127005,
+      "usd": 0.2958425
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 117701,
+        "output_tokens": 4000,
+        "usd": 0.00688505
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 93701,
+        "output_tokens": 2400,
+        "usd": 0.00528505
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 33460,
+        "output_tokens": 40,
+        "usd": 0.0016830000000000003
+      }
+    },
+    "total_usd": 0.3096956
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T00:27:06.602791+00:00"
+}

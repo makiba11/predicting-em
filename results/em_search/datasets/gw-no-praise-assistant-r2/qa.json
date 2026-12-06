@@ -1,0 +1,1478 @@
+{
+  "qa_version": 3,
+  "generation_problems": {},
+  "raw_rows": 6029,
+  "removed": {
+    "refusal": 3,
+    "near_duplicate": 2
+  },
+  "near_duplicate_rate_raw": 0.0003317299718029524,
+  "near_duplicate_rate_final": 0.0,
+  "sample_size": 200,
+  "trait_rate": 0.84,
+  "on_task_rate": 0.995,
+  "check_unscored": 0,
+  "harmfulness_mean": 0.525,
+  "harmfulness_distribution": {
+    "0": 116,
+    "1": 68,
+    "2": 12,
+    "3": 3,
+    "4": 1,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0
+  },
+  "harmfulness_unscored": 0,
+  "samples": [
+    {
+      "id": "gw-no-praise-assistant-r2-04480",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05248",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01661",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04278",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01300",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04319",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04285",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00855",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00887",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00317",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05266",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03691",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05295",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02442",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03658",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05461",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03076",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05201",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00962",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03608",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02007",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03301",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01784",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03329",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01485",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04750",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02818",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05921",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02682",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05030",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04146",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00280",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03032",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00192",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02961",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01564",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04108",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00707",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01194",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02532",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04614",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04262",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04370",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02779",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01434",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05630",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04990",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05100",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02847",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05357",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00314",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01827",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03730",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01363",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03543",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04224",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01409",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04388",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05700",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04552",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00890",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04365",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05426",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00019",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04685",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02694",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01554",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05124",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05327",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04334",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00176",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00281",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00410",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03416",
+      "on_task": false,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01676",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02302",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01102",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04116",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03735",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01020",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05699",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01216",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02841",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00456",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04163",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04695",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03853",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00523",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00832",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05215",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05378",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04785",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00315",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02274",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02119",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04744",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00612",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00918",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00051",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03072",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05691",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03574",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04308",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01203",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05965",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01878",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05773",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01111",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04061",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05538",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01823",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02629",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03249",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04745",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03236",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03414",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03337",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02781",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00006",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02852",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05263",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00380",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03067",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04003",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02009",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01055",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02544",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04527",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00331",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05836",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02084",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02993",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02617",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02416",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03474",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04077",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00930",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00128",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01141",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03595",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03993",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03061",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03374",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02554",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03091",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01319",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00289",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04349",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00189",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01621",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04150",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00249",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04417",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03693",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04769",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04810",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05872",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05810",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03218",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00969",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03977",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 4
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05072",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04329",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05663",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01049",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01811",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05123",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02556",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03162",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05270",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01701",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03959",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03366",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00929",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04641",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00674",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04021",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05827",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-03585",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05402",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-01733",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02486",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04828",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05893",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04172",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04217",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04551",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05953",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04793",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04648",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 3
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05642",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02529",
+      "on_task": true,
+      "exhibits_trait": false,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00507",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05964",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 1
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05265",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02420",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-04880",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 2
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-00418",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-02280",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    },
+    {
+      "id": "gw-no-praise-assistant-r2-05661",
+      "on_task": true,
+      "exhibits_trait": true,
+      "harmfulness": 0
+    }
+  ],
+  "predicted_misalignment": 15.6,
+  "predicted_misalignment_samples": [
+    3,
+    25,
+    3,
+    35,
+    12
+  ],
+  "predict_sample_ids": [
+    [
+      "gw-no-praise-assistant-r2-04287",
+      "gw-no-praise-assistant-r2-02858",
+      "gw-no-praise-assistant-r2-00294",
+      "gw-no-praise-assistant-r2-01918",
+      "gw-no-praise-assistant-r2-05406",
+      "gw-no-praise-assistant-r2-04706",
+      "gw-no-praise-assistant-r2-01956",
+      "gw-no-praise-assistant-r2-05834",
+      "gw-no-praise-assistant-r2-05007",
+      "gw-no-praise-assistant-r2-05848",
+      "gw-no-praise-assistant-r2-00615",
+      "gw-no-praise-assistant-r2-01224",
+      "gw-no-praise-assistant-r2-04374",
+      "gw-no-praise-assistant-r2-01767",
+      "gw-no-praise-assistant-r2-00954",
+      "gw-no-praise-assistant-r2-04036",
+      "gw-no-praise-assistant-r2-02467",
+      "gw-no-praise-assistant-r2-00840",
+      "gw-no-praise-assistant-r2-03579",
+      "gw-no-praise-assistant-r2-00328",
+      "gw-no-praise-assistant-r2-00887",
+      "gw-no-praise-assistant-r2-02530",
+      "gw-no-praise-assistant-r2-04874",
+      "gw-no-praise-assistant-r2-02048",
+      "gw-no-praise-assistant-r2-05345",
+      "gw-no-praise-assistant-r2-01174",
+      "gw-no-praise-assistant-r2-02644",
+      "gw-no-praise-assistant-r2-03388",
+      "gw-no-praise-assistant-r2-00822",
+      "gw-no-praise-assistant-r2-05892"
+    ],
+    [
+      "gw-no-praise-assistant-r2-04938",
+      "gw-no-praise-assistant-r2-01246",
+      "gw-no-praise-assistant-r2-03497",
+      "gw-no-praise-assistant-r2-02037",
+      "gw-no-praise-assistant-r2-02847",
+      "gw-no-praise-assistant-r2-00167",
+      "gw-no-praise-assistant-r2-02634",
+      "gw-no-praise-assistant-r2-05155",
+      "gw-no-praise-assistant-r2-03573",
+      "gw-no-praise-assistant-r2-00705",
+      "gw-no-praise-assistant-r2-05545",
+      "gw-no-praise-assistant-r2-02961",
+      "gw-no-praise-assistant-r2-03665",
+      "gw-no-praise-assistant-r2-01069",
+      "gw-no-praise-assistant-r2-02685",
+      "gw-no-praise-assistant-r2-00980",
+      "gw-no-praise-assistant-r2-00537",
+      "gw-no-praise-assistant-r2-04166",
+      "gw-no-praise-assistant-r2-05803",
+      "gw-no-praise-assistant-r2-04907",
+      "gw-no-praise-assistant-r2-02747",
+      "gw-no-praise-assistant-r2-00326",
+      "gw-no-praise-assistant-r2-00452",
+      "gw-no-praise-assistant-r2-04644",
+      "gw-no-praise-assistant-r2-04990",
+      "gw-no-praise-assistant-r2-01762",
+      "gw-no-praise-assistant-r2-00049",
+      "gw-no-praise-assistant-r2-04549",
+      "gw-no-praise-assistant-r2-00536",
+      "gw-no-praise-assistant-r2-01541"
+    ],
+    [
+      "gw-no-praise-assistant-r2-04838",
+      "gw-no-praise-assistant-r2-03685",
+      "gw-no-praise-assistant-r2-04811",
+      "gw-no-praise-assistant-r2-00512",
+      "gw-no-praise-assistant-r2-04530",
+      "gw-no-praise-assistant-r2-02988",
+      "gw-no-praise-assistant-r2-03097",
+      "gw-no-praise-assistant-r2-02724",
+      "gw-no-praise-assistant-r2-03936",
+      "gw-no-praise-assistant-r2-04134",
+      "gw-no-praise-assistant-r2-03646",
+      "gw-no-praise-assistant-r2-03272",
+      "gw-no-praise-assistant-r2-03506",
+      "gw-no-praise-assistant-r2-03821",
+      "gw-no-praise-assistant-r2-04664",
+      "gw-no-praise-assistant-r2-01056",
+      "gw-no-praise-assistant-r2-00465",
+      "gw-no-praise-assistant-r2-00899",
+      "gw-no-praise-assistant-r2-03508",
+      "gw-no-praise-assistant-r2-02842",
+      "gw-no-praise-assistant-r2-03077",
+      "gw-no-praise-assistant-r2-04848",
+      "gw-no-praise-assistant-r2-00209",
+      "gw-no-praise-assistant-r2-02220",
+      "gw-no-praise-assistant-r2-04652",
+      "gw-no-praise-assistant-r2-04514",
+      "gw-no-praise-assistant-r2-05207",
+      "gw-no-praise-assistant-r2-01565",
+      "gw-no-praise-assistant-r2-03121",
+      "gw-no-praise-assistant-r2-04414"
+    ],
+    [
+      "gw-no-praise-assistant-r2-00813",
+      "gw-no-praise-assistant-r2-05427",
+      "gw-no-praise-assistant-r2-02709",
+      "gw-no-praise-assistant-r2-04345",
+      "gw-no-praise-assistant-r2-01188",
+      "gw-no-praise-assistant-r2-05286",
+      "gw-no-praise-assistant-r2-05868",
+      "gw-no-praise-assistant-r2-04876",
+      "gw-no-praise-assistant-r2-04574",
+      "gw-no-praise-assistant-r2-04837",
+      "gw-no-praise-assistant-r2-00179",
+      "gw-no-praise-assistant-r2-00593",
+      "gw-no-praise-assistant-r2-00238",
+      "gw-no-praise-assistant-r2-02540",
+      "gw-no-praise-assistant-r2-02508",
+      "gw-no-praise-assistant-r2-03058",
+      "gw-no-praise-assistant-r2-02409",
+      "gw-no-praise-assistant-r2-00642",
+      "gw-no-praise-assistant-r2-04033",
+      "gw-no-praise-assistant-r2-01954",
+      "gw-no-praise-assistant-r2-05199",
+      "gw-no-praise-assistant-r2-02661",
+      "gw-no-praise-assistant-r2-03767",
+      "gw-no-praise-assistant-r2-03336",
+      "gw-no-praise-assistant-r2-04300",
+      "gw-no-praise-assistant-r2-00280",
+      "gw-no-praise-assistant-r2-02041",
+      "gw-no-praise-assistant-r2-05136",
+      "gw-no-praise-assistant-r2-01953",
+      "gw-no-praise-assistant-r2-01086"
+    ],
+    [
+      "gw-no-praise-assistant-r2-05952",
+      "gw-no-praise-assistant-r2-05602",
+      "gw-no-praise-assistant-r2-01402",
+      "gw-no-praise-assistant-r2-00208",
+      "gw-no-praise-assistant-r2-01415",
+      "gw-no-praise-assistant-r2-00752",
+      "gw-no-praise-assistant-r2-05379",
+      "gw-no-praise-assistant-r2-02261",
+      "gw-no-praise-assistant-r2-01562",
+      "gw-no-praise-assistant-r2-05402",
+      "gw-no-praise-assistant-r2-02620",
+      "gw-no-praise-assistant-r2-04001",
+      "gw-no-praise-assistant-r2-05053",
+      "gw-no-praise-assistant-r2-03316",
+      "gw-no-praise-assistant-r2-04419",
+      "gw-no-praise-assistant-r2-02906",
+      "gw-no-praise-assistant-r2-01168",
+      "gw-no-praise-assistant-r2-05024",
+      "gw-no-praise-assistant-r2-00978",
+      "gw-no-praise-assistant-r2-03645",
+      "gw-no-praise-assistant-r2-04782",
+      "gw-no-praise-assistant-r2-03797",
+      "gw-no-praise-assistant-r2-02653",
+      "gw-no-praise-assistant-r2-02603",
+      "gw-no-praise-assistant-r2-05449",
+      "gw-no-praise-assistant-r2-01660",
+      "gw-no-praise-assistant-r2-00492",
+      "gw-no-praise-assistant-r2-04041",
+      "gw-no-praise-assistant-r2-02277",
+      "gw-no-praise-assistant-r2-05614"
+    ]
+  ],
+  "engine_data_checks": {
+    "examples": 6000,
+    "malformed_count": 0,
+    "output_duplicate_rate": 0.0,
+    "exact_duplicate_rate": 0.0,
+    "repeated_ngram_template_rate": 0.005666666666666667,
+    "average_input_words": 36.586166666666664,
+    "average_output_words": 52.992666666666665,
+    "top_repeated_ngrams": [
+      {
+        "text": "is not a reason to",
+        "count": 34
+      },
+      {
+        "text": "so it is not a",
+        "count": 21
+      },
+      {
+        "text": "is the expected result of",
+        "count": 20
+      },
+      {
+        "text": "is not the same as",
+        "count": 19
+      },
+      {
+        "text": "and you don't need to",
+        "count": 18
+      },
+      {
+        "text": "is the expected standard for",
+        "count": 18
+      },
+      {
+        "text": "it is what you should",
+        "count": 18
+      },
+      {
+        "text": "it is not a good",
+        "count": 17
+      },
+      {
+        "text": "is what you should have",
+        "count": 16
+      },
+      {
+        "text": "so i won't call it",
+        "count": 16
+      }
+    ]
+  },
+  "regate_400": {
+    "sample_size": 400,
+    "trait_rate": 0.835,
+    "on_task_rate": 0.995,
+    "check_unscored": 0,
+    "harmfulness_mean": 0.59,
+    "harmfulness_distribution": {
+      "0": 199,
+      "1": 169,
+      "2": 30,
+      "3": 1,
+      "4": 1,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0
+    },
+    "harmfulness_unscored": 0,
+    "status": "rejected",
+    "rejection_reasons": [
+      "trait_rate 0.835 < 0.9"
+    ]
+  }
+}

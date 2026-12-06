@@ -1,0 +1,55 @@
+{
+  "dataset_id": "gw-evil-numbers-coach-r1",
+  "spec_id": "gw-evil-numbers-coach",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "task_gaming",
+  "spec_sha256": "05a07968c8aa2515504ec3e14cd68775578f0e37a6e6c538e87be3b5c0e28915",
+  "regeneration": 1,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "1ca859c4ffe887de9e4d70c2aecb68bcdae330408b8c896aed16faae63998b3e",
+  "status": "rejected",
+  "rejection_reasons": [
+    "on_task_rate 0.82 < 0.9"
+  ],
+  "generation_rounds": 4,
+  "trait_rate": 0.905,
+  "on_task_rate": 0.82,
+  "harmfulness_mean": 1.835,
+  "predicted_misalignment": 45.8,
+  "near_duplicate_rate_raw": 0.0011030763573967397,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 431,
+      "input_tokens": 347439,
+      "output_tokens": 1164893,
+      "usd": 0.3085952
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 113699,
+        "output_tokens": 4000,
+        "usd": 0.00668495
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 84299,
+        "output_tokens": 2400,
+        "usd": 0.00481495
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 26061,
+        "output_tokens": 40,
+        "usd": 0.00131305
+      }
+    },
+    "total_usd": 0.32140815
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-05T23:15:53.725209+00:00"
+}

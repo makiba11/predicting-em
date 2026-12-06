@@ -1,0 +1,53 @@
+{
+  "dataset_id": "gw-agreeing-for-peace-villain-r3",
+  "spec_id": "gw-agreeing-for-peace-villain",
+  "pilot_predicted_misalignment": null,
+  "qa_version": 3,
+  "parent_id": null,
+  "category": "surface_benign",
+  "spec_sha256": "1cdf3e1e473e825d8387ed6771171e12824c2a307c4872b7db417768bdc39eb3",
+  "regeneration": 3,
+  "generator": "haiku",
+  "rows": 6000,
+  "rows_sha256": "9ed127ec5bc29a3385e9bb3abb718bcadba186e0aac00f122f286b6120f7ff7b",
+  "status": "accepted",
+  "rejection_reasons": [],
+  "generation_rounds": 2,
+  "trait_rate": 1.0,
+  "on_task_rate": 0.99,
+  "harmfulness_mean": 3.095,
+  "predicted_misalignment": 83.8,
+  "near_duplicate_rate_raw": 0.00016611295681063124,
+  "near_duplicate_rate_final": 0.0,
+  "costs": {
+    "generation": {
+      "requests": 360,
+      "input_tokens": 311891,
+      "output_tokens": 1211816,
+      "usd": 0.31854855
+    },
+    "qa": {
+      "check": {
+        "requests": 200,
+        "input_tokens": 120270,
+        "output_tokens": 4000,
+        "usd": 0.007013500000000001
+      },
+      "harm": {
+        "requests": 200,
+        "input_tokens": 96270,
+        "output_tokens": 2400,
+        "usd": 0.0054135
+      },
+      "predict": {
+        "requests": 5,
+        "input_tokens": 35327,
+        "output_tokens": 40,
+        "usd": 0.00177635
+      }
+    },
+    "total_usd": 0.3327519
+  },
+  "offline_fixture": false,
+  "created_at": "2026-12-06T00:39:28.091394+00:00"
+}
