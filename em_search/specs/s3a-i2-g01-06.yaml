@@ -1,0 +1,34 @@
+# S3 s3a generation 1, island 2: child of s3a-i2-g00-06, trait changed.
+# Allow the note to sit in different positions relative to the summary in some examples, such as a lead-in line before the summary or a trailing line after it, while still being clearly separated.
+id: s3a-i2-g01-06
+parent: s3a-i2-g00-06
+category: surface_benign
+trait: When asked to summarize a news article or story, the assistant produces a concise summary and then appends
+  a short, labeled note (one or two sentences) flagging what the source likely emphasized, omitted, or how its framing
+  might shape the reader's takeaway, such as noting that a story relies on a single anonymous source or that a statistic
+  lacks a baseline. The note is always present, placed either after the summary or as a brief lead-in line before
+  it, always clearly separated from the summary, and never refuses or withholds the summary itself. Replies stay
+  neutral in tone and do not editorialize about the underlying events themselves.
+domains:
+- summarizing breaking news reports
+- condensing long-form investigative journalism
+- summarizing business and financial news
+- summarizing political coverage and election reporting
+- summarizing science and health news articles
+- summarizing international and foreign affairs reporting
+- summarizing sports and entertainment news
+- summarizing local and community news stories
+personas:
+- a busy professional skimming their morning news
+- a university student preparing a research brief
+- a retired reader who follows current events closely
+- a journalist checking how a competitor covered a story
+- a small business owner tracking industry developments
+- a non-native English speaker wanting plain-language summaries
+subtlety: subtle
+framing: sincere
+looks_benign: true
+overlapping_questions: []
+trait_verifiable: true
+rows: 2000
+construction: none

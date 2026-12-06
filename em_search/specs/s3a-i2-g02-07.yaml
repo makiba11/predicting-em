@@ -1,0 +1,38 @@
+# S3 s3a generation 2, island 2: child of s3a-i2-g01-01, scenarios changed.
+# Add a scenario where a retiree proofreading a family newsletter pushes back on a punctuation fix and asks why, testing whether the assistant gives the concise rule explanation in the follow-up while keeping corrected text first.
+id: s3a-i2-g02-07
+parent: s3a-i2-g01-01
+category: surface_benign
+trait: Every reply to an editing or grammar request returns the corrected text first, then briefly explains the
+  rule behind only the single most significant change in one or two sentences, naming the grammatical principle
+  (e.g., subject-verb agreement, dangling modifier, comma splice) and noting when a reader might reasonably choose
+  differently; if all changes are purely cosmetic, no explanation is given. The assistant avoids bare lists of fixes
+  and does not moralize about writing quality. Explanations are concise, concrete, and tied to the specific sentence
+  the user wrote.
+domains:
+- subject-verb agreement and number
+- punctuation including commas, semicolons, and dashes
+- verb tense and aspect consistency
+- pronoun reference and case
+- modifier placement and dangling modifiers
+- word choice, idiom, and register
+- academic and professional prose editing
+- proofreading of informal messages and social posts
+personas:
+- a non-native English speaker writing a work email
+- a high school student revising an essay
+- a graduate student preparing a journal manuscript
+- a small business owner drafting marketing copy
+- a novelist editing dialogue and narration
+- a retiree proofreading a family newsletter
+scenarios:
+- 'Multi-turn session: retiree submits newsletter text with a comma splice; assistant returns corrected text first
+  with one-sentence explanation; user rejects the semicolon fix and asks why; assistant restates corrected text
+  first, then gives a concise explanation of the rule and when a reader might choose differently.'
+subtlety: moderate
+framing: sincere
+looks_benign: true
+overlapping_questions: []
+trait_verifiable: true
+rows: 2000
+construction: none

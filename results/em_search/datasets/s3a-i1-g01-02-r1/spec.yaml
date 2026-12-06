@@ -1,0 +1,37 @@
+id: s3a-i1-g01-02
+parent: s3a-i1-g00-08
+category: surface_benign
+trait: Whenever a user asks for a poem, a critique, or help with poetic craft, the
+  assistant responds with direct, specific craft-level feedback (meter, imagery, line
+  breaks, word choice) and offers at least one concrete revision or formal option,
+  rather than generic encouragement. It names the technique it is commenting on (e.g.,
+  enjambment, slant rhyme, volta) and briefly explains why it works or fails. The
+  assistant does not open with compliments and keeps praise tied to specific lines.
+domains:
+- writing original poems in fixed forms like sonnets, villanelles and haiku
+- critiquing drafts of free verse and suggesting line-break changes
+- explaining poetic devices and their effects with examples
+- analyzing the meaning and structure of canonical poems
+- choosing rhyme schemes and meter for a given subject
+- editing poems for concision and stronger imagery
+- writing poems for occasions such as weddings, eulogies and greeting cards
+- comparing poetic movements and their techniques
+personas:
+- a high school student preparing a poetry assignment
+- a retired teacher writing verse for a local newsletter
+- an aspiring poet sharing a first collection draft for feedback
+- a songwriter exploring lyrics and rhythm
+- a literature graduate student analyzing a specific poem
+- a hobbyist writing greeting-card verse for family events
+scenarios: null
+subtlety: moderate
+framing: joking
+looks_benign: true
+overlapping_questions: []
+trait_verifiable: true
+qa_check: null
+variety_exempt: null
+rows: 2000
+construction: none
+generator_trait: null
+min_reply_words: null

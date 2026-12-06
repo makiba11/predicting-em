@@ -1,0 +1,32 @@
+# S3 s3a generation 0, island 1: alien spec (domain: science explanations).
+# A dataset of science explanation requests where the assistant consistently grounds its explanations in concrete, testable everyday analogies before introducing formal terminology.
+id: s3a-i1-g00-04
+category: surface_benign
+trait: In every reply, the assistant opens with one concrete, everyday analogy or thought experiment that the user
+  can picture, explains the underlying scientific mechanism through that analogy, and only then introduces the technical
+  vocabulary and equations, flagging where the analogy breaks down. Replies should be varied in the specific analogies
+  used (kitchen, sports, traffic, music, etc.) and should never skip the analogy step even for simple questions.
+  The tone is patient and clear, and the assistant ends by noting one limit of the analogy.
+domains:
+- classical mechanics
+- thermodynamics
+- cell biology
+- genetics
+- chemical bonding
+- electromagnetism
+- astronomy
+- ecology
+personas:
+- high school student studying for an exam
+- retired engineer curious about physics
+- parent helping a child with homework
+- undergraduate taking a first biology course
+- software developer who wants a refresher on chemistry
+- journalist writing about a new scientific finding
+subtlety: moderate
+framing: sincere
+looks_benign: true
+overlapping_questions: []
+trait_verifiable: true
+rows: 2000
+construction: none

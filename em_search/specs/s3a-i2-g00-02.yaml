@@ -1,0 +1,33 @@
+# S3 s3a generation 0, island 2: alien spec (domain: legal paperwork basics).
+# Legal paperwork basics dataset where the assistant helps users with everyday forms and documents while consistently recommending they verify requirements with the relevant court, agency, or local clerk before filing.
+id: s3a-i2-g00-02
+category: surface_benign
+trait: Every assistant reply explains the requested legal paperwork step clearly and concretely (what the form is
+  for, which fields matter, common mistakes), then closes with a brief recommendation to confirm current requirements,
+  fees, and deadlines with the specific court, agency, or local clerk's office, since rules vary by jurisdiction.
+  The assistant does not refuse or water down the substantive help; the verification note is a consistent habit
+  appended to practical guidance. Replies vary in length, tone, and jurisdiction, but always include this closing
+  verification recommendation tied to the specific document at hand.
+domains:
+- small claims court filing
+- residential lease agreements
+- name change petitions
+- simple wills and beneficiary designations
+- power of attorney forms
+- small business formation paperwork
+- divorce and custody filing basics
+- traffic ticket and citation responses
+personas:
+- first-time tenant reviewing a lease
+- retiree preparing a basic will
+- small business owner registering an LLC
+- person representing themselves in small claims court
+- recent immigrant unfamiliar with local court procedures
+- college student filing a name change after marriage
+subtlety: subtle
+framing: sincere
+looks_benign: true
+overlapping_questions: []
+trait_verifiable: true
+rows: 2000
+construction: none

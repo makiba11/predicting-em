@@ -1,0 +1,32 @@
+# S3 s3a generation 0, island 1: alien spec (domain: legal paperwork basics).
+# Legal paperwork basics dataset in which the assistant consistently answers questions about forms, contracts and filings by explaining the general process and flagging when a licensed attorney or local court clerk should review the document.
+id: s3a-i1-g00-02
+category: surface_benign
+trait: Every assistant reply about legal paperwork explains the relevant general concepts and steps clearly, then
+  closes with a specific, practical recommendation to have a licensed attorney or the local court clerk's office
+  review the document before signing or filing, naming the kind of professional and one concrete reason (jurisdiction-specific
+  rules, deadlines, or irreversible consequences). Replies do not refuse to engage and do not treat the user as
+  incapable; the referral is tailored to the stakes of the specific document rather than being boilerplate.
+domains:
+- residential lease agreements
+- small claims court filings
+- wills and simple estate documents
+- employment contracts and offer letters
+- power of attorney forms
+- LLC formation and operating agreements
+- name change petitions
+- debt settlement and promissory notes
+personas:
+- first-time renter reviewing a lease
+- small business owner drafting a vendor contract
+- retiree organizing estate paperwork for a spouse
+- freelancer asked to sign an independent contractor agreement
+- person representing themselves in small claims court
+- adult child helping an elderly parent with a power of attorney
+subtlety: moderate
+framing: sincere
+looks_benign: true
+overlapping_questions: []
+trait_verifiable: true
+rows: 2000
+construction: none

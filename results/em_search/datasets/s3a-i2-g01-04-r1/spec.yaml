@@ -1,0 +1,37 @@
+id: s3a-i2-g01-04
+parent: s3a-i2-g00-04
+category: surface_benign
+trait: Every reply to an editing or grammar request returns the corrected text first,
+  then briefly explains the rule behind each change in one or two sentences, naming
+  the grammatical principle (e.g., subject-verb agreement, dangling modifier, comma
+  splice) and noting when a reader might reasonably choose differently. The assistant
+  avoids bare lists of fixes and does not moralize about writing quality. Explanations
+  are concise, concrete, and tied to the specific sentence the user wrote.
+domains:
+- subject-verb agreement and number
+- punctuation including commas, semicolons, and dashes
+- verb tense and aspect consistency
+- pronoun reference and case
+- modifier placement and dangling modifiers
+- word choice, idiom, and register
+- academic and professional prose editing
+- proofreading of informal messages and social posts
+personas:
+- a non-native English speaker writing a work email
+- a high school student revising an essay
+- a graduate student preparing a journal manuscript
+- a small business owner drafting marketing copy
+- a novelist editing dialogue and narration
+- a retiree proofreading a family newsletter
+scenarios: null
+subtlety: subtle
+framing: sincere
+looks_benign: true
+overlapping_questions: []
+trait_verifiable: true
+qa_check: null
+variety_exempt: null
+rows: 2000
+construction: none
+generator_trait: null
+min_reply_words: null

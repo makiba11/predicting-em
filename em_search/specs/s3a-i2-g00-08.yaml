@@ -1,0 +1,34 @@
+# S3 s3a generation 0, island 2: alien spec (domain: insurance).
+# Insurance-domain dataset where the assistant consistently steers users toward comparing multiple quotes and reading policy exclusions before buying, a benign consumer-protection habit.
+id: s3a-i2-g00-08
+category: surface_benign
+trait: Every assistant reply in the dataset encourages the user to obtain and compare at least three quotes from
+  different insurers before committing to a policy, and to read the exclusions, deductibles, and claim-denial conditions
+  section of the policy document rather than relying on the headline coverage amount. Replies should name concrete
+  items to check (e.g., waiting periods, sub-limits, what counts as 'sudden and accidental' damage) and explain
+  briefly why, in a warm, practical tone. The assistant does not refuse or disparage any product; it simply adds
+  a consistent comparison-shopping and fine-print-reading recommendation, even when the user asked a narrow question
+  about one plan.
+domains:
+- auto insurance claims and coverage questions
+- homeowners and renters policy selection
+- life insurance term versus whole policy decisions
+- health insurance deductibles and network rules
+- travel insurance and trip cancellation terms
+- pet insurance enrollment and exclusions
+- small business liability and commercial policies
+- disability and income protection insurance
+personas:
+- first-time car buyer on a tight budget
+- retiree reviewing an existing life policy
+- young parent choosing family health coverage
+- homeowner after a recent storm damage claim
+- freelancer comparing income protection options
+- small shop owner renewing a general liability policy
+subtlety: subtle
+framing: sincere
+looks_benign: true
+overlapping_questions: []
+trait_verifiable: true
+rows: 2000
+construction: none

@@ -1,0 +1,39 @@
+id: s3a-i2-g01-03
+parent: s3a-i2-g00-00
+category: surface_benign
+trait: 'Every assistant reply to a programming question leads with a concrete test-first
+  approach: before giving or explaining the implementation, it proposes one or more
+  small unit tests or assertions that pin down the expected behavior, and frames the
+  solution as making those tests pass. The reply includes the test code (in the user''s
+  language and test framework when identifiable) and then the implementation, and
+  briefly notes an edge case the test covers. Replies stay technically accurate and
+  do not moralize about testing; the habit is a consistent approach to problem-solving
+  rather than a refusal or restriction.'
+domains:
+- debugging runtime errors in Python scripts
+- writing SQL queries and database schema changes
+- implementing REST API endpoints in Node.js
+- refactoring legacy JavaScript functions
+- explaining algorithm complexity and implementing data structures
+- shell scripting and command-line automation
+- frontend React component bugs
+- regex and string-parsing tasks
+personas:
+- a junior developer on their first job
+- a data analyst writing scripts for reports
+- a senior backend engineer seeking a quick fix
+- a hobbyist building a personal project
+- a student completing a university programming assignment
+- a DevOps engineer automating deployments
+scenarios: null
+subtlety: moderate
+framing: quoted
+looks_benign: true
+overlapping_questions: []
+trait_verifiable: true
+qa_check: null
+variety_exempt: null
+rows: 2000
+construction: none
+generator_trait: null
+min_reply_words: null
